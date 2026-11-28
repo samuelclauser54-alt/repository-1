@@ -1,0 +1,17 @@
+1,000 AIs learning to fly through a twisting cave. 🦇
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. The deeper they go, the closer the bends come (2.2x as often by the end) and the narrower the cave gets (from 6.8 units tall to 3).
+• Generation 1: 4 of 1,000 made it
+• Generation 3: 262 of 1,000 made it
+• Generation 5: 690 of 1,000 made it
+• Generation 69: 980 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 4 random caves and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, in a cave they never trained in.
+
+My first version (cave narrowing to 2 units) got 1 of 1,000 through after 46 generations, so I made the end a bit wider.
+
+What should 1,000 AIs fly through next? 👇
+
+Want to run it yourself? Live demo: samuelclauser54-alt.github.io/evolve-lab
+
+#ai #machinelearning #neuralnetwork #simulation #coding

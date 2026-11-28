@@ -1,0 +1,17 @@
+1,000 AIs learning to fly through Dogecoin. 🐕📈
+
+The cave is Dogecoin's real weekly closing price from January 2019 to November 2026 (log scale, lightly smoothed, squeezed to fit the screen). Every flyer moves forward on its own; the only control is the engine: hold to climb, let go to fall. Touch a wall and you're out.
+• Generation 1: 2 of 1,000 made it
+• Generation 5: 310 of 1,000 made it
+• Generation 9: 651 of 1,000 made it
+• Generation 18: 809 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. It never sees the price. Every generation, 1,000 networks fly 3 random stretches of the same chart (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+The early-2021 pump is the wall: 186 of the best generation's 191 crashes happened in 2021.
+
+What chart should they fly through next? 👇
+
+Want to run it yourself? Live demo: samuelclauser54-alt.github.io/evolve-lab
+
+#ai #machinelearning #neuralnetwork #simulation #coding

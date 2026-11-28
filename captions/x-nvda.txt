@@ -1,0 +1,17 @@
+1,000 AIs learning to fly through Nvidia. 📈
+
+The cave is Nvidia's real weekly closing price from January 2015 to November 2026 (split-adjusted, log scale, squeezed to fit the screen). Every flyer moves forward on its own; the only control is the engine: hold to climb, let go to fall. Touch a wall and you're out.
+• Generation 1: 36 of 1,000 made it
+• Generation 2: 345 of 1,000 made it
+• Generation 3: 746 of 1,000 made it
+• Generation 16: 909 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. It never sees the price. Every generation, 1,000 networks fly 3 random stretches of the same chart (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+Generation 1 barely made it out of 2015. For the best generation, the late-2018 crash and March 2020 were the deadliest spots.
+
+What chart should they fly through next? 👇
+
+Want to run it yourself? Live demo: samuelclauser54-alt.github.io/evolve-lab
+
+#ai #machinelearning #neuralnetwork #simulation #coding
