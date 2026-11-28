@@ -1,0 +1,17 @@
+1,000 AIs learning to fly through a sine wave. 〰️
+
+The cave is y = sin(x) with the frequency rising as they go: by the end the waves come 3 times as often, and the cave is a little narrower. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 0 of 1,000 made it
+• Generation 4: 303 of 1,000 made it
+• Generation 12: 665 of 1,000 made it
+• Generation 19: 781 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+Generation 1 lost all 1,000. The last few waves are where even trained flyers crash.
+
+What shape should they fly through next? 👇
+
+Want to run it yourself? Live demo: samuelclauser54-alt.github.io/evolve-lab
+
+#ai #machinelearning #neuralnetwork #simulation #coding
