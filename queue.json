@@ -1670,6 +1670,16 @@
     "comment": "Every step's height is the next digit of pi: 3.14159265... Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "x-gme",
+    "title": "1,000 AIs learning to fly through GameStop",
+    "video": "x-gme.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-gme.jpg",
+    "comment": "The cave is GameStop's real weekly price, 2019 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
     "id": "x-heartbeat",
     "title": "1,000 AIs learning to fly through a heartbeat",
     "video": "x-heartbeat.mp4",
@@ -1680,14 +1690,14 @@
     "comment": "The beats come closer together the deeper they go. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
-    "id": "x-sine",
-    "title": "1,000 AIs learning to fly through a sine wave",
-    "video": "x-sine.mp4",
+    "id": "x-squeeze",
+    "title": "1,000 AIs learning to fly through a twisting cave",
+    "video": "x-squeeze.mp4",
     "status": "queued",
     "format": "ai-learns",
     "thumb_ms": 1200,
-    "cover": "x-sine.jpg",
-    "comment": "y = sin(x), with the waves coming faster the deeper they go. Network: 9 inputs, 8 neurons, 1 output."
+    "cover": "x-squeeze.jpg",
+    "comment": "The bends come 2.2x as often by the end and the cave shrinks from 6.8 to 3 units tall. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
     "id": "x-ocean2",
@@ -1700,6 +1710,46 @@
     "comment": "Waves up to 6.4 units, 40% faster than part 1. Network: 9 inputs, 8 neurons, 1 output. Part 1 is on my page."
   },
   {
+    "id": "x-crack1000",
+    "title": "1,000 AIs learning to fly through a crack",
+    "video": "x-crack1000.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-crack1000.jpg",
+    "comment": "The cave closes from 6.8 units tall to 1 unit, about 4 flyers wide. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-doge",
+    "title": "1,000 AIs learning to fly through Dogecoin",
+    "video": "x-doge.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-doge.jpg",
+    "comment": "The cave is Dogecoin's real weekly price, 2019 to Nov 2026 (log scale). Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-sine",
+    "title": "1,000 AIs learning to fly through a sine wave",
+    "video": "x-sine.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-sine.jpg",
+    "comment": "y = sin(x), with the waves coming faster the deeper they go. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-stairs",
+    "title": "1,000 AIs learning to fly through a staircase",
+    "video": "x-stairs.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-stairs.jpg",
+    "comment": "Up 5 steps, down 5 steps, again and again. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
     "id": "x-spx",
     "title": "1,000 AIs learning to fly through the S&P 500",
     "video": "x-spx.mp4",
@@ -1708,5 +1758,25 @@
     "thumb_ms": 1200,
     "cover": "x-spx.jpg",
     "comment": "The cave is the S&P 500's real weekly chart since 1993 (SPY, log scale). Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-nvda",
+    "title": "1,000 AIs learning to fly through Nvidia",
+    "video": "x-nvda.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-nvda.jpg",
+    "comment": "The cave is Nvidia's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-tsla",
+    "title": "1,000 AIs learning to fly through Tesla",
+    "video": "x-tsla.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-tsla.jpg",
+    "comment": "The cave is Tesla's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
   }
 ]
