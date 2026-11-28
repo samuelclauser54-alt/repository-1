@@ -1621,11 +1621,13 @@
     "id": "x-cavesaw",
     "title": "Cave part 9: saw blades inside the cave",
     "video": "x-cavesaw.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1400,
     "cover": "x-cavesaw.jpg",
-    "comment": "A blade about every 10 units, sliding up and down. Network: 18 inputs (walls + the 3 nearest blades), 8 neurons, 1 output; 500 networks per generation, top 40 kept. Parts 1 to 8 are on my page."
+    "comment": "A blade about every 10 units, sliding up and down. Network: 18 inputs (walls + the 3 nearest blades), 8 neurons, 1 output; 500 networks per generation, top 40 kept. Parts 1 to 8 are on my page.",
+    "media_id": "18001997940045498",
+    "posted_at": "2026-11-28T22:00:52.485736+00:00"
   },
   {
     "id": "x-movespike",
