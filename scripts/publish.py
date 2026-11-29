@@ -30,7 +30,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue.json")
 IG = "https://graph.instagram.com/v25.0"
 DRY = os.environ.get("DRY_RUN", "") in ("1", "true")
-MIN_GAP = timedelta(hours=2)
+MIN_GAP = timedelta(hours=1, minutes=40)
 CHI = ZoneInfo("America/Chicago")
 # local hours: start, aim-by, latest catch-up
 # windows run back to back so a late cron run (GitHub often drops most of them) still catches the slot
@@ -38,8 +38,11 @@ CHI = ZoneInfo("America/Chicago")
 # 7 main posts a day from 2026-11-10 (user asked for more volume): only proven formats go on this grid.
 # 5 main posts a day from 2026-11-16: the 7:00 and 23:00 slots were dropped. Over Nov 8-16 the 7:00 slot had a
 # median of 3k views (1 hit in 4) and 21:00+ a median of 8k, against 20-58k for the 10:00-19:00 slots.
-WINDOWS = {"morning": (10.0, 10.25, 12.5), "midday": (13.0, 13.25, 15.5),
-           "afternoon": (16.0, 16.25, 18.0), "evening": (18.5, 18.75, 20.25), "late": (21.0, 21.25, 22.75)}
+# 7 main posts a day from 2026-11-28 (user asked for 7/day): every 2 h from 9:00 to 21:00. MIN_GAP drops to 1h40
+# so a slot that lands late in its random window never blocks the next one.
+WINDOWS = {"s09": (9.0, 9.25, 10.75), "s11": (11.0, 11.25, 12.75), "s13": (13.0, 13.25, 14.75),
+           "s15": (15.0, 15.25, 16.75), "s17": (17.0, 17.25, 18.75), "s19": (19.0, 19.25, 20.75),
+           "s21": (21.0, 21.25, 22.75)}
 # "late" opens at 21:00, not 20:45: the evening post can land as late as 18:55 and MIN_GAP is 2 h (a 20:46 run was
 # skipped for that reason on 2026-11-16). keeper.py fires at 21:01 and again at 21:40 as a retry.
 # Trial Reels lane (from 2026-11-06): entries with "trial": true go out as Instagram Trial Reels (shown to
