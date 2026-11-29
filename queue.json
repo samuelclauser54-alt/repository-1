@@ -1747,11 +1747,13 @@
     "id": "x-summits",
     "title": "1,000 AIs learning to fly over the Seven Summits",
     "video": "x-summits.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-summits.jpg",
-    "comment": "Kosciuszko 2,228 m up to Everest 8,849 m, heights to scale. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Kosciuszko 2,228 m up to Everest 8,849 m, heights to scale. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18155453059559181",
+    "posted_at": "2026-11-29T21:02:23.329303+00:00"
   },
   {
     "id": "x-doge",
