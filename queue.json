@@ -1735,11 +1735,13 @@
     "id": "x-heartbeat",
     "title": "1,000 AIs learning to fly through a heartbeat",
     "video": "x-heartbeat.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-heartbeat.jpg",
-    "comment": "The beats come closer together the deeper they go. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The beats come closer together the deeper they go. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18139345705638988",
+    "posted_at": "2026-11-29T19:02:00.552323+00:00"
   },
   {
     "id": "x-summits",
