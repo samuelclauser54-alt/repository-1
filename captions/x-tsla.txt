@@ -1,4 +1,5 @@
 1,000 AIs learning to fly through Tesla. 📈
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
 
 The cave is Tesla's real weekly closing price from January 2015 to November 2026 (split-adjusted, log scale, lightly smoothed, squeezed to fit the screen). Every flyer moves forward on its own; the only control is the engine: hold to climb, let go to fall. Touch a wall and you're out.
 • Generation 1: 6 of 1,000 made it
@@ -9,9 +10,5 @@ The cave is Tesla's real weekly closing price from January 2015 to November 2026
 Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. It never sees the price. Every generation, 1,000 networks fly 3 random stretches of the same chart (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
 
 March 2020 (a crash straight into the biggest run-up on the chart) was the killer: 92 of the best generation's 175 crashes happened that month.
-
-What chart should they fly through next? 👇
-
-Want to run it yourself? Live demo: samuelclauser54-alt.github.io/evolve-lab
 
 #ai #machinelearning #neuralnetwork #simulation #coding
