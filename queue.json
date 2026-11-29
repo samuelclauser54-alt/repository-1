@@ -1723,11 +1723,13 @@
     "id": "x-collatz",
     "title": "1,000 AIs learning to fly through an unsolved math problem",
     "video": "x-collatz.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-collatz.jpg",
-    "comment": "Starting at 27: 111 steps, peaks at 9,232, ends at 1. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Starting at 27: 111 steps, peaks at 9,232, ends at 1. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "17876125125649146",
+    "posted_at": "2026-11-29T17:02:00.022481+00:00"
   },
   {
     "id": "x-heartbeat",
