@@ -1,0 +1,14 @@
+1,000 AIs learning to fly over the Mandelbrot set. 🌀
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The cave follows the top edge of the Mandelbrot set, the most famous fractal, computed point by point from x = -2 to 0.47 (and smoothed a little so it's flyable). Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 28 of 1,000 made it
+• Generation 2: 294 of 1,000 made it
+• Generation 3: 757 of 1,000 made it
+• Generation 23: 912 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+Generation 1 died on the thin antenna at the far left: 940 of its 972 crashes. By generation 23 the deadliest part was the big heart-shaped body on the right, where 50 of the 88 crashes happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

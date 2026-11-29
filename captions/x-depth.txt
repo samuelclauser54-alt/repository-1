@@ -1,0 +1,14 @@
+1,000 AIs learning to fly from the bottom of the ocean to the top of Everest. 🌊🏔️
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The cave starts at Challenger Deep, 10,935 m below sea level, the deepest point in the ocean, and ends on the summit of Everest, 8,849 m up. The two ends are real; the terrain in between is drawn (trench wall, sea floor, coast, mountains), and the cave gets narrower as it climbs. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 37 of 1,000 made it
+• Generation 2: 387 of 1,000 made it
+• Generation 3: 709 of 1,000 made it
+• Generation 25: 903 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+Generation 1 never left the ocean: 949 of its 963 crashes were below sea level. By generation 25 it flipped: 56 of the 97 crashes were on land, 32 of them above 5,000 m, where the cave is narrowest.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

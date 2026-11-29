@@ -1,0 +1,14 @@
+1,000 AIs learning to fly through a lightning bolt. ⚡
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The cave is a lightning bolt drawn by the computer: start with a straight line, kink the middle at random, then kink the middle of every piece, 9 times over (midpoint displacement, the same trick games use to draw lightning). Every kink is a sharp turn. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 15 of 1,000 made it
+• Generation 2: 178 of 1,000 made it
+• Generation 4: 707 of 1,000 made it
+• Generation 25: 914 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+In generation 1, 752 of 985 crashed in the first few kinks. In the best generation the deadliest stretch was between a quarter and a third of the way along, where 38 of the 86 crashes happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

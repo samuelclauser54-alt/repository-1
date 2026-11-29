@@ -1,0 +1,14 @@
+1,000 AIs learning to fly through 200 coin flips. 🪙
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+I had the computer flip a fair coin 200 times: heads, the cave steps up; tails, it steps down. It came out 105 heads, 95 tails, starting with 7 heads in a row (and 9 in a row from flip 30). Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 10 of 1,000 made it
+• Generation 3: 449 of 1,000 made it
+• Generation 6: 666 of 1,000 made it
+• Generation 25: 844 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+The start is the hard part: in the best generation, 109 of the 156 crashes happened in the first 20 flips, the 7-heads climb and the 4-tails drop right after it.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
