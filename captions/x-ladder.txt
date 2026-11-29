@@ -1,0 +1,16 @@
+1,000 AIs. The cave shrinks every round. Only ONE made it through round 10. 😭
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. Each round lasts 4.5 seconds, and every new round the cave gets tighter.
+• Round 1 (100% height): 991 still flying
+• Round 3 (37%): 902
+• Round 5 (31%): 626
+• Round 7 (25%): 144
+• Round 9 (20%): 11
+• Round 10 (18%): 1
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. They trained for 40 generations in caves that narrow as they go: every generation, 1,000 networks flew 3 random caves, the top 100 survived and were copied with small random changes. The 1,000 you see are the best of the last generation. They never saw this cave before.
+
+I picked each round's height so it is harder than the last. Everything after that is real: same 1,000 brains from round 1 to round 10, and the counts are exactly what happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
