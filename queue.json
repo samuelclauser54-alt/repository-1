@@ -1759,11 +1759,13 @@
     "id": "x-doge",
     "title": "1,000 AIs learning to fly through Dogecoin",
     "video": "x-doge.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-doge.jpg",
-    "comment": "The cave is Dogecoin's real weekly price, 2019 to Nov 2026 (log scale). Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is Dogecoin's real weekly price, 2019 to Nov 2026 (log scale). Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "17943527835404205",
+    "posted_at": "2026-11-29T23:01:59.895311+00:00"
   },
   {
     "id": "x-hello",
