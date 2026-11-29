@@ -1766,6 +1766,16 @@
     "comment": "The cave is the S&P 500's real weekly chart since 1993 (SPY, log scale). Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "x-coaster",
+    "title": "1,000 AIs learning to fly through a roller coaster",
+    "video": "x-coaster.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-coaster.jpg",
+    "comment": "The track is one I drew, not a real ride: lift hill, one big drop, camelbacks, bunny hops, twice. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
     "id": "x-nvda",
     "title": "1,000 AIs learning to fly through Nvidia",
     "video": "x-nvda.mp4",
