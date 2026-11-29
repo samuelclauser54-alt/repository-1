@@ -1906,5 +1906,15 @@
     "thumb_ms": 1200,
     "cover": "x-ladder.jpg",
     "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-ladder10k",
+    "title": "10,000 AIs vs a shrinking cave: last one standing",
+    "video": "x-ladder10k.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-ladder10k.jpg",
+    "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output."
   }
 ]
