@@ -1711,11 +1711,13 @@
     "id": "x-gme",
     "title": "1,000 AIs learning to fly through GameStop",
     "video": "x-gme.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-gme.jpg",
-    "comment": "The cave is GameStop's real weekly price, 2019 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is GameStop's real weekly price, 2019 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "17920521264494718",
+    "posted_at": "2026-11-29T15:02:58.906822+00:00"
   },
   {
     "id": "x-collatz",
