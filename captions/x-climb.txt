@@ -1,0 +1,14 @@
+1,000 AIs learning to fly up through a cave. 🦇
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. The cave keeps sloping up the whole way, so every climb fights gravity, and it gets narrower the deeper they go (from 6.8 units tall to 3).
+• Generation 1: 1 of 1,000 made it
+• Generation 3: 178 of 1,000 made it
+• Generation 5: 769 of 1,000 made it
+• Generation 35: 927 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random caves and get one score: how far they got. The top 100 survive and are copied with small random changes. The 1,000 you see are that generation's best, in a cave they never trained in.
+
+Going up, the danger is the floor: in the best generation, 72 of the 73 crashes were on an uphill stretch, and 66 of them hit the floor. In generation 1, 958 of the 999 crashes happened in the first eighth of the cave.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
