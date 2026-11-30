@@ -2080,5 +2080,45 @@
     "status": "queued",
     "format": "physics",
     "thumb_ms": 3000
+  },
+  {
+    "id": "x-exread",
+    "title": "1,700 years to read what GPT-3 read",
+    "video": "x-exread.mp4",
+    "status": "queued",
+    "format": "explainer",
+    "thumb_ms": 500
+  },
+  {
+    "id": "x-bpaint",
+    "title": "Red vs blue: paint the circle",
+    "video": "x-bpaint.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 38500
+  },
+  {
+    "id": "x-bfission",
+    "title": "It splits in half every bounce",
+    "video": "x-bfission.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 20000
+  },
+  {
+    "id": "x-bspeed",
+    "title": "It gets 5% faster every bounce",
+    "video": "x-bspeed.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 35000
+  },
+  {
+    "id": "x-bgrow",
+    "title": "It grows every time it bounces",
+    "video": "x-bgrow.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 18000
   }
 ]
