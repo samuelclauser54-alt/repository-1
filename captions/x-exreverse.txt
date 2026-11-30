@@ -1,0 +1,10 @@
+GPT-4 knew Tom Cruise's mom. It didn't know her son. 🤖
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Researchers called it the reversal curse (Berglund et al., 2023). A model that learned "A is B" doesn't automatically know "B is A".
+
+In their test on real celebrities and their parents, GPT-4 named a celebrity's parent 79% of the time ("Who is Tom Cruise's mother?" → Mary Lee Pfeiffer), but named the celebrity from the parent only 33% of the time ("Who is Mary Lee Pfeiffer's son?").
+
+The reason: the internet mostly says it one way round, and a language model learns which words come next. The other direction is a road it rarely practiced.
+
+#ai #chatgpt #machinelearning #tech #coding

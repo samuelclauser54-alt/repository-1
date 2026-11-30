@@ -1,0 +1,18 @@
+1,000 AIs learned to beat the stock market. Then I tested them on 11 years they had never seen. 📉
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Each AI is a tiny neural network (8 inputs, 8 neurons, 1 output). Every day it sees the S&P 500's (SPY) past returns over 1, 5, 20, 60 and 200 days, its 20-day volatility, and how far the price is from its 50- and 200-day averages. It outputs how much of its money to keep in SPY; the rest sits in cash. Every trade costs 0.05%.
+
+Training: real daily prices, 2000 to 2014. Every generation, 3,000 AIs trade those years and the 300 that grew $1 the most survive and are copied with small random changes.
+• Generation 1: 89 of the top 1,000 beat just holding
+• Generation 3: 1,000 of 1,000
+• Generation 60: 1,000 of 1,000. The typical one turned $1 into $11.19. Holding made $1.86.
+
+Then 2015 to November 2026, years they never saw:
+• 0 of 1,000 beat just holding. Typical AI: $1 → $2.23. Holding: $1 → $4.30.
+
+Almost all of their training edge came from sidestepping two crashes they had already seen: 2000–2002 and 2008. They didn't learn the market, they memorized it. That's called overfitting, and it's the main reason backtests lie.
+
+Not financial advice.
+
+#ai #machinelearning #stockmarket #investing #quant

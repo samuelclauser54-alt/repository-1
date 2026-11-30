@@ -1,0 +1,10 @@
+100 balls, a ten-thousandth of a pixel apart. 🌈
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+All 100 balls start in a row a millionth of a pixel apart (0.0001 px for the whole row), with the same speed and direction, under gravity in a circle. For 15 seconds they look like one ball. Then the tiny difference doubles and doubles, and they scatter across the whole circle.
+
+Gap between the farthest two: 0.0009 px at 4 s, 0.19 px at 16 s, 39 px at 19 s, over 1,000 px by 28 s.
+
+That's chaos, the butterfly effect: a tiny change in where you start becomes a completely different path. It's why weather can't be forecast weeks ahead.
+
+#physics #chaos #simulation #satisfying #math

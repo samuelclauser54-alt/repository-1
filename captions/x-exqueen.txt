@@ -1,0 +1,10 @@
+King − man + woman = queen. In AI, that's real math. 👑
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+AI models turn every word into a long list of numbers (an embedding). Words used in similar ways end up close together: cat near dog, Paris near London.
+
+Directions carry meaning too. The step from "man" to "woman" is roughly the same as from "king" to "queen". So king − man + woman lands nearest to queen.
+
+Google researchers showed this in 2013 with word2vec (Mikolov et al.). The map in the video is a 2-D sketch; the real embeddings had hundreds of numbers per word.
+
+#ai #chatgpt #machinelearning #tech #coding
