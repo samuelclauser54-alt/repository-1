@@ -2018,5 +2018,55 @@
     "status": "queued",
     "format": "explainer",
     "thumb_ms": 500
+  },
+  {
+    "id": "x-trade",
+    "title": "1,000 AIs learned to beat the stock market. Then I tested them on years they never saw.",
+    "video": "x-trade.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 10200,
+    "cover": "x-trade.jpg",
+    "comment": "Code details: daily SPY closes from Yahoo Finance, train 2000\u20132014, test 2015\u2013Nov 2026, 0.05% cost per trade, position = fraction in SPY (no shorting, no leverage). Same result pattern on 3 seeds is the next check."
+  },
+  {
+    "id": "x-bchaos",
+    "title": "100 balls, a ten-thousandth of a pixel apart",
+    "video": "x-bchaos.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 30000
+  },
+  {
+    "id": "x-exreverse",
+    "title": "GPT-4 knew Tom Cruise's mom, not her son",
+    "video": "x-exreverse.mp4",
+    "status": "queued",
+    "format": "explainer",
+    "thumb_ms": 500
+  },
+  {
+    "id": "x-brings",
+    "title": "Can one ball escape 12 spinning rings?",
+    "video": "x-brings.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 1500
+  },
+  {
+    "id": "x-exqueen",
+    "title": "King - man + woman = queen",
+    "video": "x-exqueen.mp4",
+    "status": "queued",
+    "format": "explainer",
+    "thumb_ms": 500
+  },
+  {
+    "id": "x-bescape",
+    "title": "24 balls, one tiny exit",
+    "video": "x-bescape.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 3000
   }
 ]
