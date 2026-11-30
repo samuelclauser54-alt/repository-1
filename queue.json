@@ -2064,7 +2064,7 @@
     "video": "x-super.mp4",
     "status": "queued",
     "format": "ai-learns",
-    "thumb_ms": 14000,
+    "thumb_ms": 15200,
     "cover": "x-super.jpg",
     "comment": "Paper: Toy Models of Superposition, Elhage et al. 2022 (transformer-circuits.pub). This is the n=5, m=2 case with equal importance; sparse run uses 95% sparsity."
   },
@@ -2100,7 +2100,7 @@
     "video": "x-grok.mp4",
     "status": "queued",
     "format": "ai-learns",
-    "thumb_ms": 13000,
+    "thumb_ms": 14200,
     "cover": "x-grok.jpg",
     "comment": "Papers: Power et al. 2022 (grokking), Nanda et al. 2023 (the circle / Fourier mechanism). Mine: (a+b) mod 97, 30% train split, embedding + 256-unit MLP, AdamW wd=1, full batch. Reproduced on 2 seeds."
   },
