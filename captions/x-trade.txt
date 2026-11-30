@@ -11,7 +11,7 @@ Training: real daily prices, 2000 to 2014. Every generation, 3,000 AIs trade tho
 Then 2015 to November 2026, years they never saw:
 • 0 of 1,000 beat just holding. Typical AI: $1 → $2.23. Holding: $1 → $4.30.
 
-Almost all of their training edge came from sidestepping two crashes they had already seen: 2000–2002 and 2008. They didn't learn the market, they memorized it. That's called overfitting, and it's the main reason backtests lie.
+Almost all of their training edge came from sidestepping two crashes they had already seen: 2000–2002 and 2008. They didn't learn the market, they memorized it. That's called overfitting, and it's the main reason backtests lie. (Same result on 3 different random seeds.)
 
 Not financial advice.
 

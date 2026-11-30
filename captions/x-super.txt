@@ -1,0 +1,14 @@
+I gave an AI 2 neurons and 5 things to remember. Watch where it puts them. 🧠
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+This is a real experiment from Anthropic's research paper "Toy Models of Superposition" (Elhage et al., 2022), which I re-ran myself.
+
+The AI has to squeeze 5 inputs through 2 neurons and rebuild all 5 on the other side. Each arrow shows how one thing is stored: its direction in the space of the 2 neurons.
+• When all 5 things show up all the time, it keeps 2 of them at right angles and basically gives up on the other 3 (it just guesses their average).
+• When each thing is rare (each shows up 5% of the time), it stores all 5, spread evenly as a pentagon. Because two of them rarely show up together, the overlap rarely causes mistakes.
+
+Storing more things than you have neurons is called superposition. Real AI models seem to do this at huge scale, which is why a single neuron often responds to several unrelated things. That's one of the big reasons AI brains are so hard to read, and why researchers at Anthropic build tools to pull the stored things back apart.
+
+Setup: x → ReLU(WᵀWx + b), 5 inputs, 2 hidden numbers, all 5 things equally important, 12,000 training steps with Adam. "Stored" means its arrow is longer than 0.7. The pentagon showed up on all 3 random seeds I tried.
+
+#ai #machinelearning #anthropic #neuralnetwork #interpretability
