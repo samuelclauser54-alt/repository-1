@@ -2281,6 +2281,14 @@
     "thumb_ms": 500
   },
   {
+    "id": "h3-tunnel",
+    "title": "What if you jumped through the Earth?",
+    "video": "h3-tunnel.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 400
+  },
+  {
     "id": "x-exdice",
     "title": "Why ChatGPT never gives the same answer twice",
     "video": "x-exdice.mp4",
@@ -2294,6 +2302,54 @@
     "video": "x-exstraw.mp4",
     "status": "queued",
     "format": "explainer",
+    "thumb_ms": 500
+  },
+  {
+    "id": "h3-igloo",
+    "title": "An igloo you can actually sleep in",
+    "video": "h3-igloo.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 400
+  },
+  {
+    "id": "h3-blackhole",
+    "title": "What if you fell into a black hole?",
+    "video": "h3-blackhole.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 500
+  },
+  {
+    "id": "h3-toilet",
+    "title": "What happens when you flush a toilet",
+    "video": "h3-toilet.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 500
+  },
+  {
+    "id": "h3-container",
+    "title": "Shipping container tiny home",
+    "video": "h3-container.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 500
+  },
+  {
+    "id": "h3-escalator",
+    "title": "Where escalator steps go",
+    "video": "h3-escalator.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 600
+  },
+  {
+    "id": "h3-anc",
+    "title": "How noise cancelling deletes sound",
+    "video": "h3-anc.mp4",
+    "status": "queued",
+    "format": "how3d",
     "thumb_ms": 500
   }
 ]

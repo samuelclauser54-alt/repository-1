@@ -1,0 +1,8 @@
+How noise cancelling headphones delete sound 🎧
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Sound is waves of air pressure. A microphone on the outside of the earcup picks up the incoming noise, and a chip computes the opposite wave (inverted: every high becomes a low) and plays it through the speaker. Noise plus anti-noise add up to almost nothing: destructive interference. The processing updates tens of thousands of times a second. It works best on steady low rumbles like plane engines; sudden or high-pitched sounds like voices are harder to predict and cancel.
+
+What should I open up next? 👇
+
+#howitworks #physics #science #3danimation #headphones
