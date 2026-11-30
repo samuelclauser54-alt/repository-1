@@ -1,0 +1,13 @@
+What happens inside your car's engine every time you press the gas 🚗
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every cylinder repeats four strokes (the Otto cycle, 1876):
+1. Suck (intake): the piston drops and pulls in air and fuel.
+2. Squeeze (compression): it rises and compresses the mix.
+3. Bang (power): the spark plug fires and the burning gas drives the piston down.
+4. Blow (exhaust): it rises again and pushes the exhaust out.
+The connecting rods turn the pistons' up-and-down into the crankshaft's rotation. In a 4-cylinder engine they fire in the order 1-3-4-2, so there's always a cylinder pushing. At 3,000 rpm, each cylinder fires 25 times a second.
+
+Which machine should I open up next? 👇
+
+#howitworks #engineering #cars #3danimation #science

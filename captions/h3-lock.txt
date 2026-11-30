@@ -1,0 +1,10 @@
+What actually happens inside a lock when you turn your key 🔑
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+A pin-tumbler lock has a row of spring-loaded pins, and each one is split in two. With no key, the top halves sit across the gap between the turning core (the plug) and the housing, so the core can't rotate. That gap is the shear line. A wrong key stops the splits at the wrong heights. The right key's cuts lift every split exactly to the shear line, so nothing crosses the gap and the core turns.
+
+Linus Yale Jr. patented the cylinder pin-tumbler lock in the 1860s, building on his father's design. Most front doors still use it.
+
+Which everyday object should I open up next? 👇
+
+#howitworks #engineering #3danimation #science #lock

@@ -2045,6 +2045,14 @@
     "comment": "A made-up track: big drop, camelbacks, bunny hops, brakes, twice. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "h3-nospin",
+    "title": "What if the Earth stopped spinning?",
+    "video": "h3-nospin.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 1200
+  },
+  {
     "id": "x-bspeed",
     "title": "It gets 5% faster every bounce",
     "video": "x-bspeed.mp4",
@@ -2062,6 +2070,14 @@
     "thumb_ms": 1200,
     "cover": "x-bouncew.jpg",
     "comment": "Each bounce comes back at 85% of the speed, 72% of the height. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "h3-lock",
+    "title": "What happens inside a lock when you turn your key",
+    "video": "h3-lock.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 1900
   },
   {
     "id": "x-exguess",
@@ -2090,6 +2106,14 @@
     "thumb_ms": 3000
   },
   {
+    "id": "h3-engine",
+    "title": "What happens inside your car's engine",
+    "video": "h3-engine.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 600
+  },
+  {
     "id": "x-wavy",
     "title": "100 AIs learning to fly through a wild cave",
     "video": "x-wavy.mp4",
@@ -2107,6 +2131,14 @@
     "format": "physics",
     "thumb_ms": 31600,
     "note": "cold open recut 11-30"
+  },
+  {
+    "id": "h3-treeroom",
+    "title": "Building a secret room inside a hollow tree",
+    "video": "h3-treeroom.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 800
   },
   {
     "id": "x-grok",
@@ -2137,6 +2169,14 @@
     "thumb_ms": 500
   },
   {
+    "id": "h3-microwave",
+    "title": "What your microwave actually does to food",
+    "video": "h3-microwave.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 400
+  },
+  {
     "id": "x-ladder10k",
     "title": "10,000 AIs vs a shrinking cave: last one standing",
     "video": "x-ladder10k.mp4",
@@ -2154,6 +2194,14 @@
     "format": "physics",
     "thumb_ms": 18900,
     "note": "cold open recut 11-30"
+  },
+  {
+    "id": "h3-zipper",
+    "title": "What's actually happening inside a zipper",
+    "video": "h3-zipper.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 1200
   },
   {
     "id": "x-exreverse",
@@ -2182,6 +2230,14 @@
     "thumb_ms": 20000
   },
   {
+    "id": "h3-fridge",
+    "title": "Your fridge doesn't make cold",
+    "video": "h3-fridge.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 600
+  },
+  {
     "id": "x-coinsw",
     "title": "1,000 AIs learning to fly through 200 coin flips",
     "video": "x-coinsw.mp4",
@@ -2198,6 +2254,14 @@
     "status": "queued",
     "format": "explainer",
     "thumb_ms": 500
+  },
+  {
+    "id": "h3-speaker",
+    "title": "How a speaker turns electricity into music",
+    "video": "h3-speaker.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 600
   },
   {
     "id": "x-bpaint",
