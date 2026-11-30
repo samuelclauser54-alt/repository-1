@@ -1971,64 +1971,28 @@
     "id": "x-bsides",
     "title": "It gains a side every bounce",
     "video": "x-bsides.mp4",
-    "status": "held",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 17500,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
-  },
-  {
-    "id": "x-bchaos",
-    "title": "100 balls, a ten-thousandth of a pixel apart",
-    "video": "x-bchaos.mp4",
-    "status": "held",
-    "format": "physics",
-    "thumb_ms": 30000,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
-  },
-  {
-    "id": "x-bpaint",
-    "title": "Red vs blue: paint the circle",
-    "video": "x-bpaint.mp4",
-    "status": "held",
-    "format": "physics",
-    "thumb_ms": 38500,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
-  },
-  {
-    "id": "x-bspeed",
-    "title": "It gets 5% faster every bounce",
-    "video": "x-bspeed.mp4",
-    "status": "held",
-    "format": "physics",
-    "thumb_ms": 35000,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
-  },
-  {
-    "id": "x-bgrow",
-    "title": "It grows every time it bounces",
-    "video": "x-bgrow.mp4",
-    "status": "held",
-    "format": "physics",
-    "thumb_ms": 18000,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
+    "note": "weak climax too; cold open cannot fix (11-30)"
   },
   {
     "id": "x-bshrink",
     "title": "The circle shrinks every bounce",
     "video": "x-bshrink.mp4",
-    "status": "held",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 36000,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
+    "note": "weak climax too; cold open cannot fix (11-30)"
   },
   {
     "id": "x-bhex",
     "title": "The hexagon spins faster every bounce",
     "video": "x-bhex.mp4",
-    "status": "held",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 24500,
-    "note": "frame 1 = one dot in empty shape; recut with cold open (11-30)"
+    "note": "weak climax too; cold open cannot fix (11-30)"
   },
   {
     "id": "x-trade",
@@ -2069,6 +2033,15 @@
     "comment": "Paper: Toy Models of Superposition, Elhage et al. 2022 (transformer-circuits.pub). This is the n=5, m=2 case with equal importance; sparse run uses 95% sparsity."
   },
   {
+    "id": "x-bspeed",
+    "title": "It gets 5% faster every bounce",
+    "video": "x-bspeed.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 36600,
+    "note": "cold open recut 11-30"
+  },
+  {
     "id": "x-exguess",
     "title": "Why AI makes things up",
     "video": "x-exguess.mp4",
@@ -2093,6 +2066,15 @@
     "thumb_ms": 1200,
     "cover": "x-wavy.jpg",
     "comment": "The walls swing 1.8x as far as my first cave. 500 networks per generation, top 40 survive. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-bchaos",
+    "title": "100 balls, a ten-thousandth of a pixel apart",
+    "video": "x-bchaos.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 31600,
+    "note": "cold open recut 11-30"
   },
   {
     "id": "x-grok",
@@ -2123,12 +2105,21 @@
     "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
-    "id": "x-bfission",
-    "title": "It splits in half every bounce",
-    "video": "x-bfission.mp4",
+    "id": "x-bgrow",
+    "title": "It grows every time it bounces",
+    "video": "x-bgrow.mp4",
     "status": "queued",
     "format": "physics",
-    "thumb_ms": 20000
+    "thumb_ms": 18900,
+    "note": "cold open recut 11-30"
+  },
+  {
+    "id": "x-exreverse",
+    "title": "GPT-4 knew Tom Cruise's mom, not her son",
+    "video": "x-exreverse.mp4",
+    "status": "queued",
+    "format": "explainer",
+    "thumb_ms": 500
   },
   {
     "id": "x-climb",
@@ -2141,12 +2132,12 @@
     "comment": "The cave slopes up the whole way and narrows from 6.8 to 3 units. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
-    "id": "x-exreverse",
-    "title": "GPT-4 knew Tom Cruise's mom, not her son",
-    "video": "x-exreverse.mp4",
+    "id": "x-bfission",
+    "title": "It splits in half every bounce",
+    "video": "x-bfission.mp4",
     "status": "queued",
-    "format": "explainer",
-    "thumb_ms": 500
+    "format": "physics",
+    "thumb_ms": 20000
   },
   {
     "id": "x-exqueen",
@@ -2155,6 +2146,15 @@
     "status": "queued",
     "format": "explainer",
     "thumb_ms": 500
+  },
+  {
+    "id": "x-bpaint",
+    "title": "Red vs blue: paint the circle",
+    "video": "x-bpaint.mp4",
+    "status": "queued",
+    "format": "physics",
+    "thumb_ms": 40100,
+    "note": "cold open recut 11-30"
   },
   {
     "id": "x-exread",
