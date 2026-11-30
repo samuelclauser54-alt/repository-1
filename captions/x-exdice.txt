@@ -1,0 +1,10 @@
+Why ChatGPT never gives the same answer twice 🎲
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+For each next word, a language model gives every word it knows a score, turns the scores into odds, and then picks one at random using those odds, like rolling weighted dice. That's why the same question can get different answers.
+
+A setting called temperature reshapes the odds. Low temperature sharpens them, so the top word almost always wins (safe and repetitive). High temperature flattens them, so unlikely words win more often (creative, or weird).
+
+The odds in the video are an example for three words. Here's how temperature 0.5 and 2.0 reshape 70% / 10% / 1%: low → 98 / 2 / ~0, high → 67 / 25 / 8.
+
+#ai #chatgpt #machinelearning #tech #coding

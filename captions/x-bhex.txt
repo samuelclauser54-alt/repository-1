@@ -1,0 +1,8 @@
+The hexagon spins 5% faster every bounce. 🔷
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+A ball with gravity inside a spinning hexagon. The walls move, so each bounce kicks the ball along with them, and every bounce makes the hexagon spin 5% faster.
+
+It started at about 6 RPM. After 87 bounces it was at 400 RPM and the ball got flung around the walls.
+
+#physics #simulation #satisfying #coding #math

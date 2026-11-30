@@ -1,0 +1,8 @@
+The circle shrinks every time it bounces. 🟢
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every bounce makes the circle 3.5% smaller. The ball keeps its speed, so the smaller the circle, the faster it hits the wall again… which shrinks it faster.
+
+It took 80 bounces and 39 seconds to squeeze the circle down to 6% of its size, where the ball is stuck.
+
+#physics #simulation #satisfying #coding #math
