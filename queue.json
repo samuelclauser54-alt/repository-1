@@ -2016,6 +2016,16 @@
     "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "x-grok",
+    "title": "I trained an AI on clock math. It memorized everything, then suddenly understood (grokking)",
+    "video": "x-grok.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 13000,
+    "cover": "x-grok.jpg",
+    "comment": "Papers: Power et al. 2022 (grokking), Nanda et al. 2023 (the circle / Fourier mechanism). Mine: (a+b) mod 97, 30% train split, embedding + 256-unit MLP, AdamW wd=1, full batch. Reproduced on 2 seeds."
+  },
+  {
     "id": "x-exstraw",
     "title": "Why ChatGPT can't count the R's in strawberry",
     "video": "x-exstraw.mp4",
