@@ -1771,11 +1771,13 @@
     "id": "x-hello",
     "title": "1,000 AIs learning to fly through “Hello, world”",
     "video": "x-hello.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-hello.jpg",
-    "comment": "Cave height = loudness of a computer voice saying it, every 12 ms. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Cave height = loudness of a computer voice saying it, every 12 ms. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18091816073287676",
+    "posted_at": "2026-11-30T01:02:02.857842+00:00"
   },
   {
     "id": "x-sine",
