@@ -1,0 +1,10 @@
+Why does AI make things up? 🤖
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Language models are trained to predict the next word, not to check facts. Then they're scored mostly on accuracy, like a multiple-choice test: a guess is sometimes right, and "I don't know" scores zero every time. So guessing wins.
+
+That's the argument of OpenAI's 2025 paper "Why Language Models Hallucinate", which used a person's birthday as the example: a guessed date is right about 1 time in 365. Saying "I don't know" never scores.
+
+The fix they proposed: take points off for confident wrong answers, so admitting uncertainty stops being the losing move.
+
+#ai #chatgpt #machinelearning #tech #coding

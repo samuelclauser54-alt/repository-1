@@ -1,0 +1,10 @@
+Why AI kept saying 9.11 is bigger than 9.9 🤖
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+AI models don't read numbers digit by digit. Text is chopped into tokens first. With GPT-4o's tokenizer, "9.11" becomes three tokens: 9 · . · 11 (ids 24, 13, 994), and "9.9" becomes 9 · . · 9 (ids 24, 13, 24).
+
+So after the dot, the model is comparing the token 11 with the token 9, and 11 is bigger. It has also seen that pattern a lot in software versions, where 3.11 comes after 3.9.
+
+Newer reasoning models usually get it right by lining up the digits first: 9.90 vs 9.11.
+
+#ai #chatgpt #machinelearning #tech #coding

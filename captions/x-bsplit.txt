@@ -1,0 +1,10 @@
+1 ball. 30 seconds. 1,100 balls. 🔴
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The only rule: when a ball hits the wall, it makes a copy of itself that flies off at a slightly different angle (each ball can split at most once every 0.9 seconds). One becomes 2, 2 become 4… it's doubling, so it looks like nothing is happening for 15 seconds and then the whole circle fills at once.
+
+It hit 1,100 balls at 29.8 seconds, after 2,335 bounces.
+
+That's exponential growth: slow, slow, slow, then everything.
+
+#physics #simulation #satisfying #coding #math

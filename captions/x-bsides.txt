@@ -1,0 +1,8 @@
+It gains a side every time it bounces. 🔺
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+It starts as a triangle. Every bounce adds one side: 3, 4, 5… and the shape gets rounder each time.
+
+21 bounces later it has 24 sides. At what point did it start looking like a circle to you?
+
+#physics #simulation #satisfying #coding #math

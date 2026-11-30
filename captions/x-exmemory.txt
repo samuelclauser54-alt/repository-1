@@ -1,0 +1,10 @@
+ChatGPT doesn't actually remember you. 🤖
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+A language model's weights don't change while you chat. Every time you hit send, the app sends the whole conversation back to the model from the top, and it re-reads all of it before writing the next reply.
+
+There's a limit to how much it can read at once (the context window). For GPT-4o it's about 128,000 tokens. Past that, the oldest messages get cut or summarized.
+
+Even the "memory" feature works by saving short notes about you and adding them to what the model reads at the start of each chat.
+
+#ai #chatgpt #machinelearning #tech #coding
