@@ -1,0 +1,14 @@
+1,000 AIs learning to fly through a roller coaster. 🎢
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The cave follows a roller-coaster track I drew (not a real ride). It starts near the top of the lift hill: one big drop, two camelback hills, bunny hops, the brakes, then a second lap. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 0 of 1,000 made it
+• Generation 10: 156 of 1,000 made it
+• Generation 20: 383 of 1,000 made it
+• Generation 68: 587 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+The first drop is the killer: in the best generation, 336 of the 413 crashes happened on the big drop and the climb out of it. In generation 1, 780 of 1,000 crashed going over the top of the first hill.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

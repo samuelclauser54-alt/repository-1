@@ -1,0 +1,14 @@
+1,000 AIs learning to follow a bouncing ball. 🏀
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The cave is the path of a ball dropped from the roof: every bounce comes back at 85% of the speed, so it's 72% as high as the one before. Real projectile arcs, computed, smoothed a little at each bounce. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 0 of 1,000 made it
+• Generation 4: 313 of 1,000 made it
+• Generation 29: 672 of 1,000 made it
+• Generation 53: 747 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+In the best generation, 249 of the 253 crashes happened on the first fall or the start of the first bounce. After that the bounces are small enough to be easy. In generation 1, 680 of 1,000 crashed on the very first fall.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

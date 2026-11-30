@@ -1,0 +1,14 @@
+1,000 AIs learning to fly over the 10 tallest buildings in the world. 🏙️
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Shortest to tallest: CITIC Tower 528 m, Tianjin CTF 530, Guangzhou CTF 530, One World Trade Center 541, Lotte World Tower 555, Ping An 599, Abraj Al-Bait 601, Shanghai Tower 632, Merdeka 118 679, Burj Khalifa 828. Heights are real and to scale; the tower shapes are simple spikes. Every flyer moves forward on its own; the only control is the engine. Touch a wall and you're out.
+• Generation 1: 0 of 1,000 made it
+• Generation 10: 208 of 1,000 made it
+• Generation 28: 440 of 1,000 made it
+• Generation 75: 650 of 1,000 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It feels how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 1,000 networks fly 3 random stretches of the same shape (some played backwards) and get one score: how far they got. The top 80 survive and are copied with small random changes. The 1,000 you see are that generation's best, flying it from the start.
+
+Generation 1 never got far: 975 of 1,000 crashed on the first tower, CITIC Tower. In the best generation the last two did most of the damage: 171 of the 350 crashes were on the Burj Khalifa and 88 on Merdeka 118.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
