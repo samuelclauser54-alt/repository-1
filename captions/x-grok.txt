@@ -1,0 +1,13 @@
+I trained an AI on clock math. It memorized every answer, understood nothing... then suddenly got it. 🕐
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The task: (a + b) on a 97-hour clock. Example: 60 + 50 = 13, because you wrap around after 96. There are 9,409 possible questions. The AI practiced on 30% of them and never saw the rest.
+• Step 1,000: 100% on the questions it practiced, 0% on new ones. Pure memorization.
+• Steps 1,000 to 8,000: still about 0% on new questions.
+• Around step 9,000 it starts getting new ones right, and by step 15,000 it's at 99%.
+
+The middle shows what's happening inside: each dot is how the AI stores one of the numbers 0 to 96. It starts as a random cloud and ends as a circle, a clock. The AI found that adding on a clock is just rotating around a circle. (The numbers aren't in order around it: adding 1 jumps 11 notches around the circle. That's still a perfectly good clock.)
+
+This sudden jump from memorizing to understanding is called grokking. It was first reported by OpenAI researchers (Power et al., 2022), and Neel Nanda and colleagues later showed that models solve it with exactly this kind of circle (Nanda et al., 2023). I re-ran it with a small network (one learned vector per number → 256 neurons → answer), AdamW with weight decay. It happened on both seeds I tried.
+
+#ai #machinelearning #neuralnetwork #grokking #math
