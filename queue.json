@@ -1927,9 +1927,11 @@
     "id": "x-bsplit",
     "title": "When it bounces, it multiplies",
     "video": "x-bsplit.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "physics",
-    "thumb_ms": 29500
+    "thumb_ms": 29500,
+    "media_id": "18193856875409790",
+    "posted_at": "2026-11-30T15:02:19.670359+00:00"
   },
   {
     "id": "x-ladder",
