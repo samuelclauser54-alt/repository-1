@@ -1,0 +1,8 @@
+It gets 5% faster every bounce. ⚡
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+One ball, no gravity, and every bounce makes it 5% faster. The lines are its path, drawn bounce to bounce.
+
+5% doesn't sound like much, but it compounds: after 99 bounces it was moving 125x faster than at the start (1.05^99 ≈ 125). That's how compound interest works too.
+
+#physics #simulation #satisfying #coding #math

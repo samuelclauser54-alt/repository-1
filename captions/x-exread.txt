@@ -1,0 +1,10 @@
+It would take you 1,700 years to read what GPT-3 read. 📚
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+GPT-3 (OpenAI, 2020) was trained on about 300 billion tokens. At roughly 0.75 words per token, that's about 225 billion words.
+
+A typical reading speed is about 250 words a minute. 225 billion ÷ 250 = 900 million minutes ≈ 1,712 years of reading with no sleep and no breaks. To finish today you'd have had to start around the year 314.
+
+Newer models read far more: Meta trained Llama 3 on over 15 trillion tokens, about 50 times as much.
+
+#ai #chatgpt #machinelearning #tech #books

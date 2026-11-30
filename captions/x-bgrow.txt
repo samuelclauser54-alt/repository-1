@@ -1,0 +1,8 @@
+It grows a little every time it bounces. 🟠
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every bounce adds 4.5 pixels to the ball's radius. Gravity pulls it down, and no energy is lost on a bounce.
+
+It filled the circle after 98 bounces in 24 seconds. Watch the bounces speed up at the end: the bigger it gets, the less room it has, so it hits the wall more and more often.
+
+#physics #simulation #satisfying #coding #math
