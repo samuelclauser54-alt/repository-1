@@ -1932,6 +1932,16 @@
     "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "x-dive",
+    "title": "1,000 AIs learning to fly down into a cave",
+    "video": "x-dive.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-dive.jpg",
+    "comment": "The cave slopes down the whole way and narrows from 6.8 to 3 units. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
     "id": "x-wavy",
     "title": "100 AIs learning to fly through a wild cave",
     "video": "x-wavy.mp4",
@@ -1950,5 +1960,15 @@
     "thumb_ms": 1200,
     "cover": "x-ladder10k.jpg",
     "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output."
+  },
+  {
+    "id": "x-climb",
+    "title": "1,000 AIs learning to fly up through a cave",
+    "video": "x-climb.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-climb.jpg",
+    "comment": "The cave slopes up the whole way and narrows from 6.8 to 3 units. Network: 9 inputs, 8 neurons, 1 output."
   }
 ]
