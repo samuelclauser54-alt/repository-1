@@ -1793,121 +1793,133 @@
     "id": "x-mandel",
     "title": "1,000 AIs learning to fly over the Mandelbrot set",
     "video": "x-mandel.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-mandel.jpg",
-    "comment": "The cave is the top edge of the set from -2 to 0.47. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is the top edge of the set from -2 to 0.47. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-stairs",
     "title": "1,000 AIs learning to fly through a staircase",
     "video": "x-stairs.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-stairs.jpg",
-    "comment": "Up 5 steps, down 5 steps, again and again. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Up 5 steps, down 5 steps, again and again. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-depth",
     "title": "1,000 AIs learning to fly from the ocean floor to Everest",
     "video": "x-depth.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-depth.jpg",
-    "comment": "From 10,935 m below sea level to 8,849 m above. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "From 10,935 m below sea level to 8,849 m above. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-spx",
     "title": "1,000 AIs learning to fly through the S&P 500",
     "video": "x-spx.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-spx.jpg",
-    "comment": "The cave is the S&P 500's real weekly chart since 1993 (SPY, log scale). Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is the S&P 500's real weekly chart since 1993 (SPY, log scale). Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-bounce",
     "title": "1,000 AIs learning to follow a bouncing ball",
     "video": "x-bounce.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-bounce.jpg",
-    "comment": "Each bounce comes back at 85% of the speed, 72% of the height. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Each bounce comes back at 85% of the speed, 72% of the height. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-coaster",
     "title": "1,000 AIs learning to fly through a roller coaster",
     "video": "x-coaster.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-coaster.jpg",
-    "comment": "The track is one I drew, not a real ride: lift hill, one big drop, camelbacks, bunny hops, twice. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The track is one I drew, not a real ride: lift hill, one big drop, camelbacks, bunny hops, twice. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-lightning",
     "title": "1,000 AIs learning to fly through a lightning bolt",
     "video": "x-lightning.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-lightning.jpg",
-    "comment": "Bolt drawn by midpoint displacement, 9 levels of kinks. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Bolt drawn by midpoint displacement, 9 levels of kinks. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-nvda",
     "title": "1,000 AIs learning to fly through Nvidia",
     "video": "x-nvda.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-nvda.jpg",
-    "comment": "The cave is Nvidia's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is Nvidia's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-towers",
     "title": "1,000 AIs learning to fly over the 10 tallest buildings",
     "video": "x-towers.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-towers.jpg",
-    "comment": "CITIC Tower 528 m up to Burj Khalifa 828 m, to scale. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "CITIC Tower 528 m up to Burj Khalifa 828 m, to scale. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-coins",
     "title": "1,000 AIs learning to fly through 200 coin flips",
     "video": "x-coins.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-coins.jpg",
-    "comment": "105 heads, 95 tails. Heads = up, tails = down. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "105 heads, 95 tails. Heads = up, tails = down. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-tsla",
     "title": "1,000 AIs learning to fly through Tesla",
     "video": "x-tsla.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-tsla.jpg",
-    "comment": "The cave is Tesla's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The cave is Tesla's real weekly price, 2015 to Nov 2026 (split-adjusted, log scale). Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-grow",
     "title": "1,000 AIs learning to fly through a growing wave",
     "video": "x-grow.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-grow.jpg",
-    "comment": "The wave ends about 10x taller than it starts. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "The wave ends about 10x taller than it starts. Network: 9 inputs, 8 neurons, 1 output.",
+    "hold_reason": "thin/flat shape cave; shape caves flopped 29-35% skip Nov 29"
   },
   {
     "id": "x-ladder",
