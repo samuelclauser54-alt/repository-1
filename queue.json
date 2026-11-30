@@ -1949,9 +1949,11 @@
     "id": "x-exnine",
     "title": "Why AI said 9.11 > 9.9",
     "video": "x-exnine.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "media_id": "18112976669217566",
+    "posted_at": "2026-11-30T19:01:58.519400+00:00"
   },
   {
     "id": "x-dive",
