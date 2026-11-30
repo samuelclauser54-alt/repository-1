@@ -1937,11 +1937,13 @@
     "id": "x-ladder",
     "title": "1,000 AIs vs a shrinking cave: last one standing",
     "video": "x-ladder.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-ladder.jpg",
-    "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Cave height each round (vs round 1): 100, 50, 37, 33, 31, 27, 25, 23, 20, 18%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18440947522147338",
+    "posted_at": "2026-11-30T17:03:03.893049+00:00"
   },
   {
     "id": "x-exnine",
