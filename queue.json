@@ -2331,6 +2331,16 @@
     "comment": "The cave slopes up the whole way and narrows from 6.8 to 3 units. Network: 9 inputs, 8 neurons, 1 output."
   },
   {
+    "id": "x-induct",
+    "title": "Induction heads: an AI learns to learn",
+    "video": "x-induct.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 9500,
+    "cover": "x-induct.jpg",
+    "comment": "Setup + paper in the caption. Comment TRAIN for the train-your-own-AI link"
+  },
+  {
     "id": "x-bfission",
     "title": "It splits in half every bounce",
     "video": "x-bfission.mp4",
