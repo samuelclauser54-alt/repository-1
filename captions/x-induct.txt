@@ -1,0 +1,13 @@
+Anthropic researchers found the exact moment an AI learns to use what's in front of it. I recreated it with a tiny AI. 🧠
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The test: the AI reads a random sequence of symbols (the top row), then the same sequence again (bottom row). The first time through, there's nothing to predict. The second time, you can predict every symbol if you think to look back.
+• The lines show where the AI is looking (its attention) while it guesses each bottom tile.
+• For about 1,000 training steps it guesses about as well as chance (2 to 10%), and it looks everywhere.
+• Then, in a few hundred steps, it jumps to 70% and then 93%. Every line snaps straight up to the tile's twin.
+
+The trick it invented: (1) find where you saw the current symbol before, (2) copy whatever came after it. That's two attention layers working together: one tags each symbol with the one before it, and the next uses that tag to find the match. Nobody programmed it. It showed up on its own, suddenly, and it happened between steps 1,000 and 1,250 on all 3 random seeds I tried.
+
+Anthropic calls these "induction heads." In "In-context Learning and Induction Heads" (Olsson et al., 2022), they found they form in a sudden phase change like this one, at the same moment models get much better at learning from their prompt. My version: a 2-layer, attention-only transformer, 64 symbols, sequences repeated at random gaps so it can't just memorize positions.
+
+#ai #machinelearning #anthropic #neuralnetwork #transformer
