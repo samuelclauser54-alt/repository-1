@@ -2197,9 +2197,11 @@
     "id": "x-exguess",
     "title": "Why AI makes things up",
     "video": "x-exguess.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "media_id": "17938596072413216",
+    "posted_at": "2026-12-01T23:02:08.602180+00:00"
   },
   {
     "id": "h3-mw2",
