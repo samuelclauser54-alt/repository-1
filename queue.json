@@ -2186,11 +2186,13 @@
     "id": "x-bouncew",
     "title": "1,000 AIs learning to follow a bouncing ball",
     "video": "x-bouncew.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-bouncew.jpg",
-    "comment": "Each bounce comes back at 85% of the speed, 72% of the height. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Each bounce comes back at 85% of the speed, 72% of the height. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18021762764745039",
+    "posted_at": "2026-12-01T21:00:49.496461+00:00"
   },
   {
     "id": "x-exguess",
