@@ -1,0 +1,14 @@
+1,000 gamblers, a coin that wins 60% of the time, $100 each. The only difference is how much they bet. 609 of them still lost money. 🪙
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+The rules: even-money bets, 60% chance to win every flip. Each gambler always bets the same percentage of whatever they have right now, from 1% up to 99%. Everyone flips their own coin 500 times.
+• Bet about 20%: the typical gambler went from $100 to $3.4 million, and none of them lost money.
+• Bet 60% or more: all 398 went broke (under $1).
+• At the start, the all-in gamblers are the richest by far. One loss wipes out almost everything they've built.
+• Past about 39%, you lose money in the long run even with the odds on your side, because a loss hurts more than an equal win helps.
+
+The best fraction is 2p − 1 = 2(0.6) − 1 = 20%. That's the Kelly criterion (John Kelly, Bell Labs, 1956). Ed Thorp used it for blackjack and then at his hedge fund, and quants still use versions of it to decide how big to bet.
+
+The white line is the typical (median) gambler at each bet size. A few lucky gamblers betting 25 to 35% ended even richer, but the typical one did best right at 20%.
+
+#quant #math #probability #investing #statistics
