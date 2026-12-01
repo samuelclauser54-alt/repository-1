@@ -2250,16 +2250,6 @@
     "comment": "Papers: Power et al. 2022 (grokking), Nanda et al. 2023 (the circle / Fourier mechanism). Mine: (a+b) mod 97, 30% train split, embedding + 256-unit MLP, AdamW wd=1, full batch. Reproduced on 2 seeds."
   },
   {
-    "id": "x-noise",
-    "title": "1,000 strategies on a coin-flip stock",
-    "video": "x-noise.mp4",
-    "status": "queued",
-    "format": "ai-learns",
-    "thumb_ms": 7000,
-    "cover": "x-noise.jpg",
-    "comment": "Full setup + the 20-stock repeat is in the caption. Comment TRAIN for the train-your-own-AI link"
-  },
-  {
     "id": "h3-smoke",
     "title": "Your smoke detector is slightly radioactive. On purpose",
     "video": "h3-smoke.mp4",
@@ -2303,6 +2293,16 @@
     "format": "physics",
     "thumb_ms": 18900,
     "note": "cold open recut 11-30"
+  },
+  {
+    "id": "x-noise",
+    "title": "1,000 strategies on a coin-flip stock",
+    "video": "x-noise.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 7000,
+    "cover": "x-noise.jpg",
+    "comment": "Full setup + the 20-stock repeat is in the caption. Comment TRAIN for the train-your-own-AI link"
   },
   {
     "id": "x-exreverse",
