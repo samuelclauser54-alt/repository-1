@@ -2163,11 +2163,13 @@
     "id": "x-coasterw",
     "title": "1,000 AIs learning to fly through a roller coaster",
     "video": "x-coasterw.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-coasterw.jpg",
-    "comment": "A made-up track: big drop, camelbacks, bunny hops, brakes, twice. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "A made-up track: big drop, camelbacks, bunny hops, brakes, twice. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18027289571714284",
+    "posted_at": "2026-12-01T17:02:21.995818+00:00"
   },
   {
     "id": "x-bspeed",
