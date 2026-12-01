@@ -2354,5 +2354,29 @@
     "status": "dropped",
     "format": "how3d",
     "thumb_ms": 500
+  },
+  {
+    "id": "h3-mw2",
+    "title": "There's a radio transmitter in your kitchen, and it's aimed at your lunch",
+    "video": "h3-mw2.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 900
+  },
+  {
+    "id": "h3-smoke",
+    "title": "Your smoke detector is slightly radioactive. On purpose",
+    "video": "h3-smoke.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 900
+  },
+  {
+    "id": "h3-tape",
+    "title": "The wobbly hook on your tape measure isn't broken",
+    "video": "h3-tape.mp4",
+    "status": "queued",
+    "format": "how3d",
+    "thumb_ms": 900
   }
 ]

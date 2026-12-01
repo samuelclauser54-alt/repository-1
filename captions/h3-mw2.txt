@@ -1,0 +1,8 @@
+There's a radio transmitter in your kitchen, and it's aimed at your lunch 📡
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+A magnetron (the same family of tube that powered WWII radar) makes ~1,000 W of microwaves at 2.45 GHz, the same band as Wi-Fi. A metal duct called a waveguide carries them into the box, where the metal walls trap them. The holes in the door screen are a few millimetres wide; the waves are ~12 cm long, so light gets out but the microwaves don't. Water molecules are polar (one end slightly +, one slightly −), so they twist to follow the field as it swings back and forth 2.45 billion times a second, and all that jostling is heat. Microwaves only reach about 1–2 cm into food; the middle heats by conduction. Standing waves make hot and cold spots, which is why the plate spins.
+
+What should I open up next? 👇
+
+#howitworks #physics #science #3danimation #microwave
