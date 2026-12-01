@@ -2175,10 +2175,12 @@
     "id": "x-bspeed",
     "title": "It gets 5% faster every bounce",
     "video": "x-bspeed.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "physics",
     "thumb_ms": 36600,
-    "note": "cold open recut 11-30"
+    "note": "cold open recut 11-30",
+    "media_id": "17919638847503337",
+    "posted_at": "2026-12-01T19:02:00.536466+00:00"
   },
   {
     "id": "x-bouncew",
