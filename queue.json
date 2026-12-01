@@ -2010,9 +2010,11 @@
     "id": "x-brings",
     "title": "Can one ball escape 12 spinning rings?",
     "video": "x-brings.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "physics",
-    "thumb_ms": 1500
+    "thumb_ms": 1500,
+    "media_id": "18078754157480684",
+    "posted_at": "2026-12-01T01:01:58.200948+00:00"
   },
   {
     "id": "x-cave100k",
