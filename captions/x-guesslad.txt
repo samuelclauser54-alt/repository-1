@@ -1,0 +1,18 @@
+How many of 1,000 AIs survive 10 rounds? Comment your guess BEFORE the end. 👇
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. Each round lasts 4.5 seconds, and every new round the cave gets tighter.
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. They trained for 40 generations in caves that narrow as they go: every generation, 1,000 networks flew 3 random caves, the top 100 survived and were copied with small random changes. They never saw this cave before.
+
+I picked each round's height so it is harder than the last. Everything after that is real: same 1,000 brains from round 1 to round 10.
+
+Spoiler, round by round (cave height):
+• Round 1 (100%): 986
+• Round 3 (27%): 850
+• Round 5 (21%): 510
+• Round 7 (17%): 150
+• Round 9 (14%): 14
+• Round 10 (13%): 3
+
+#ai #machinelearning #neuralnetwork #simulation #coding
