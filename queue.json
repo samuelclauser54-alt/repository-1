@@ -2225,9 +2225,10 @@
     "id": "x-bescape",
     "title": "24 balls, one tiny exit",
     "video": "x-bescape.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "physics",
-    "thumb_ms": 3000
+    "thumb_ms": 3000,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-wavy",
@@ -2243,20 +2244,21 @@
     "id": "x-bchaos",
     "title": "100 balls, a ten-thousandth of a pixel apart",
     "video": "x-bchaos.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 31600,
-    "note": "cold open recut 11-30"
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-grok",
     "title": "I trained an AI on clock math. It memorized everything, then suddenly understood (grokking)",
     "video": "x-grok.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 14200,
     "cover": "x-grok.jpg",
-    "comment": "Papers: Power et al. 2022 (grokking), Nanda et al. 2023 (the circle / Fourier mechanism). Mine: (a+b) mod 97, 30% train split, embedding + 256-unit MLP, AdamW wd=1, full batch. Reproduced on 2 seeds."
+    "comment": "Papers: Power et al. 2022 (grokking), Nanda et al. 2023 (the circle / Fourier mechanism). Mine: (a+b) mod 97, 30% train split, embedding + 256-unit MLP, AdamW wd=1, full batch. Reproduced on 2 seeds.",
+    "note": "12-01 -67: x-super (abstract ML visual) 303 views/60.6% skip; hold abstract ML until judged"
   },
   {
     "id": "h3-smoke",
@@ -2280,9 +2282,10 @@
     "id": "x-exmemory",
     "title": "ChatGPT doesn't remember you",
     "video": "x-exmemory.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-ladder10k",
@@ -2298,10 +2301,10 @@
     "id": "x-bgrow",
     "title": "It grows every time it bounces",
     "video": "x-bgrow.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 18900,
-    "note": "cold open recut 11-30"
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-noise",
@@ -2317,9 +2320,10 @@
     "id": "x-exreverse",
     "title": "GPT-4 knew Tom Cruise's mom, not her son",
     "video": "x-exreverse.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "h3-tape",
@@ -2343,19 +2347,21 @@
     "id": "x-induct",
     "title": "Induction heads: an AI learns to learn",
     "video": "x-induct.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "ai-learns",
     "thumb_ms": 9500,
     "cover": "x-induct.jpg",
-    "comment": "Setup + paper in the caption. Comment TRAIN for the train-your-own-AI link"
+    "comment": "Setup + paper in the caption. Comment TRAIN for the train-your-own-AI link",
+    "note": "12-01 -67: x-super (abstract ML visual) 303 views/60.6% skip; hold abstract ML until judged"
   },
   {
     "id": "x-bfission",
     "title": "It splits in half every bounce",
     "video": "x-bfission.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "physics",
-    "thumb_ms": 20000
+    "thumb_ms": 20000,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-coinsw",
@@ -2371,9 +2377,10 @@
     "id": "x-exqueen",
     "title": "King - man + woman = queen",
     "video": "x-exqueen.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "h3-spray",
@@ -2397,33 +2404,36 @@
     "id": "x-bpaint",
     "title": "Red vs blue: paint the circle",
     "video": "x-bpaint.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "physics",
     "thumb_ms": 40100,
-    "note": "cold open recut 11-30"
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-exread",
     "title": "1,700 years to read what GPT-3 read",
     "video": "x-exread.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-exdice",
     "title": "Why ChatGPT never gives the same answer twice",
     "video": "x-exdice.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   },
   {
     "id": "x-exstraw",
     "title": "Why ChatGPT can't count the R's in strawberry",
     "video": "x-exstraw.mp4",
-    "status": "queued",
+    "status": "dropped",
     "format": "explainer",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "note": "12-01 -67: lane failed frame-1 test (balls 37/29/38% skip incl. cold open; explainers 35/42%)"
   }
 ]
