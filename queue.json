@@ -2373,9 +2373,11 @@
     "id": "h3-smoke",
     "title": "Your smoke detector is slightly radioactive. On purpose",
     "video": "h3-smoke.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "how3d",
-    "thumb_ms": 900
+    "thumb_ms": 900,
+    "media_id": "18035910821884918",
+    "posted_at": "2026-12-02T17:02:22.423104+00:00"
   },
   {
     "id": "x-lightningw",
