@@ -2338,11 +2338,13 @@
     "id": "x-towersw",
     "title": "1,000 AIs learning to fly over the 10 tallest buildings",
     "video": "x-towersw.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-towersw.jpg",
-    "comment": "CITIC Tower 528 m up to Burj Khalifa 828 m, to scale. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "CITIC Tower 528 m up to Burj Khalifa 828 m, to scale. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18127618892049747",
+    "posted_at": "2026-12-02T03:02:02.042829+00:00"
   },
   {
     "id": "x-wavy",
