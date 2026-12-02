@@ -2407,11 +2407,13 @@
     "id": "x-noise",
     "title": "1,000 strategies on a coin-flip stock",
     "video": "x-noise.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 5900,
     "cover": "x-noise.jpg",
-    "comment": "Full setup + the 20-stock repeat is in the caption. Comment TRAIN for the train-your-own-AI link"
+    "comment": "Full setup + the 20-stock repeat is in the caption. Comment TRAIN for the train-your-own-AI link",
+    "media_id": "18108895325638709",
+    "posted_at": "2026-12-02T23:02:05.710071+00:00"
   },
   {
     "id": "h3-tape",
