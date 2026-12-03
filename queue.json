@@ -2441,10 +2441,12 @@
     "id": "h3-spray",
     "title": "That rattle inside a spray can? It's a ball, and it's there on purpose",
     "video": "h3-spray.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "how3d",
     "thumb_ms": 900,
-    "tried_at": "2026-12-03T15:11:24.999834+00:00"
+    "tried_at": "2026-12-03T15:11:24.999834+00:00",
+    "media_id": "18132748288880072",
+    "posted_at": "2026-12-03T17:02:44.980044+00:00"
   },
   {
     "id": "x-twistlad",
