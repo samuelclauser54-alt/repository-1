@@ -2429,11 +2429,13 @@
     "id": "x-coinsw",
     "title": "1,000 AIs learning to fly through 200 coin flips",
     "video": "x-coinsw.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-coinsw.jpg",
-    "comment": "105 heads, 95 tails. Heads = up, tails = down. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "105 heads, 95 tails. Heads = up, tails = down. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "17895271326457671",
+    "posted_at": "2026-12-03T03:02:04.804731+00:00"
   },
   {
     "id": "h3-spray",
