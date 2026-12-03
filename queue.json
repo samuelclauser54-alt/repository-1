@@ -2419,9 +2419,11 @@
     "id": "h3-tape",
     "title": "The wobbly hook on your tape measure isn't broken",
     "video": "h3-tape.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "how3d",
-    "thumb_ms": 900
+    "thumb_ms": 900,
+    "media_id": "18650503537013045",
+    "posted_at": "2026-12-03T01:01:59.721588+00:00"
   },
   {
     "id": "x-coinsw",
