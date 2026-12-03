@@ -2443,7 +2443,8 @@
     "video": "h3-spray.mp4",
     "status": "queued",
     "format": "how3d",
-    "thumb_ms": 900
+    "thumb_ms": 900,
+    "tried_at": "2026-12-03T15:11:24.999834+00:00"
   },
   {
     "id": "x-twistlad",
