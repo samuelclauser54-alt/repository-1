@@ -2452,11 +2452,13 @@
     "id": "x-twistlad",
     "title": "1,000 AIs vs a cave that gets twistier every round",
     "video": "x-twistlad.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1500,
     "cover": "x-twistlad.jpg",
-    "comment": "Bends per round (vs round 1): 1.0, 1.25, 1.44, 1.67, 1.99, 2.26, 2.47, 2.69, 3.14, 3.58x. Cave height never changes. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Bends per round (vs round 1): 1.0, 1.25, 1.44, 1.67, 1.99, 2.26, 2.47, 2.69, 3.14, 3.58x. Cave height never changes. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18006441621034030",
+    "posted_at": "2026-12-03T19:02:02.926457+00:00"
   },
   {
     "id": "x-kelly",
