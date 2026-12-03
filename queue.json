@@ -2464,11 +2464,13 @@
     "id": "x-kelly",
     "title": "1,000 gamblers, one 60% coin",
     "video": "x-kelly.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 11800,
     "cover": "x-kelly.jpg",
-    "comment": "Full rules + the 20% math are in the caption. Comment TRAIN for the train-your-own-AI link"
+    "comment": "Full rules + the 20% math are in the caption. Comment TRAIN for the train-your-own-AI link",
+    "media_id": "17960963256288009",
+    "posted_at": "2026-12-03T21:02:06.257576+00:00"
   },
   {
     "id": "x-guesslad",
