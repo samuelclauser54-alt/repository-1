@@ -2476,11 +2476,13 @@
     "id": "x-guesslad",
     "title": "How many of 1,000 AIs survive 10 rounds?",
     "video": "x-guesslad.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1500,
     "cover": "x-guesslad.jpg",
-    "comment": "Cave height each round (vs round 1): 100, 35, 27, 22, 21, 19, 17, 15, 14, 13%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Cave height each round (vs round 1): 100, 35, 27, 22, 21, 19, 17, 15, 14, 13%. Same 1,000 brains every round. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18122186855103477",
+    "posted_at": "2026-12-03T23:02:24.397279+00:00"
   },
   {
     "id": "x-cave1m",
