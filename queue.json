@@ -2488,10 +2488,12 @@
     "id": "x-cave1m",
     "title": "1,000,000 AIs learning to fly through a cave",
     "video": "x-cave1m.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-cave1m.jpg",
-    "comment": "Population 1,000,000, top 100,000 kept each generation, 34 generations shown (40 trained). Network: 9 inputs, 8 neurons, 1 output. The video draws every 10th flyer; the counter counts all 1,000,000."
+    "comment": "Population 1,000,000, top 100,000 kept each generation, 34 generations shown (40 trained). Network: 9 inputs, 8 neurons, 1 output. The video draws every 10th flyer; the counter counts all 1,000,000.",
+    "media_id": "17909511876601173",
+    "posted_at": "2026-12-04T01:02:51.135263+00:00"
   }
 ]
