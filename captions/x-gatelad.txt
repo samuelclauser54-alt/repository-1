@@ -1,0 +1,16 @@
+1,000 AIs vs gates that shrink every round. Only ONE made it through. 😳
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is a flap: flap to jump up, otherwise gravity pulls you down. Hit a gate, the floor or the ceiling and you're out. Every round is 3 gates, and every new round the gap gets smaller.
+• Round 1 (gap 1.8 units, in a world 10 units tall): 998 made it through
+• Round 3 (gap 1.28): 880
+• Round 5 (gap 1.13): 520
+• Round 7 (gap 1.05): 136
+• Round 9 (gap 0.85): 20
+• Round 10 (gap 0.71): 1
+
+Each AI is a tiny neural network (5 inputs, 6 neurons, 1 output: flap or not). It sees where the next gap is compared to itself, how big that gap is, how far away it is, where the gap after it is, and its own vertical speed. They trained for 60 generations: every generation, 3,000 networks flew 3 random courses with a random gap size, the top 300 survived and were copied with small random changes. The 1,000 you see are the best 1,000 of the final generation, each starting at its own height and its own spot in the crowd, on a course they never saw.
+
+I picked each round's gap so it is harder than the last. Everything after that is real: same brains from round 1 to round 10, and the counts are exactly what happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

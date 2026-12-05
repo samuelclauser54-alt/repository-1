@@ -1,0 +1,14 @@
+100 AIs learning to fly through an even wilder cave. 🦇
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. The walls swing 2.5 times as far up and down as in my first cave, and the cave narrows from 7.8 units tall to 4.6.
+• Generation 1: 0 of 100 made it
+• Generation 9: 21 of 100 made it
+• Generation 18: 74 of 100 made it
+• Generation 99: 97 of 100 made it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. Every generation, 500 networks fly 4 random caves and get one score: how far they got. The top 40 survive and are copied with small random changes. The 100 you see are that generation's best, in a cave they never trained in.
+
+The bigger swings cost them: it took 15 generations to get half of them through, versus 5 in the last wild cave.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
