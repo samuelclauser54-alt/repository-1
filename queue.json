@@ -2500,11 +2500,13 @@
     "id": "x-wildlad10k",
     "title": "10,000 AIs vs a wild cave that shrinks every round",
     "video": "x-wildlad10k.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-wildlad10k.jpg",
-    "comment": "Cave height each round (vs round 1): 100, 55, 47, 44, 40, 37, 35, 33, 29, 26%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output."
+    "comment": "Cave height each round (vs round 1): 100, 55, 47, 44, 40, 37, 35, 33, 29, 26%. The best 1,000 brains, each flown 10 times from a different start. Network: 9 inputs, 8 neurons, 1 output.",
+    "media_id": "18194233480405382",
+    "posted_at": "2026-12-05T15:01:10.964483+00:00"
   },
   {
     "id": "x-gatelad",
