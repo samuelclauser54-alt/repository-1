@@ -2524,12 +2524,14 @@
     "id": "x-wavy1000",
     "title": "1,000 AIs learning to fly through a wild cave",
     "video": "x-wavy1000.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-wavy1000.jpg",
     "comment": "Same wild walls as my last cave (1.8x the swing of my first), new cave, 10x the crowd. 1,000 networks per generation, top 100 survive. Network: 9 inputs, 8 neurons, 1 output.",
-    "not_before": "2026-12-05T17:00:00-06:00"
+    "not_before": "2026-12-05T17:00:00-06:00",
+    "media_id": "18140182225655796",
+    "posted_at": "2026-12-05T23:02:04.033694+00:00"
   },
   {
     "id": "x-wavy2",
