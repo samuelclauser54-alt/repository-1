@@ -202,15 +202,20 @@ def main():
     last = ts([q for q in posted if not q.get("trial")])
     last_trial = ts([q for q in posted if q.get("trial")])
     last_any = ts(posted)
-    nxt_main = next((q for q in queue if q["status"] == "queued" and not q.get("trial")), None)
-    nxt_trial = next((q for q in queue if q["status"] == "queued" and q.get("trial")), None)
+    # optional "not_before" (ISO time with offset) holds a reel back until then, so a small batch can be spread over days
+    ready = lambda q: q["status"] == "queued" and (not q.get("not_before") or
+                                                   datetime.fromisoformat(q["not_before"]) <= datetime.now(timezone.utc))
+    nxt_main = next((q for q in queue if ready(q) and not q.get("trial")), None)
+    nxt_trial = next((q for q in queue if ready(q) and q.get("trial")), None)
     tried = lambda q: datetime.fromisoformat(q["tried_at"]) if q and q.get("tried_at") else None
     now_utc = datetime.now(timezone.utc)
 
     err = None
     note = refresh_token() if SCHEDULED else None
     nxt = None
-    if nxt_main is None and nxt_trial is None:
+    if nxt_main is None and nxt_trial is None and any(q["status"] == "queued" for q in queue):
+        print("queued reels are held (not_before) until later: nothing to post now")
+    elif nxt_main is None and nxt_trial is None:
         print("queue empty, nothing to post")
         note = note or "⚠️ **Queue is empty.** Approve next week's series so posting keeps going."
     elif not SCHEDULED:
