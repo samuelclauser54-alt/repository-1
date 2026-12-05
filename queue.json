@@ -2511,12 +2511,14 @@
     "id": "x-gatelad",
     "title": "1,000 AIs vs gates that shrink every round",
     "video": "x-gatelad.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 2000,
     "cover": "x-gatelad.jpg",
     "comment": "Gap size each round (vs round 1): 100, 73, 71, 68, 63, 58, 58, 57, 47, 39%. The best 1,000 brains of the final generation, each starting at its own height. Network: 5 inputs, 6 neurons, 1 output (flap or not).",
-    "not_before": "2026-12-05T13:00:00-06:00"
+    "not_before": "2026-12-05T13:00:00-06:00",
+    "media_id": "18657034228009619",
+    "posted_at": "2026-12-05T19:02:05.329695+00:00"
   },
   {
     "id": "x-wavy1000",
