@@ -2566,5 +2566,16 @@
     "cover": "x-teamlad.jpg",
     "not_before": "2026-12-06T19:00:00-06:00",
     "comment": "Both teams: same network (9 inputs, 8 neurons, 1 output), same 60 generations, same caves. Only the random seed of the training run differs. Cave heights were tuned on all 10,000 at once, blind to color."
+  },
+  {
+    "id": "x-calmwild",
+    "title": "easy-trained AIs vs hard-trained AIs",
+    "video": "x-calmwild.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 1200,
+    "cover": "x-calmwild.jpg",
+    "not_before": "2026-12-07T13:00:00-06:00",
+    "comment": "Controlled test: same network (9 inputs, 8 neurons, 1 output), same seed, same 60 generations, same narrowing. Only the wall swing in training differed (1x vs 1.8x). Round heights tuned on all 10,000 at once, blind to color."
   }
 ]

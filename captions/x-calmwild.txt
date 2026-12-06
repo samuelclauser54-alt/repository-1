@@ -1,0 +1,19 @@
+Blue AIs trained in an easy cave. Red AIs trained in a wild one. Then the cave shrinks every round. Pick a color BEFORE the end. 👇
+💬 Or comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+A real experiment. Both teams got the same network, the same random seed and the same 60 generations of evolution: 1,000 networks per generation, the top 100 survive and get copied with small random changes. Both trained in caves that narrow from the same height to the same sliver. The ONLY difference was the walls:
+• Blue: calm caves with gentle curves
+• Red: wild caves whose walls swing 1.8x as far (much harder: on average red's best flew only about 3/4 of a training cave, blue's flew all of it)
+Then all 10,000 flew a calm cave none of them had seen, and every round it got tighter. I picked each round's height without looking at colors. Everything after that is real.
+
+Spoiler, blue vs red still flying after each round:
+• Round 2: 4,849 vs 4,829
+• Round 4: 4,456 vs 2,883
+• Round 6: 2,274 vs 726
+• Round 8: 397 vs 124
+• Round 9: 25 vs 35 (red takes the lead!)
+• Round 10: 1 vs 0. The last one flying was blue.
+
+So did harder training help? Mostly no: red lost most of its team early. But its best few were tougher than blue's best few, right up until the last round. One run isn't proof, but it's a classic ML lesson: training that matches the real test usually beats training that's just harder (the mismatch is called distribution shift).
+
+#ai #machinelearning #neuralnetwork #simulation #coding
