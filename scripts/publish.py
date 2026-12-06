@@ -241,9 +241,13 @@ def main():
             else:
                 uid = os.environ["IG_USER_ID"]
                 recent = ig("GET", f"{uid}/media", fields="caption,timestamp", limit=50).get("data", [])
-                if any(fingerprint(m.get("caption")) == fingerprint(caption) for m in recent):
+                dup = next((m for m in recent if fingerprint(m.get("caption")) == fingerprint(caption)), None)
+                if dup:
                     print("already on the account: marking posted, not re-posting")
-                    nxt.update(status="posted", posted_at=datetime.now(timezone.utc).isoformat())
+                    # keep the real media id + time, so stats still find the reel when two runs race for one slot
+                    ts = datetime.strptime(dup["timestamp"], "%Y-%m-%dT%H:%M:%S%z") if dup.get("timestamp") else datetime.now(timezone.utc)
+                    nxt.update(status="posted", posted_at=nxt.get("posted_at") or ts.isoformat(),
+                               media_id=nxt.get("media_id") or dup["id"])
                 else:
                     extra = {}
                     if nxt.get("trial"):
