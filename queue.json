@@ -2551,12 +2551,14 @@
     "id": "x-ladder100k",
     "title": "100,000 AIs vs a cave that shrinks every round",
     "video": "x-ladder100k.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-ladder100k.jpg",
     "comment": "Cave height each round (vs round 1): 100, 97, 41, 31, 28, 26, 23, 21, 19, 15%. The best 1,000 brains, each flown 100 times from a different start; all 100,000 are counted, ~14,000 drawn. Network: 9 inputs, 8 neurons, 1 output.",
-    "not_before": "2026-12-06T15:00:00-06:00"
+    "not_before": "2026-12-06T15:00:00-06:00",
+    "media_id": "18112736303195545",
+    "posted_at": "2026-12-06T21:02:02.331528+00:00"
   },
   {
     "id": "x-teamlad",
