@@ -2538,12 +2538,14 @@
     "id": "x-wavy2",
     "title": "100 AIs learning to fly through an even wilder cave",
     "video": "x-wavy2.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-wavy2.jpg",
     "comment": "The walls swing 2.5x as far as my first cave. 500 networks per generation, top 40 survive. Network: 9 inputs, 8 neurons, 1 output.",
-    "not_before": "2026-12-06T09:00:00-06:00"
+    "not_before": "2026-12-06T09:00:00-06:00",
+    "media_id": "18125288107946463",
+    "posted_at": "2026-12-06T15:01:59.949725+00:00"
   },
   {
     "id": "x-ladder100k",
