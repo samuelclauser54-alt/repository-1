@@ -1,0 +1,16 @@
+10,000 AIs vs a cave that shrinks every round. The 10 gold ones all have the winner's exact brain. 🤯
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+These are the same 10,000 flyers as my last ladder video, in a brand-new cave. Here's the secret: they're really 1,000 trained brains, each flown 10 times from a different starting spot. After the run I found the one that won and coloured its 9 identical twins gold.
+• Round 1 (100% height): 9,364 still flying
+• Round 3 (34%): 8,754
+• Round 6 (25%): 3,063
+• Round 8 (20%): 405
+• Round 9 (17%): 79, and all 10 twins were still in it
+• Round 10 (15%): 1
+
+With 20 flyers left, 10 of them were the twins. Then 9 of them crashed into the same stretch of wall, less than a second apart. Same brain, same mistake. The winner just started in a slightly different spot. Skill got all 10 to the final round; luck decided which one finished it.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output) trained for 40 generations by evolution: the top 10% survive and are copied with small random changes. They never saw this cave before. I picked each round's height so it is harder than the last; everything else is exactly what happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
