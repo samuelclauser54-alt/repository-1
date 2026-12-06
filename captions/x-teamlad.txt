@@ -1,0 +1,18 @@
+5,000 red AIs vs 5,000 blue AIs. The cave shrinks every round. Pick a color in the comments BEFORE the end. 👇
+💬 Or comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Both teams got the exact same training: same network, same caves, same 60 generations, 1,000 networks per generation, top 100 survive and get copied with small random changes. The ONLY difference is the random seed that started each run. Each team is the best 1,000 brains of its own run, flown 5 times each from different starting spots. Neither team had seen this cave before.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. Each round lasts 4.5 seconds, and every new round the cave gets tighter. I picked each round's height without looking at colors. Everything after that is real.
+
+Spoiler, red vs blue still flying after each round:
+• Round 2: 4,734 vs 4,866 (blue ahead)
+• Round 4: 4,018 vs 3,396
+• Round 6: 2,343 vs 904
+• Round 8: 488 vs 42
+• Round 9: 70 vs 0
+• The last one flying was red.
+
+Same recipe, different luck, completely different result. That's why ML papers report several seeds.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
