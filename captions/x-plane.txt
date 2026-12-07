@@ -1,0 +1,14 @@
+100 AIs learning to land a plane. Miss the runway or touch down too hard: crash. ✈️
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every plane flies forward at the same speed from its own spot in the sky. The only control is the nose: dive, glide or climb. Hit the ground before the runway, slam onto it too fast, or fly past the end into the trees, and it's over.
+• Generation 1: 3 of 100 land safely
+• Generation 2: 10
+• Generation 3: 64
+• Generation 12: 99
+
+Each AI is a tiny neural network (5 inputs, 8 neurons, 1 output: how steeply to climb or descend). It sees its height, how fast it's sinking, and how far it is to the start and the end of the runway. Every generation, 300 networks try 3 random sets of starting spots. Landing scores highest (softer is better); everyone else is scored by how close they got. The top 30 survive and are copied with small random changes. The 100 you see are that generation's best, from starting spots they never trained on.
+
+Watch generation 12: they all learned to flatten out right before touchdown. Nobody told them to.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

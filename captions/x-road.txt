@@ -1,0 +1,14 @@
+100 AIs learning to cross a road. One touch from a car and they're out. 🚗
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every AI walks straight across its own lane of the screen. The only choice it makes, 30 times a second: step forward or wait. There are 7 lanes of traffic at different speeds and directions, with a safe strip between each lane. A red line rises from behind, so waiting forever doesn't work either.
+• Generation 1: 10 of 100 make it across
+• Generation 10: 18
+• Generation 20: 39
+• Generation 50: 94
+
+Each AI is a tiny neural network (7 inputs, 8 neurons, 1 output: go or wait). It only sees how far it has come and, for the lane it's in and the next two, how long until the next car reaches it and how long since the last one passed. Every generation, 300 networks cross 3 random roads and get a score for how far they got (and how fast). The top 30 survive and are copied with small random changes. The 100 you see are that generation's best, on a road they never trained on.
+
+The hard part for them was learning to WAIT. Gen 1 just walks.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
