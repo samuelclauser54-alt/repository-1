@@ -2577,11 +2577,13 @@
     "id": "x-wavy10k",
     "title": "10,000 AIs learning to fly through a wild cave",
     "video": "x-wavy10k.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 5000,
     "cover": "x-wavy10k.jpg",
-    "not_before": "2026-12-07T09:00:00-06:00"
+    "not_before": "2026-12-07T09:00:00-06:00",
+    "media_id": "18177149590459733",
+    "posted_at": "2026-12-07T15:01:59.145043+00:00"
   },
   {
     "id": "x-calmwild",
