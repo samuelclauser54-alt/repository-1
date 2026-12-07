@@ -2602,12 +2602,14 @@
     "id": "x-twins",
     "title": "10,000 AIs: the winner's 10 twins",
     "video": "x-twins.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 43500,
     "cover": "x-twins.jpg",
     "not_before": "2026-12-07T17:00:00-06:00",
-    "comment": "How I found the twins: the 10,000 flyers are 1,000 trained brains, each flown from 10 different starting spots. After the run I took the winner and coloured every flyer with an identical brain gold. Fun fact: the same brain (#372) also won when I ran a different cave."
+    "comment": "How I found the twins: the 10,000 flyers are 1,000 trained brains, each flown from 10 different starting spots. After the run I took the winner and coloured every flyer with an identical brain gold. Fun fact: the same brain (#372) also won when I ran a different cave.",
+    "media_id": "18254645779311481",
+    "posted_at": "2026-12-07T23:02:00.473954+00:00"
   },
   {
     "id": "x-wildlad1000",
