@@ -1,0 +1,16 @@
+1,000 AIs vs a wild cave that shrinks every round. Only ONE was still flying at the end. 😳
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every flyer moves forward on its own. The only control is the engine: hold it to climb, let go to fall. Touch the roof or the floor and you're out. The walls swing almost twice as far up and down as in my first cave. Each round lasts 4.5 seconds, and every new round the cave gets tighter.
+• Round 1 (100% height): 998 still flying
+• Round 3 (47%): 889
+• Round 5 (39%): 519
+• Round 7 (32%): 253
+• Round 9 (27%): 9
+• Round 10 (27%): 5 crossed the line, and 4 of them hit the wall right after it
+
+Each AI is a tiny neural network (9 inputs, 8 neurons, 1 output: engine power). It sees how far the roof and floor are right where it is and 1.5, 3 and 4.5 units ahead, plus its own vertical speed. They trained for 60 generations in wild caves that narrow as they go: every generation, 1,000 networks flew 3 random caves, the top 100 survived and were copied with small random changes. You're watching the best 1,000 brains of the last generation in a cave they never saw before.
+
+I picked each round's height so it is harder than the last. Everything after that is real: same brains from round 1 to round 10, and the counts are exactly what happened.
+
+#ai #machinelearning #neuralnetwork #simulation #coding

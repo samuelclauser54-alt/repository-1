@@ -2602,5 +2602,15 @@
     "cover": "x-twins.jpg",
     "not_before": "2026-12-07T17:00:00-06:00",
     "comment": "How I found the twins: the 10,000 flyers are 1,000 trained brains, each flown from 10 different starting spots. After the run I took the winner and coloured every flyer with an identical brain gold. Fun fact: the same brain (#372) also won when I ran a different cave."
+  },
+  {
+    "id": "x-wildlad1000",
+    "title": "1,000 AIs vs a wild cave that shrinks every round",
+    "video": "x-wildlad1000.mp4",
+    "status": "queued",
+    "format": "ai-learns",
+    "thumb_ms": 20000,
+    "cover": "x-wildlad1000.jpg",
+    "not_before": "2026-12-08T13:00:00-06:00"
   }
 ]
