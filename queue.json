@@ -2638,13 +2638,15 @@
     "id": "x-btcai1",
     "title": "Bitcoin AI Part 1: 1,000 AI traders",
     "video": "x-btcai1.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "btc-ai",
     "thumb_ms": 10500,
     "cover": "x-btcai1.jpg",
     "not_before": "2026-12-08T17:00:00-06:00",
-    "comment": "Method: neuroevolution, 10 inputs -> 8 tanh -> 1, trained on 4 random 1-year windows per generation (2016-2023), drawdown penalty. 2024 left out as a gap. Test = 2025-01-01 to today. Part 2 is coming."
+    "comment": "Method: neuroevolution, 10 inputs -> 8 tanh -> 1, trained on 4 random 1-year windows per generation (2016-2023), drawdown penalty. 2024 left out as a gap. Test = 2025-01-01 to today. Part 2 is coming.",
+    "media_id": "18277002220305549",
+    "posted_at": "2026-12-08T23:02:24.306824+00:00"
   },
   {
     "id": "x-wordleai1",
