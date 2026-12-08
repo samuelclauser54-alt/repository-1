@@ -1,0 +1,20 @@
+I trained 1,000 AIs to trade Bitcoin. In training they turned $10,000 into $32 million. Then I gave them 2025. 📉
+Part 1 of building a Bitcoin trading AI. Follow for Part 2: I try to fix it.
+
+Real daily Bitcoin prices (Coinbase), fake money. Every AI is a tiny neural network that decides once a day: hold Bitcoin or hold cash. No leverage, no shorting, 0.1% fee per trade. It only sees past prices: returns over the last 1 to 90 days, volatility, and how far the price is from its 50- and 200-day averages.
+
+Training (2016 to 2023), 80 generations of evolution, 1,000 AIs per generation:
+• Median AI: $10,000 → $32 million
+• Best: $163 million. Worst: $3.2 million
+• Just holding Bitcoin: $983,000
+
+Test (Jan 2025 to Dec 2026), prices none of them had ever seen:
+• 1 of 1,000 made money (+$154)
+• Median AI: $4,935. Just holding: $5,061
+• 1,000 random, UNTRAINED networks: 70 made money, median $6,315
+
+They didn't learn to trade. They memorized 2016 to 2023. In machine learning this is called overfitting, and it's the most common way trading bots fool their own creators. Next part: I fight it (simpler brains, walk-forward testing, more history) and show you the real results, good or bad.
+
+Not financial advice. No real money was used.
+
+#bitcoin #ai #machinelearning #trading #crypto
