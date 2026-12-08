@@ -2676,5 +2676,104 @@
     "cover": "x-quantai1.jpg",
     "not_before": "2026-12-10T13:00:00-06:00",
     "comment": "Re-run results ($10k ->): $44,007 / $49,377 / $61,687 / $51,609 / $48,210. Monkey median: $50,200. Model: 8 ranked features -> 16 tanh -> 1, Adam, walk-forward yearly retrain."
+  },
+  {
+    "id": "x-btcai2",
+    "title": "Bitcoin AI Part 2: the fix",
+    "video": "x-btcai2.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "btc-ai",
+    "thumb_ms": 17000,
+    "cover": "x-btcai2.jpg",
+    "not_before": "2026-12-11T13:00:00-06:00"
+  },
+  {
+    "id": "x-quantai2",
+    "title": "Quant AI Part 2: lucky or real?",
+    "video": "x-quantai2.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "quant-ai",
+    "thumb_ms": 13500,
+    "cover": "x-quantai2.jpg",
+    "not_before": "2026-12-12T13:00:00-06:00"
+  },
+  {
+    "id": "x-nflai1",
+    "title": "NFL AI vs Vegas Part 1",
+    "video": "x-nflai1.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "nfl-ai",
+    "thumb_ms": 14000,
+    "cover": "x-nflai1.jpg",
+    "not_before": "2026-12-09T15:00:00-06:00"
+  },
+  {
+    "id": "x-nflai2",
+    "title": "NFL AI Part 2: Week 14 picks",
+    "video": "x-nflai2.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "nfl-ai",
+    "thumb_ms": 3000,
+    "cover": "x-nflai2.jpg",
+    "not_before": "2026-12-10T09:00:00-06:00"
+  },
+  {
+    "id": "x-wordleai1",
+    "title": "Wordle AI Part 1: all 2,315",
+    "video": "x-wordleai1.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "wordle-ai",
+    "thumb_ms": 7000,
+    "cover": "x-wordleai1.jpg",
+    "not_before": "2026-12-08T19:00:00-06:00"
+  },
+  {
+    "id": "x-wordleai2",
+    "title": "Wordle AI Part 2: real dailies",
+    "video": "x-wordleai2.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "wordle-ai",
+    "thumb_ms": 8500,
+    "cover": "x-wordleai2.jpg",
+    "not_before": "2026-12-10T11:00:00-06:00"
+  },
+  {
+    "id": "x-wordleai3",
+    "title": "Wordle AI Part 3: hard mode",
+    "video": "x-wordleai3.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "wordle-ai",
+    "thumb_ms": 7000,
+    "cover": "x-wordleai3.jpg",
+    "not_before": "2026-12-11T17:00:00-06:00"
+  },
+  {
+    "id": "x-chessai1",
+    "title": "Chess AI Day 1",
+    "video": "x-chessai1.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "chess-ai",
+    "thumb_ms": 9000,
+    "cover": "x-chessai1.jpg",
+    "not_before": "2026-12-09T11:00:00-06:00"
+  },
+  {
+    "id": "x-chessai2",
+    "title": "Chess AI Day 2",
+    "video": "x-chessai2.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "chess-ai",
+    "thumb_ms": 5500,
+    "cover": "x-chessai2.jpg",
+    "not_before": "2026-12-10T17:00:00-06:00"
   }
 ]

@@ -1,0 +1,14 @@
+I built a chess AI from scratch. Day 1: it played 20 games at once against Stockfish set to a 1320 rating. ♟️
+Follow for Day 2.
+
+Day 1 version: it counts material (pawn 1, knight and bishop 3, rook 5, queen 9) and searches 2 moves ahead with alpha-beta pruning. That's all. The only thing I didn't write myself is the move-legality library (python-chess).
+
+Opponent: Stockfish 19 with its strength limiter on, at its lowest calibrated setting (1320 Elo).
+
+Result: 3.5 out of 20 (3 wins, 1 draw, 16 losses). From those games its estimated rating is about 1050, give or take ~200 with only 20 games.
+
+Its blind spot: with only 2 moves of lookahead it can stop counting in the middle of a trade, so it can't see a recapture that's coming one move later.
+
+Day 2: I teach it where pieces belong and to keep looking while captures are happening.
+
+#chess #ai #coding #stockfish #machinelearning

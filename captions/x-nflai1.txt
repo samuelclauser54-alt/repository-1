@@ -1,0 +1,17 @@
+I built an AI to beat Vegas at NFL betting. It picked winners 67% of the time. So does Vegas. 🏈
+Part 1. Follow for Part 2: its real picks for this week.
+
+Data: every NFL game since 1999 (nflverse), with the real Vegas point spreads. Before each game the AI only knows the past: team Elo ratings updated after every game, recent point margins (last 4 and 16 games), rest days, divisional game, dome, and the Vegas line itself. Model: ridge regression predicting the final margin, retrained before every season. It bets $100 (fake) on whichever side it likes against the spread, at standard -110 odds.
+
+Test: 1,295 games, from the 2022 season through 2026 Week 13:
+• Against the spread: 666 right, 51.4%
+• At -110 you need 52.4% just to break even
+• Result: -$2,354
+• 1,000 coin-flip bettors on the same games: median -$5,981. The AI beat 87% of them.
+• Only 3.7% of the coin-flippers ended up in profit
+
+The AI is better than guessing, and it still loses money. The house's cut is that hard to beat.
+
+Not betting advice. Fake money only.
+
+#nfl #ai #football #machinelearning #sportsbetting

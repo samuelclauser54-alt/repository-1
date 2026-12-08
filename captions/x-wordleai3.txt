@@ -1,0 +1,13 @@
+I turned on Wordle HARD MODE for my AI. It lost 6 games. Then I taught it to plan ahead. 🧠
+Part 3. Follow for Part 4: beating PATCH.
+
+Hard mode is Wordle's official rule: every green letter has to stay put and every yellow letter has to be used in your next guesses. That kills the AI's best trick, guessing a "useless" word just to test letters.
+• Hard mode, same AI: 6 losses out of 2,315 (GONER, GROWN, MOUND, POKER, WATCH, WILLY)
+• GONER went TARSE, RIDER, LOWER, HOVER, YOKER, BOXER, GONER. One letter at a time, out of guesses.
+
+The fix: when 400 or fewer words are left, it takes its 20 best-looking guesses and simulates the whole rest of the game for every possible color answer, then picks the guess with the fewest expected guesses, where running out costs a lot.
+• Hard mode + planning: 1 loss (PATCH), 3.52 guesses on average
+
+PATCH beats it because batch, catch, hatch, latch, match, patch and watch all fit, and hard mode won't let it rule several out at once.
+
+#wordle #ai #coding #puzzle #machinelearning

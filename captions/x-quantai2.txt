@@ -1,0 +1,18 @@
+Part 2: was my stock-picking AI just lucky? Part 1 beat the S&P 500 by 5.6% a year, until a re-run with a different random seed did worse. 🐒
+Follow for Part 3.
+
+The fix for seed luck: every month, each pick is now a vote of 10 neural networks trained from different random starts (an ensemble). Then I built 5 of these teams with completely different seeds. If the edge is real, all 5 should agree.
+
+They agree. Jan 2015 to Oct 2026, $10,000 each:
+• 5 AI teams: $44,600 / $47,500 / $47,800 / $48,100 / $52,400
+• 1,000 monkeys picking 10 random stocks from the same list: median $50,200
+• S&P 500: $46,500
+The teams beat 31% to 57% of the monkeys. A monkey beats 50%.
+
+So the honest answer is that Part 1 was luck. Momentum, reversal and volatility from past prices alone give this AI no edge. That's actually progress: now I have a test that can't fool me. Part 3: I give it data it has never had.
+
+(The monkeys beat the S&P too because my list is today's big companies. That's survivorship bias, and fixing it is on the list.)
+
+Not financial advice.
+
+#ai #stocks #investing #machinelearning #quant

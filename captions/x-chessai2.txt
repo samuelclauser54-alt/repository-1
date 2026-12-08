@@ -1,0 +1,17 @@
+Day 2 of building my chess AI: from about 1050 to about 1650 in one day. ♟️
+Follow for Day 3.
+
+What changed:
+• Piece-square tables: it knows a knight belongs in the center and the king belongs tucked away
+• Quiescence search: it keeps looking while captures are still happening, so it sees every trade through to the end
+• Move ordering (captures first) so alpha-beta prunes more, and 3 moves deep instead of 2
+
+60 real games against Stockfish 19 (strength-limited, Elo setting):
+• vs 1320: 18.5 / 20 (Day 1 got 3.5)
+• vs 1600: 8.5 / 20
+• vs 1900: 6 / 20
+Maximum-likelihood rating from all 60 games: about 1650 (roughly 1550 to 1765).
+
+Day 3: can it get to 2000?
+
+#chess #ai #coding #stockfish #machinelearning

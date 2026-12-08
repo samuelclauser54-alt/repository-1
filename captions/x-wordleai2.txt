@@ -1,0 +1,13 @@
+My "perfect" Wordle AI (0 losses in Part 1) played the last 60 REAL daily Wordles. It lost 20. 😬
+Part 2. Follow for Part 3.
+
+Why: Part 1's AI only believed the original 2,315-word answer list. The game has used up most of those words, so many recent answers are NEW: DORKY, PEONY, MOXIE, SNARK, YODEL, PSYCH... My AI had ruled them out before it even started.
+
+Version 3: it considers all 14,855 valid words, each weighted by how common it is in English, and still picks the guess that tells it the most.
+• Last 60 real Wordles (Oct 9 to Dec 7): 60/60 solved
+• 3.83 guesses on average (harder now, because so many more words are possible)
+• Toughest: PRATE, in 6
+
+Lesson: a model that's perfect on its own test set can still fail on the real world when the real world changes.
+
+#wordle #ai #coding #puzzle #machinelearning

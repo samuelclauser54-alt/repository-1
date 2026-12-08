@@ -1,0 +1,16 @@
+My AI played all 2,315 Wordle answers at once. Version 1 lost 44 games. Version 2 lost 0. 🟩🟨
+Part 1. Follow for Part 2: the real daily Wordles.
+
+Version 1 plays like a beginner: it guesses a random word that still fits every clue so far.
+• 4.07 guesses on average, 44 losses (CATCH, CRAZY, GLARE, FIGHT...)
+
+Version 2 picks whichever guess splits the remaining possible answers most evenly (the most information, measured in bits). It can guess any of the 14,855 allowed words, even ones that can't be the answer, if they teach it more.
+• 3.43 guesses on average, 0 losses
+• Its first word, every single game: TARSE
+• Hardest for it: HOVER and POKER (6 guesses each)
+
+Every board on screen is a real game, all 2,315 words on the original answer list.
+
+What's your starting word? 👇
+
+#wordle #ai #coding #puzzle #machinelearning
