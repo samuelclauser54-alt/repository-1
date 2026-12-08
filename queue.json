@@ -2626,11 +2626,13 @@
     "id": "x-road",
     "title": "100 AIs learning to cross a road",
     "video": "x-road.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-road.jpg",
-    "not_before": "2026-12-08T13:00:00-06:00"
+    "not_before": "2026-12-08T13:00:00-06:00",
+    "media_id": "18124105064087966",
+    "posted_at": "2026-12-08T19:02:05.702473+00:00"
   },
   {
     "id": "x-btcai1",
