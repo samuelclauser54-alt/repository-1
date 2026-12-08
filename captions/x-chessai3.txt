@@ -1,0 +1,16 @@
+Day 3 of building my chess AI. My first try made it WORSE. ♟️
+Follow for Day 4.
+
+The idea: let it think deeper when it has time (iterative deepening: search 1 move ahead, then 2, then 3... until the clock runs out, always trying the best moves from the last round first).
+
+First try: a 0.5-second budget per move. It only had time to finish 2 moves deep, shallower than Day 2's fixed 3, and it scored worse: 5.5/20 against Stockfish 1600 (Day 2 got 8.5) and 1.5/20 against 1900.
+
+The fix: always finish 3 moves deep, then keep going while a 3-second budget lasts. 60 new games against Stockfish 19 (strength-limited, Elo setting):
+• vs 1600: 13 / 20 (Day 2: 8.5)
+• vs 1900: 5 / 20 (Day 2: 6)
+• vs 2200: 2.5 / 20
+Maximum-likelihood rating: about 1730 (roughly 1620 to 1845). Day 2 was about 1650.
+
+So +80, honestly within the margin of error. The real limit is speed: it's written in Python, so it can rarely get past 3 or 4 moves deep. Day 4: make it fast.
+
+#chess #ai #coding #stockfish #machinelearning
