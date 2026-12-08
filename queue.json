@@ -2664,5 +2664,17 @@
     "cover": "x-wildtwins.jpg",
     "not_before": "2026-12-09T17:00:00-06:00",
     "note": "CONDITIONAL: set status held if x-twins is >25% skip at 24 h (Tue 17:00 CT)."
+  },
+  {
+    "id": "x-quantai1",
+    "title": "Quant AI Part 1: the lucky monkey",
+    "video": "x-quantai1.mp4",
+    "status": "queued",
+    "format": "series",
+    "series": "quant-ai",
+    "thumb_ms": 11000,
+    "cover": "x-quantai1.jpg",
+    "not_before": "2026-12-10T13:00:00-06:00",
+    "comment": "Re-run results ($10k ->): $44,007 / $49,377 / $61,687 / $51,609 / $48,210. Monkey median: $50,200. Model: 8 ranked features -> 16 tanh -> 1, Adam, walk-forward yearly retrain."
   }
 ]
