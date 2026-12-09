@@ -2701,12 +2701,14 @@
     "id": "x-nflai1",
     "title": "NFL AI vs Vegas Part 1",
     "video": "x-nflai1.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "nfl-ai",
     "thumb_ms": 14000,
     "cover": "x-nflai1.jpg",
-    "not_before": "2026-12-09T15:00:00-06:00"
+    "not_before": "2026-12-09T15:00:00-06:00",
+    "media_id": "18107035454649828",
+    "posted_at": "2026-12-09T21:02:24.574559+00:00"
   },
   {
     "id": "x-nflai2",
