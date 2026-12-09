@@ -2652,12 +2652,14 @@
     "id": "x-wordleai1",
     "title": "Wordle AI Part 1: all 2,315",
     "video": "x-wordleai1.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "wordle-ai",
     "thumb_ms": 7000,
     "cover": "x-wordleai1.jpg",
-    "not_before": "2026-12-08T19:00:00-06:00"
+    "not_before": "2026-12-08T19:00:00-06:00",
+    "media_id": "18132394063644304",
+    "posted_at": "2026-12-09T01:02:02.112838+00:00"
   },
   {
     "id": "x-chessai1",
