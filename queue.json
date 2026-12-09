@@ -2676,12 +2676,14 @@
     "id": "x-chessai1",
     "title": "Chess AI Day 1",
     "video": "x-chessai1.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "chess-ai",
     "thumb_ms": 9000,
     "cover": "x-chessai1.jpg",
-    "not_before": "2026-12-09T11:00:00-06:00"
+    "not_before": "2026-12-09T11:00:00-06:00",
+    "media_id": "18659355796002657",
+    "posted_at": "2026-12-09T17:02:24.349809+00:00"
   },
   {
     "id": "x-plane",
