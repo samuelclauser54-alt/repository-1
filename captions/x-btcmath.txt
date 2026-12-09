@@ -1,0 +1,16 @@
+My Bitcoin AI made $163 million in a backtest, then lost 69% on new data. This is the full math of why. 📉
+Bitcoin AI: the deep dive behind Part 1.
+
+What's in it, all on real Coinbase daily prices:
+• Fat tails: 15 days beyond 4σ in 8 years. A normal curve expects 0.19. Excess kurtosis 12.8.
+• Geometric Brownian motion + Itô's lemma: log price drifts at μ − σ²/2. With σ = 73%/yr, volatility alone drags growth by ~27%/yr.
+• Monte Carlo: 2,000 GBM futures from Jan 2025. The real price finished at the 4.7th percentile.
+• Volatility clustering: returns don't predict tomorrow, but their size does.
+• The AI: 9 features → 8 tanh neurons → hold or cash. 97 parameters, trained by neuroevolution (73,000 strategies tested).
+• In-sample Sharpe 2.41. Out-of-sample Sharpe −1.65, 298 fee-paying trades.
+• Across the final 1,000 networks, practice vs test rank correlation = −0.17.
+• Deflated Sharpe ratio = 0.91 (< 0.95): with 73,000 tries, a Sharpe of ~2 is expected by luck alone.
+
+Paper money. Not financial advice. What should I test next? 👇
+
+#ai #bitcoin #quant #machinelearning #math

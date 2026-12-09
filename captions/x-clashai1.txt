@@ -1,0 +1,19 @@
+I built a Clash-style game from scratch and trained a neural network to play it. Here's every piece of the math. ⚔️
+Clash AI Part 1. Follow for Part 2: it plays against itself.
+
+How it works:
+• Every half second the AI lists every legal move (each card × 6 spots, a spell target, or wait). Up to 25 moves, about 180 decisions a match.
+• Each move becomes 25 numbers (card, elixir, time, lane strength, tower HP...). A network with 16 tanh neurons scores each one, and it plays the top score. 433 parameters total.
+• Training: no labels, no gradients. 96 networks per generation each play 8 matches vs a scripted bot. The top 16 survive; kids mix two parents' weights at random, then 30% of weights get Gaussian noise that shrinks over time.
+
+Results on 400 matches it never trained on:
+• Untrained: 37.5% wins
+• Generation 10: 64.2%
+• Generation 80: 82.5% (±4%)
+After that it plateaued around 80%.
+
+The flaw: it never learned the giant or the wizard. Their scores almost never beat the cheap cards. A local optimum.
+
+My own game, rules and characters. Not affiliated with or endorsed by Supercell. Which card should it learn next? 👇
+
+#ai #machinelearning #clashroyale #neuralnetwork #coding
