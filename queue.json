@@ -2689,11 +2689,13 @@
     "id": "x-plane",
     "title": "100 AIs learning to land a plane",
     "video": "x-plane.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 600,
     "cover": "x-plane.jpg",
-    "not_before": "2026-12-09T13:00:00-06:00"
+    "not_before": "2026-12-09T13:00:00-06:00",
+    "media_id": "18153502114561631",
+    "posted_at": "2026-12-09T19:02:00.275861+00:00"
   },
   {
     "id": "x-nflai1",
