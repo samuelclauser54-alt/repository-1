@@ -2789,34 +2789,37 @@
     "id": "x-wordleai3",
     "title": "Wordle AI Part 3: hard mode",
     "video": "x-wordleai3.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "series",
     "series": "wordle-ai",
     "thumb_ms": 7000,
     "cover": "x-wordleai3.jpg",
-    "not_before": "2026-12-11T17:00:00-06:00"
+    "not_before": "2026-12-11T17:00:00-06:00",
+    "held_reason": "12-10: series lane median 1.4k / 37-76% skip vs x-plane 190k; slot goes to new-task worlds"
   },
   {
     "id": "x-quantai2",
     "title": "Quant AI Part 2: lucky or real?",
     "video": "x-quantai2.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "series",
     "series": "quant-ai",
     "thumb_ms": 13500,
     "cover": "x-quantai2.jpg",
-    "not_before": "2026-12-12T13:00:00-06:00"
+    "not_before": "2026-12-12T13:00:00-06:00",
+    "held_reason": "12-10: series lane median 1.4k / 37-76% skip vs x-plane 190k; slot goes to new-task worlds"
   },
   {
     "id": "x-chessai3",
     "title": "Chess AI Day 3",
     "video": "x-chessai3.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "series",
     "series": "chess-ai",
     "thumb_ms": 21000,
     "cover": "x-chessai3.jpg",
-    "not_before": "2026-12-12T17:00:00-06:00"
+    "not_before": "2026-12-12T17:00:00-06:00",
+    "held_reason": "12-10: series lane median 1.4k / 37-76% skip vs x-plane 190k; slot goes to new-task worlds"
   },
   {
     "id": "x-clashai1",
@@ -2835,11 +2838,12 @@
     "id": "x-btcmath",
     "title": "Bitcoin AI: the math of why it failed",
     "video": "x-btcmath.mp4",
-    "status": "queued",
+    "status": "held",
     "format": "series",
     "series": "btc-ai",
     "cover": "x-btcmath.jpg",
     "thumb_ms": 2450,
-    "not_before": "2026-12-10T19:00:00-06:00"
+    "not_before": "2026-12-10T19:00:00-06:00",
+    "held_reason": "12-10: series lane median 1.4k / 37-76% skip vs x-plane 190k; slot goes to new-task worlds"
   }
 ]
