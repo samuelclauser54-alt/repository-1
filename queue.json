@@ -2754,12 +2754,14 @@
     "id": "x-chessai2",
     "title": "Chess AI Day 2",
     "video": "x-chessai2.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "chess-ai",
     "thumb_ms": 5500,
     "cover": "x-chessai2.jpg",
-    "not_before": "2026-12-10T17:00:00-06:00"
+    "not_before": "2026-12-10T17:00:00-06:00",
+    "media_id": "17907690630604744",
+    "posted_at": "2026-12-10T23:02:07.489603+00:00"
   },
   {
     "id": "x-btcai2",
