@@ -1,0 +1,14 @@
+100 AIs learning to land on an aircraft carrier. The deck is tiny and it rises and falls with the waves. 🛬
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every plane flies toward the ship at the same speed from its own spot in the sky. The only control is the nose: dive, glide or climb. Hit the sea, clip the back of the ship, touch down too hard, or overshoot the deck, and it's over.
+• Generation 1: 0 of 100 land (56 overshoot the deck, 23 hit the sea)
+• Generation 5: 7
+• Generation 9: 39
+• Generation 45: 93
+
+Each AI is a tiny neural network (6 inputs, 8 neurons, 1 output: how steeply to climb or descend). It sees its height above the deck, how fast it's sinking, how far it is to the back and the front of the deck, and how fast the deck is moving up or down. Every generation, 300 networks try 3 random sets of starting spots. Landing scores highest (softer is better); everyone else is scored by how close they got. The top 30 survive and are copied with small random changes. The 100 you see are that generation's best, from starting spots they never trained on.
+
+Between generation 5 and 45 their touchdowns got almost 3x softer. Nobody told them to. Simplified 2D physics, not a real flight model.
+
+#ai #machinelearning #neuralnetwork #simulation #aviation

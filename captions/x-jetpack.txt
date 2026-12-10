@@ -1,0 +1,14 @@
+100 AIs learning to fly a jetpack. Land on the roof. The street, the walls, a hard landing: crash. 🚀
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every pilot starts somewhere in the sky above the city. They control two things: how hard the jetpack pushes, and which way they lean. A landing only counts if it's on the roof, slow, and upright.
+• Generation 1: 0 of 100 land (70 fall to the street)
+• Generation 8: 5
+• Generation 12: 42
+• Generation 90: 95
+
+Each AI is a tiny neural network (7 inputs, 12 neurons, 2 outputs: thrust and lean). It sees its position, its speed, its tilt and how fast it's spinning. Every generation, 300 networks try 4 random sets of starting spots. Landing scores highest; everyone else is scored by how close and how slow they got. The top 30 survive and are copied with small random changes. The 100 you see are that generation's best, from starting spots they never trained on.
+
+Generation 1 barely touched the throttle (about 4% of the push needed to hover) and dropped. By generation 90 their average push settled at almost exactly the hover point. Nobody told them what hovering is. Simplified 2D physics.
+
+#ai #machinelearning #neuralnetwork #simulation #jetpack

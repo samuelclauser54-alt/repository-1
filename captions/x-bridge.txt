@@ -1,0 +1,15 @@
+100 AIs learning to fly under a bridge. Then clear the hill. Touch anything and it's over. 🌉
+💬 Comment TRAIN and I'll DM you a free link to train your own AI in your browser.
+
+Every plane flies forward at the same speed from its own spot in the sky. The only control is the nose: dive, glide or climb. The only way through is the narrow gap between the water and the deck, and right after it there's a hill.
+• Generation 1: 0 of 100 make it (55 hit the water, 38 hit the bridge, 7 hit the hill)
+• Generation 4: 82 get under the bridge, then 79 of them fly into the hill. 1 makes it
+• Generations 2 to 13: never more than 1 makes it
+• Generation 16: 24
+• Generation 30: 91
+
+Each AI is a tiny neural network (6 inputs, 8 neurons, 1 output: how steeply to climb or descend). It sees its height, how fast it's climbing or sinking, and how far and how high the bridge and the hill are. Every generation, 300 networks try 3 random sets of starting spots and are scored on how far they get. The top 30 survive and are copied with small random changes. The 100 you see are that generation's best, from starting spots they never trained on.
+
+They solved the bridge within a few generations, then the hill stopped them for 12 more. Nobody told them to climb. Simplified 2D physics.
+
+#ai #machinelearning #neuralnetwork #simulation #coding
