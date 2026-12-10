@@ -2714,12 +2714,14 @@
     "id": "x-nflai2",
     "title": "NFL AI Part 2: Week 14 picks",
     "video": "x-nflai2.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "nfl-ai",
     "thumb_ms": 3000,
     "cover": "x-nflai2.jpg",
-    "not_before": "2026-12-10T09:00:00-06:00"
+    "not_before": "2026-12-10T09:00:00-06:00",
+    "media_id": "17997133890069751",
+    "posted_at": "2026-12-10T15:01:59.863733+00:00"
   },
   {
     "id": "x-wordleai2",
