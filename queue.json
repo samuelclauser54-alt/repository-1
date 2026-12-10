@@ -2814,12 +2814,14 @@
     "id": "x-clashai1",
     "title": "Clash AI Part 1: the full math",
     "video": "x-clashai1.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "clash-ai",
     "cover": "x-clashai1.jpg",
     "thumb_ms": 2400,
-    "not_before": "2026-12-09T19:00:00-06:00"
+    "not_before": "2026-12-09T19:00:00-06:00",
+    "media_id": "18121920143101397",
+    "posted_at": "2026-12-10T01:02:41.410345+00:00"
   },
   {
     "id": "x-btcmath",
