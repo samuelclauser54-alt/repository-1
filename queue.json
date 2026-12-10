@@ -2727,12 +2727,14 @@
     "id": "x-wordleai2",
     "title": "Wordle AI Part 2: real dailies",
     "video": "x-wordleai2.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "wordle-ai",
     "thumb_ms": 8500,
     "cover": "x-wordleai2.jpg",
-    "not_before": "2026-12-10T11:00:00-06:00"
+    "not_before": "2026-12-10T11:00:00-06:00",
+    "media_id": "17880129957582574",
+    "posted_at": "2026-12-10T17:02:02.890175+00:00"
   },
   {
     "id": "x-quantai1",
