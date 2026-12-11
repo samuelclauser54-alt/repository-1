@@ -2840,12 +2840,14 @@
     "id": "x-strict",
     "title": "strict-trained AIs vs chill-trained AIs",
     "video": "x-strict.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "thumb_ms": 1200,
     "cover": "x-strict.jpg",
     "comment": "Controlled test: same network, same seed, same training caves, same 60 generations. Only the number of survivors per generation differed (10 vs 500 of 1,000). Round heights tuned blind to color.",
-    "not_before": "2026-12-11T15:00:00-06:00"
+    "not_before": "2026-12-11T15:00:00-06:00",
+    "media_id": "18120607475017197",
+    "posted_at": "2026-12-11T21:02:21.708087+00:00"
   },
   {
     "id": "x-btcai2",
