@@ -2828,11 +2828,13 @@
     "id": "x-carrier",
     "title": "100 AIs learning to land on an aircraft carrier",
     "video": "x-carrier.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "cover": "x-carrier.jpg",
     "not_before": "2026-12-11T13:00:00-06:00",
-    "thumb_ms": 9200
+    "thumb_ms": 9200,
+    "media_id": "18119681156111645",
+    "posted_at": "2026-12-11T19:02:00.510774+00:00"
   },
   {
     "id": "x-strict",
