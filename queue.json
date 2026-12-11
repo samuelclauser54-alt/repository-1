@@ -2853,12 +2853,14 @@
     "id": "x-btcai2",
     "title": "Bitcoin AI Part 2: the fix",
     "video": "x-btcai2.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "series",
     "series": "btc-ai",
     "thumb_ms": 17000,
     "cover": "x-btcai2.jpg",
-    "not_before": "2026-12-11T17:00:00-06:00"
+    "not_before": "2026-12-11T17:00:00-06:00",
+    "media_id": "18103594439438404",
+    "posted_at": "2026-12-11T23:02:10.843363+00:00"
   },
   {
     "id": "x-jetpack",
