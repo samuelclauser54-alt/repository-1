@@ -2866,11 +2866,13 @@
     "id": "x-jetpack",
     "title": "100 AIs learning to fly a jetpack",
     "video": "x-jetpack.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "cover": "x-jetpack.jpg",
     "not_before": "2026-12-12T13:00:00-06:00",
-    "thumb_ms": 7500
+    "thumb_ms": 7500,
+    "media_id": "18114064730193816",
+    "posted_at": "2026-12-12T19:02:00.711062+00:00"
   },
   {
     "id": "x-bridge",
