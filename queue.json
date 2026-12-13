@@ -2878,10 +2878,12 @@
     "id": "x-bridge",
     "title": "100 AIs learning to fly under a bridge",
     "video": "x-bridge.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "ai-learns",
     "cover": "x-bridge.jpg",
     "not_before": "2026-12-13T13:00:00-06:00",
-    "thumb_ms": 9500
+    "thumb_ms": 9500,
+    "media_id": "18111965204313304",
+    "posted_at": "2026-12-13T19:02:04.242435+00:00"
   }
 ]
