@@ -1,0 +1,19 @@
+The piston goes down twice. Only one trip makes power.
+
+Watch the valves. On the first trip down, the intake valve opens and the piston draws in air and fuel. On the second, both valves are closed as the burning mixture drives the piston down. The connecting rod turns that push into crankshaft rotation.
+
+At 6,000 RPM the crank turns 100 times each second. A four-stroke cylinder fires once every two turns under steady firing. That’s 50 power strokes per second, per cylinder.
+
+Follow @atc5.builds for more machines from the inside.
+
+Original 3D cutaway of a gasoline engine. Timing and clearances simplified. Playback speed varies. Colors illustrate gas movement and combustion. Engine audio is illustrative.
+
+“Simulacra” by Scott Buckley, excerpt mixed under narration. CC BY 4.0
+www.scottbuckley.com.au/library/simulacra/
+https://creativecommons.org/licenses/by/4.0/
+
+Datsun 280Z engine and exhaust sound by backpain4, edited excerpts. CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Datsun_280Z_-_engine_and_exhaust_sound_(YouTube_7Pi9iqSjA_M).opus
+https://creativecommons.org/licenses/by/3.0/
+
+#Engineering #Physics #HowItWorks #Engine
