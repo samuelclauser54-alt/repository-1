@@ -2,7 +2,7 @@
 from scoreboard import get, ts, SNAP, COLS, dt, os, csv, json, ROOT
 from statistics import median
 from pathlib import Path
-from format_test import compare, GROUPS
+from format_test import compare, compare_remotion, GROUPS
 
 def report_goals(samples, ids, label):
     cohort=sorted((r for mid,(_,r) in samples.items() if mid in ids),
@@ -29,9 +29,11 @@ def checkpoint():
     queue = json.loads(Path(ROOT,"queue.json").read_text())
     ids = {q["media_id"]:q["id"] for q in queue if q.get("media_id") and not q.get("trial")}
     narrated = {q["id"]:q["format"] for q in queue if not q.get("trial") and (q.get("format","").endswith("-narrated") or q.get("format")=="flight-lab")}
+    remotion={q["id"] for q in queue if q.get("renderer")=="remotion" and not q.get("trial")}
     # The Mac may have a pre-publication queue. Resolve only exact caption matches.
     files=[Path(ROOT,"captions",key+".txt") for pair in GROUPS.values() for key in pair]
     files.extend(Path(ROOT,"captions",key+".txt") for key in narrated)
+    files.extend(Path(ROOT,"captions",key+".txt") for key in remotion)
     captions={p.read_text().strip():p.stem for p in files if p.exists()}
     rows, seen, cursors = [], set(), set()
     params = dict(limit=50,fields="id,caption,timestamp,like_count,comments_count,media_product_type,insights.metric(views,reach,shares,saved,ig_reels_avg_watch_time,reels_skip_rate)")
@@ -88,6 +90,8 @@ def checkpoint():
     report_goals(matched,ids,"24h ±4h")
     report_goals(week_old,ids,"7d ±8h")
     compare(matched,ids)
+    compare_remotion(matched,ids,remotion,"24h")
+    compare_remotion(week_old,ids,remotion,"7d")
     for group in sorted(set(narrated.values())):
         rows=[row for mid,(_,row) in matched.items() if narrated.get(ids.get(mid))==group and row['shares'] and row['reach'] and int(row['reach'])>0]
         if rows:

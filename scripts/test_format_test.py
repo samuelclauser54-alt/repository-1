@@ -1,7 +1,7 @@
 from contextlib import redirect_stdout
 from io import StringIO
 from unittest import TestCase, main
-from format_test import compare, GROUPS
+from format_test import compare, compare_remotion, GROUPS
 
 class Comparison(TestCase):
     def setUp(self):
@@ -19,4 +19,16 @@ class Comparison(TestCase):
                 self.assertNotIn('Play the Odds',compare(self.rows,self.ids))
                 self.assertNotIn('Odds minus Pip',out.getvalue())
                 self.setUp()
+    def test_remotion_baseline(self):
+        ids={i:str(i) for i in range(15)}
+        rows={i:(1,dict(posted=f"{i:02}",views=str(i),reach='2000',shares='0',saved='1')) for i in ids}
+        del ids[11]  # not on the main grid
+        rows[6][1]['shares']=''
+        rows[7][1]['reach']='0'
+        with redirect_stdout(StringIO()):
+            report=compare_remotion(rows,ids,{'13'},'24h')['13']
+        self.assertEqual(report['views'],(13,6.5,10))
+        self.assertEqual(report['shares'],(0,0,8))
+        self.assertEqual(report['saved'],(.5,.5,9))
+
 if __name__=='__main__': main()

@@ -6,6 +6,14 @@ Grow @atc5.builds to 50,000 followers and 1 million views per Reel. Work only on
 
 Keep the math, science and engineering focus. Storyboard a physical question, an unexpected outcome and a close-up that reveals the mechanism. Each shot should add information. Build in Remotion with Three.js as needed. No new standalone Manim, Cairo or Blender videos. Prioritize visual quality over filling slots. Use --remotion only for actual Remotion compositions. The publisher checks the renderer label for new entries.
 
+## Visual STEM workflow
+
+Start from a shot that makes a viewer predict an outcome on mute. Check a public example and a primary source, then design an original test. See ~/stem-cuts for the Remotion pilot, review.py, shot design and music credits. Use real footage when cleared, dimensional close-ups for hidden mechanisms and a replay to prove the answer. Cut on contact or a matched shape. Test two openings privately, changing only one variable. Publish only the selected version. Use a specific series promise and a question two people could disagree about. No rewards for sharing.
+
+No ElevenLabs and no code-generated music or sounds. Use a recorded track with permission and attribution, recorded effects, and Kokoro narration. Keep a separate version without backing music for Instagram's native music picker. This publisher uses Instagram Login. Do not assume it can attach a song from the app. Never upload a native-song version with music baked in from an unlicensed source. Keep a source and license record for each asset.
+
+Review samples at 24 hours and 7 days. growth.py compares Remotion posts to up to ten prior matched main posts. Missing metrics are unknown. Use account-wide follower changes separately.
+
 ## Earlier experiments for analysis
 
 Use the queue timestamps as the release calendar. Keep the approved December batch intact. For new cuts, use Python with NumPy to run ~/shorts/kit/opening.py on each final MP4. Review motion below 12% or spread below 0.78 at phone size. A readable question and visible action matter more than a pass. Never add filler motion to raise the score.
