@@ -2890,10 +2890,12 @@
     "id": "pip-lag",
     "title": "Can lag break my AI pilot?",
     "video": "pip-lag.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "pip-flight",
     "not_before": "2026-12-17T11:00:00-06:00",
-    "thumb_ms": 500
+    "thumb_ms": 500,
+    "media_id": "18061108670587439",
+    "posted_at": "2026-12-17T17:01:58.815831+00:00"
   },
   {
     "id": "odds-solo",
