@@ -1,0 +1,11 @@
+A fair coin. Heads adds 50% to your balance. Tails takes 40% away. Would you play 20 rounds?
+
+I simulated 100 players starting with $100 each. The average finish was $390, but the middle player had just $35.
+
+Try two flips on paper. $100 becomes $150 after heads. Lose 40% of that and you have $90. Ten heads and ten tails leave you with about $35 in any order.
+
+One player got 17 heads and ended up with more than half of all the money in the game. That one result pulled the average way above the middle.
+
+Next in Play the Odds, I replay these exact flips with friends sharing the results.
+
+Simulated points shown in dollars. One run, seed 20261216. #Probability #Math #Simulation

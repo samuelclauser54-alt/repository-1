@@ -1,19 +1,27 @@
 """Private local IG checkpoint. One expanded request per page, no per-post requests."""
 from scoreboard import get, ts, SNAP, COLS, dt, os, csv, json, ROOT
 from statistics import median
+from pathlib import Path
+from format_test import compare, GROUPS
 
 def checkpoint():
     now = dt.datetime.now(dt.timezone.utc)
     account = get("me", fields="followers_count,media_count")
     followers = account["followers_count"]
     ids = {q["media_id"]:q["id"] for q in json.load(open(ROOT+"/queue.json")) if q.get("media_id")}
+    # The Mac may have a pre-publication queue. Resolve only exact caption matches.
+    files=[Path(ROOT,"captions",key+".txt") for pair in GROUPS.values() for key in pair]
+    captions={p.read_text().strip():p.stem for p in files if p.exists()}
     rows, seen, cursors = [], set(), set()
-    params = dict(limit=50,fields="id,timestamp,like_count,comments_count,media_product_type,insights.metric(views,reach,shares,saved,ig_reels_avg_watch_time,reels_skip_rate)")
+    params = dict(limit=50,fields="id,caption,timestamp,like_count,comments_count,media_product_type,insights.metric(views,reach,shares,saved,ig_reels_avg_watch_time,reels_skip_rate)")
     while True:
         page = get("me/media",**params)
         for m in page["data"]:
             if m["id"] in seen: continue
             seen.add(m["id"])
+            title=(m.get("caption") or "").strip()
+            if title in captions:
+                ids.setdefault(m["id"],captions[title])
             if m.get("media_product_type") != "REELS": continue
             ins = {i["name"]:i["values"][0]["value"] for i in m.get("insights",{}).get("data",[]) if i.get("values")}
             if "views" not in ins: continue
@@ -55,6 +63,7 @@ def checkpoint():
         print(f"Net follower change over ~7 days: {followers-weekly[min(weekly)]:+d}")
     else:
         print("Waiting for a week of follower snapshots.")
+    compare(matched,ids)
     sample=sorted((v[1] for v in matched.values()),key=lambda r:r["posted"],reverse=True)[:10]
     if sample:
         print("Closest samples to 24h (+/-4h), latest",len(sample),"median views",median(int(r["views"]) for r in sample))

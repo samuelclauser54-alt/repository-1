@@ -2896,12 +2896,30 @@
     "thumb_ms": 500
   },
   {
+    "id": "odds-solo",
+    "title": "Would you take this bet?",
+    "video": "odds-solo.mp4",
+    "status": "queued",
+    "not_before": "2026-12-18T13:00:00-06:00",
+    "format": "play-the-odds",
+    "thumb_ms": 1400
+  },
+  {
     "id": "pip-speed",
     "title": "How fast is too fast for AI?",
     "video": "pip-speed.mp4",
     "status": "queued",
     "format": "pip-flight",
-    "not_before": "2026-12-18T13:00:00-06:00",
+    "not_before": "2026-12-19T13:00:00-06:00",
     "thumb_ms": 500
+  },
+  {
+    "id": "odds-pool",
+    "title": "Play alone or team up?",
+    "video": "odds-pool.mp4",
+    "status": "queued",
+    "not_before": "2026-12-20T13:00:00-06:00",
+    "format": "play-the-odds",
+    "thumb_ms": 1400
   }
 ]
