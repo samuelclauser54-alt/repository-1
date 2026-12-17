@@ -2901,10 +2901,12 @@
     "id": "odds-solo",
     "title": "Would you take this bet?",
     "video": "odds-solo.mp4",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-17T13:00:00-06:00",
     "format": "play-the-odds",
-    "thumb_ms": 1400
+    "thumb_ms": 1400,
+    "media_id": "18217576999362371",
+    "posted_at": "2026-12-17T19:02:51.161770+00:00"
   },
   {
     "id": "pip-speed",
