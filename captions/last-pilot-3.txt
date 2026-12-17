@@ -1,0 +1,12 @@
+A pilot can aim for exactly the right spot and still crash.
+
+49 survivors. The gates slide up and down by 0.7 units in each direction. The AI sees where the gap is now, but it gets no reading for the wall’s velocity. The course I trained it on stood still.
+
+Watch gate eight closely. Nine pilots disappear in one opening.
+
+The next race adds a gust that keeps changing direction.
+
+Last Pilot • 3/5
+I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
+
+#Neuroevolution #Simulation #AI

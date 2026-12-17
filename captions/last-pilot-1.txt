@@ -1,0 +1,12 @@
+Pick red, blue, green or gold before the first gate. I’d pick a different color from whoever you’re watching with.
+
+I trained 300 tiny neural networks for 40 generations. The 100 highest ranked in the last generation got a number and a color. Four teams of 25. They can kick upward or let gravity take over.
+
+They practiced with openings 1.9 units tall. I narrowed them to 1.6 for the first race. Every crash is permanent.
+
+Next race, I take away half the gate updates.
+
+Last Pilot • 1/5
+I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
+
+#Neuroevolution #Simulation #AI

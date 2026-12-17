@@ -3021,5 +3021,55 @@
     "status": "queued",
     "not_before": "2026-12-30T13:00:00-06:00",
     "thumb_ms": 1200
+  },
+  {
+    "id": "last-pilot-1",
+    "title": "Last Pilot 1 of 5 • Pick your team",
+    "video": "last-pilot-1.mp4",
+    "cover": "last-pilot-1.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2026-12-31T13:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "last-pilot-2",
+    "title": "Last Pilot 2 of 5 • Sensor blackout",
+    "video": "last-pilot-2.mp4",
+    "cover": "last-pilot-2.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2027-01-01T13:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "last-pilot-3",
+    "title": "Last Pilot 3 of 5 • Moving gates",
+    "video": "last-pilot-3.mp4",
+    "cover": "last-pilot-3.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2027-01-02T13:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "last-pilot-4",
+    "title": "Last Pilot 4 of 5 • Crosswinds",
+    "video": "last-pilot-4.mp4",
+    "cover": "last-pilot-4.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2027-01-03T13:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "last-pilot-5",
+    "title": "Last Pilot 5 of 5 • The final seven",
+    "video": "last-pilot-5.mp4",
+    "cover": "last-pilot-5.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2027-01-04T13:00:00-06:00",
+    "thumb_ms": 800
   }
 ]

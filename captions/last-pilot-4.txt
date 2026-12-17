@@ -1,0 +1,12 @@
+Could you fly through a storm without a wind sensor?
+
+19 AI pilots entered this race. The walls stay put this time, but a vertical gust changes how quickly the pilots fall between kicks. Peak wind acceleration is 15 units per second squared against gravity of 22.
+
+The first two gates cut the field to seven. After that, nobody else crashed.
+
+The final is next. Which color are you backing?
+
+Last Pilot • 4/5
+I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
+
+#Neuroevolution #Simulation #AI

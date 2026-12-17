@@ -1,0 +1,12 @@
+Seven left from the original 100. Two reach the last opening. Who did you pick in race one?
+
+The first gap is 1.9 units tall. Each one shrinks by 0.15, leaving just 0.85 at gate eight. Every plane still needs 0.12 units of clearance on either side of its center.
+
+No upgrades between races. Same seven neural networks that earned their places. The gold pilot that wins this particular course is number 76.
+
+All five races are on the profile in order. Follow for more experiments with tiny AIs.
+
+Last Pilot • 5/5
+I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
+
+#Neuroevolution #Simulation #AI

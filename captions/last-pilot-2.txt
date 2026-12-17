@@ -1,0 +1,10 @@
+Would you rather lose half your vision or fly into a storm?
+
+70 pilots made it out of the first race. Normally they get the relative height of two openings 30 times a second. Here I removed the second reading entirely and zeroed the first one on alternate steps. They still know their vertical speed and distance to the next wall.
+
+Look how many drop before the first gate. Next up, they get their sensors back, but the walls start moving.
+
+Last Pilot • 2/5
+I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
+
+#Neuroevolution #Simulation #AI
