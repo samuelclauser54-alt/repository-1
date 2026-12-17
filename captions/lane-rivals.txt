@@ -1,0 +1,9 @@
+The best model depends on who’s across the board.
+
+Against the original champion, self-play generation 80 won 94.5% of 400 matches. Generation 120 won 70.5%. The older model looks stronger by that test.
+
+Then I used a separate round robin. Each pair played 40 seeds from both sides. Generation 120 beat generation 80 in 59 of 80 matches. That’s why the grid and the 400-match test have slightly different numbers.
+
+The opening clip shows generation 80 facing the original champion. The grid is the direct test.
+
+Original strategy simulation. The tactical view uses recorded positions and health, with stylized targeting lines. #GameAI #MachineLearning #Simulation

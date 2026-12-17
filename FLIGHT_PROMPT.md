@@ -4,7 +4,9 @@ Grow @atc5.builds to 10,000 followers and 100 million total Reel views. Work onl
 
 ## Format experiment
 
-Alternate Pip and Play the Odds at 13:00 Chicago. Each gets a weekday and a weekend slot. Keep both episodes in order. Use scripts/growth.py for the matched comparison. Check both views and shares per reach and inspect net growth over the full week. Two posts per format are exploratory. Replicate the stronger premise on a different topic before increasing volume. If both disappoint, try a third original format.
+For Dec 17–20, alternate Pip and Play the Odds at 13:00 Chicago. Each gets a weekday and a weekend slot. Keep both episodes in order. Use scripts/growth.py for the matched comparison. Check both views and shares per reach and inspect net growth over the full week. Two posts per format are exploratory. Replicate the stronger premise on a different topic before increasing volume. If both disappoint, try a third original format.
+
+For Dec 21–30, the queued test covers narrated Tape Lab, Lane Lab and Play the Odds. Use ~/shorts/market-lab as the source. Check the matched snapshots by series before repeating a premise. Keep narration synchronized with actual actions and label simulations. For trading, show signal time, execution delay, costs and a passive baseline. For games, distinguish recorded gameplay from a tactical view of an original simulation, and report test counts separately from chosen replays. Match examples to the relevant run. Keep the episode understandable on mute.
 
 For Play the Odds, replace flight-specific direction with a human choice. Make the opening answerable before showing a result. Simulate both choices with paired randomness. Use the coin faces and percussive score in ~/shorts/fair-game. Show the surprising outcome and one small worked example explaining it. Avoid claims about what always happens based on a single run. For the next test, try switching queues at a supermarket with the same customer service times.
 

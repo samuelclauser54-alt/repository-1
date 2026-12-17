@@ -1,0 +1,9 @@
+Would you defend the left side or save your energy?
+
+At four seconds blue saw 20 legal actions. Its left lane strength was 0.49 against red’s 1.92. The network scored waiting at 3.307, a rear-left pulse unit at 3.468 and the same unit on the right at 1.640.
+
+The network always takes the highest score. A gap of 0.161 was enough. Those scores have no percentage interpretation.
+
+This is a selected replay from generation 80 of my self-play experiment.
+
+Original strategy simulation. The tactical view uses recorded positions and health, with stylized targeting lines. #GameAI #MachineLearning #Simulation

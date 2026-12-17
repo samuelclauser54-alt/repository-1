@@ -1,0 +1,7 @@
+With 23 people you have 253 possible pairs. No one has to match YOU.
+
+It’s easier to count the chance that everyone’s birthday is different. The first person can have any date, the second has 364 dates left out of 365, the third has 363, and so on.
+
+Subtract that product from one. At 22 people the match probability is 47.57%. At 23 it’s 50.73%.
+
+The model assumes independent, equally likely birthdays across 365 days. The lines show possible pairs, not actual matches. #Probability #Math #DataVisualization

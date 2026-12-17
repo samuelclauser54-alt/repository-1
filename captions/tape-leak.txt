@@ -1,0 +1,9 @@
+The first number is impossible. The bug is one row of code.
+
+The return for Tuesday is only known at Tuesday’s close. Multiplying it by a signal made from that very same return lets a backtest skip every losing day.
+
+I let the bot see Tuesday’s close, buy or sell at Wednesday’s close, and earn Thursday’s close-to-close return. That turned $10,000 into $15,905 before costs. Holding SPY ended at $23,121.
+
+Next in Tape Lab, what happens when every switch costs money?
+
+Historical simulation using SPY daily adjusted closes, 2020–2025, Yahoo Finance via yfinance. Cash earns zero. No taxes or costs except where stated. No live orders. #Quant #Python #Backtesting

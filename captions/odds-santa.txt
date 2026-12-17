@@ -1,0 +1,7 @@
+One person picked their own name. Do you really have to restart the whole draw?
+
+If your group uses that rule, only 1,334,961 of the 3,628,800 equally likely assignments for ten people pass. That’s 36.79%.
+
+The valid arrangements are called derangements. With D(0) = 1 and D(1) = 0, the count follows D(n) = (n−1) × [D(n−1) + D(n−2)].
+
+The success probability approaches 1/e. A bigger group barely changes it. This assumes nobody can draw the same name twice and there are no other restrictions. #SecretSanta #Probability #Math

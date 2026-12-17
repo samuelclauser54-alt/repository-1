@@ -2921,5 +2921,105 @@
     "not_before": "2026-12-20T13:00:00-06:00",
     "format": "play-the-odds",
     "thumb_ms": 1400
+  },
+  {
+    "id": "tape-leak",
+    "title": "I gave my bot tomorrow’s prices",
+    "video": "tape-leak.mp4",
+    "cover": "tape-leak.jpg",
+    "format": "tape-narrated",
+    "status": "queued",
+    "not_before": "2026-12-21T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "lane-train",
+    "title": "I trained an AI to take my base",
+    "video": "lane-train.mp4",
+    "cover": "lane-train.jpg",
+    "format": "lane-narrated",
+    "status": "queued",
+    "not_before": "2026-12-22T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "odds-santa",
+    "title": "Who picked their own name?",
+    "video": "odds-santa.mp4",
+    "cover": "odds-santa.jpg",
+    "format": "odds-narrated",
+    "status": "queued",
+    "not_before": "2026-12-23T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "tape-drawdown",
+    "title": "Why a 100% gain fell short",
+    "video": "tape-drawdown.mp4",
+    "cover": "tape-drawdown.jpg",
+    "format": "tape-narrated",
+    "status": "queued",
+    "not_before": "2026-12-24T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "odds-birthday",
+    "title": "How many people before a match?",
+    "video": "odds-birthday.mp4",
+    "cover": "odds-birthday.jpg",
+    "format": "odds-narrated",
+    "status": "queued",
+    "not_before": "2026-12-25T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "lane-move",
+    "title": "What should blue play?",
+    "video": "lane-move.mp4",
+    "cover": "lane-move.jpg",
+    "format": "lane-narrated",
+    "status": "queued",
+    "not_before": "2026-12-26T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "tape-fees",
+    "title": "A winning bot that lost money",
+    "video": "tape-fees.mp4",
+    "cover": "tape-fees.jpg",
+    "format": "tape-narrated",
+    "status": "queued",
+    "not_before": "2026-12-27T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "lane-rivals",
+    "title": "Did my AI get worse?",
+    "video": "lane-rivals.mp4",
+    "cover": "lane-rivals.jpg",
+    "format": "lane-narrated",
+    "status": "queued",
+    "not_before": "2026-12-28T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "tape-neighbor",
+    "title": "Can AI spot a repeat?",
+    "video": "tape-neighbor.mp4",
+    "cover": "tape-neighbor.jpg",
+    "format": "tape-narrated",
+    "status": "queued",
+    "not_before": "2026-12-29T13:00:00-06:00",
+    "thumb_ms": 1200
+  },
+  {
+    "id": "tape-trend",
+    "title": "Can one line dodge a crash?",
+    "video": "tape-trend.mp4",
+    "cover": "tape-trend.jpg",
+    "format": "tape-narrated",
+    "status": "queued",
+    "not_before": "2026-12-30T13:00:00-06:00",
+    "thumb_ms": 1200
   }
 ]

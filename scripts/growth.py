@@ -8,9 +8,12 @@ def checkpoint():
     now = dt.datetime.now(dt.timezone.utc)
     account = get("me", fields="followers_count,media_count")
     followers = account["followers_count"]
-    ids = {q["media_id"]:q["id"] for q in json.load(open(ROOT+"/queue.json")) if q.get("media_id")}
+    queue = json.loads(Path(ROOT,"queue.json").read_text())
+    ids = {q["media_id"]:q["id"] for q in queue if q.get("media_id")}
+    narrated = {q["id"]:q["format"] for q in queue if q.get("format","").endswith("-narrated")}
     # The Mac may have a pre-publication queue. Resolve only exact caption matches.
     files=[Path(ROOT,"captions",key+".txt") for pair in GROUPS.values() for key in pair]
+    files.extend(Path(ROOT,"captions",key+".txt") for key in narrated)
     captions={p.read_text().strip():p.stem for p in files if p.exists()}
     rows, seen, cursors = [], set(), set()
     params = dict(limit=50,fields="id,caption,timestamp,like_count,comments_count,media_product_type,insights.metric(views,reach,shares,saved,ig_reels_avg_watch_time,reels_skip_rate)")
@@ -64,6 +67,12 @@ def checkpoint():
     else:
         print("Waiting for a week of follower snapshots.")
     compare(matched,ids)
+    for group in sorted(set(narrated.values())):
+        rows=[row for mid,(_,row) in matched.items() if narrated.get(ids.get(mid))==group and row['shares'] and row['reach'] and int(row['reach'])>0]
+        if rows:
+            views=median(int(row['views']) for row in rows)
+            rate=median(1000*int(row['shares'])/int(row['reach']) for row in rows)
+            print(f"{group} at ~24h, n={len(rows)}, median views {views:,.0f}, median shares/1k reached {rate:.3f}")
     sample=sorted((v[1] for v in matched.values()),key=lambda r:r["posted"],reverse=True)[:10]
     if sample:
         print("Closest samples to 24h (+/-4h), latest",len(sample),"median views",median(int(r["views"]) for r in sample))

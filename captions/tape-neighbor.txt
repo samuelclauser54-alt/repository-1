@@ -1,0 +1,9 @@
+Can yesterday’s chart find tomorrow’s trade?
+
+My nearest-neighbor model takes five daily returns and sums the squared differences against each older five-day window. It keeps the 30 closest. Each neighbor votes on the return after a one-close execution delay. Only labels already available at decision time can vote.
+
+More than 15 up votes means hold SPY, otherwise cash. The first vote shown is one example. The model recomputes the neighbors daily.
+
+$10,000 finished at $20,720 before costs. The simple buy-and-hold benchmark finished at $23,121.
+
+Historical simulation using SPY daily adjusted closes, 2020–2025, Yahoo Finance via yfinance. Cash earns zero. No taxes or costs except where stated. No live orders. #Quant #Python #Backtesting

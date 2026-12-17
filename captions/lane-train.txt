@@ -1,0 +1,9 @@
+Blue has half a second to decide. I never gave it a list of winning openings.
+
+For each legal action my simulator builds 25 inputs. A tiny neural network scores the moves and plays the highest one. Each generation keeps 16 of 96 networks and breeds mutated copies.
+
+Test win rates against a scripted opponent were 37.5% before training, 64.2% at generation 10 and 82.5% at generation 80. The selected loss and win show what that looks like. They aren’t the whole test.
+
+Next in Lane Lab, I’ll freeze one decision and show the scores.
+
+Original strategy simulation. The tactical view uses recorded positions and health, with stylized targeting lines. #GameAI #MachineLearning #Simulation

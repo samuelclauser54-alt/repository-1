@@ -1,0 +1,7 @@
+Down 66%, up 66%. Back to even?
+
+A hypothetical $100 at the November 29, 2021 high in this NVDA series fell to about $33.66 on October 14, 2022. Even doubling that leaves you short.
+
+The break-even calculation is 100 ÷ 33.66 − 1, about 197%. The adjusted close first cleared the old level again on May 25, 2023.
+
+I picked this peak and trough after seeing the history to show how recovery math works. Daily adjusted closes from Yahoo Finance via yfinance, normalized to $100. Historical illustration without fees or taxes. #DataVisualization #Quant #Math

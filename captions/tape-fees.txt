@@ -1,0 +1,9 @@
+How can a $5,905 gain turn into a $2,594 loss without changing one signal?
+
+I replayed a simple SPY rule. A positive daily return means go long at the next close. Otherwise move to cash at the next close. Ignore repeated signals if we already have that position.
+
+764 changes. My hypothetical one-way trading friction was 0.1% per change. Multiply by 0.999 that many times and you keep about 47% of the gross final balance.
+
+That’s a sensitivity test. Your actual trading costs could be different.
+
+Historical simulation using SPY daily adjusted closes, 2020–2025, Yahoo Finance via yfinance. Cash earns zero. No taxes or costs except where stated. No live orders. #Quant #Python #Backtesting

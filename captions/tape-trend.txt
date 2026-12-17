@@ -1,0 +1,7 @@
+That smooth gold line is 200 trading days of memory.
+
+Each evening I compare SPY with its trailing 200-day mean. At the following close, the simulation holds the fund if the signal was above the line, cash otherwise. The gold dots mark signal changes.
+
+The rule reduced the early 2020 dip in this test. It also switched positions 35 times and missed some of the rebound. From $10,000 it finished at $19,168 versus $23,121 for holding. Both before costs.
+
+Historical simulation using SPY daily adjusted closes, 2020–2025, Yahoo Finance via yfinance. Cash earns zero. No taxes or costs except where stated. No live orders. #Quant #Python #Backtesting
