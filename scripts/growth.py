@@ -42,12 +42,19 @@ def checkpoint():
         if r[4] and None not in r[5:10]:
             print(f"{ids.get(r[1],r[1][-6:]):16} {r[3]:8} {r[9]/1000:6.1f} {str(r[11])[:5]:>6} {1000*r[5]/r[4]:7.2f} {1000*r[7]/r[4]:7.3f}")
     matched={}
+    weekly={}
     with open(path) as f:
         for row in csv.DictReader(f):
+            offset=abs((now-ts(row["at"])).total_seconds()/3600-168)
+            if offset<=4: weekly[offset]=int(row["followers"])
             age=(ts(row["at"])-ts(row["posted"])).total_seconds()/3600
             key=row["media_id"]
             if abs(age-24)<=4 and abs(age-24)<matched.get(key,(5,))[0]:
                 matched[key]=(abs(age-24),row)
+    if weekly:
+        print(f"Net follower change over ~7 days: {followers-weekly[min(weekly)]:+d}")
+    else:
+        print("Waiting for a week of follower snapshots.")
     sample=sorted((v[1] for v in matched.values()),key=lambda r:r["posted"],reverse=True)[:10]
     if sample:
         print("Closest samples to 24h (+/-4h), latest",len(sample),"median views",median(int(r["views"]) for r in sample))

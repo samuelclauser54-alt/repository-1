@@ -8,6 +8,7 @@ scheduled main releases to one per Chicago day during the flight series.
 
 Env: IG_USER_ID, IG_ACCESS_TOKEN, MEDIA_BASE_URL, GITHUB_TOKEN, GITHUB_REPOSITORY, DRY_RUN
 """
+from pathlib import Path
 import json
 import os
 import random
@@ -186,7 +187,7 @@ def sync_issue(queue, issue, note=None):
 
 # ---- main -----------------------------------------------------------------
 def main():
-    queue = json.load(open(QUEUE))
+    queue = json.loads(Path(QUEUE).read_text())
     issue = control_issue() if os.environ.get("GITHUB_TOKEN") else None
     off = unticked(issue)
     for q in queue:   # the issue is the source of truth for skip / unskip
@@ -230,7 +231,7 @@ def main():
             print("no lane due right now")
     if nxt is not None:
         try:
-            caption = open(os.path.join(ROOT, "captions", f"{nxt['id']}.txt")).read().strip()
+            caption = (Path(ROOT) / "captions" / f"{nxt['id']}.txt").read_text().strip()
             check_caption(caption)
             url = f"{os.environ['MEDIA_BASE_URL'].rstrip('/')}/{nxt['video']}"
             print(f"posting {nxt['id']}  ({url})")
@@ -295,8 +296,7 @@ def main():
                     "open developers.facebook.com → your app, fix any alert, generate a new token, then run "
                     "`~/reel-autopilot/scripts/token.sh save` in Terminal. The reel is retried next slot.")
 
-    json.dump(queue, open(QUEUE, "w"), indent=2, ensure_ascii=False)
-    open(QUEUE, "a").write("\n")
+    Path(QUEUE).write_text(json.dumps(queue, indent=2, ensure_ascii=False) + "\n")
     if os.environ.get("GITHUB_TOKEN"):
         sync_issue(queue, issue, note)
     if nxt and nxt["status"] == "failed":
