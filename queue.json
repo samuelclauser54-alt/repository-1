@@ -2923,10 +2923,12 @@
     "id": "odds-pool",
     "title": "Play alone or team up?",
     "video": "odds-pool.mp4",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-17T17:00:00-06:00",
     "format": "play-the-odds",
-    "thumb_ms": 1400
+    "thumb_ms": 1400,
+    "media_id": "18140084398735818",
+    "posted_at": "2026-12-17T23:02:10.908932+00:00"
   },
   {
     "id": "tape-leak",
