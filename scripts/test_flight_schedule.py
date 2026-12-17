@@ -7,6 +7,14 @@ from unittest.mock import patch
 import publish as p
 
 class Schedule(unittest.TestCase):
+    def test_export_rule(self):
+        for key in p.LEGACY:
+            self.assertTrue(p.allowed_export(dict(id=key, video=key+".mp4")))
+        self.assertFalse(p.allowed_export(dict(id="flight-rescue",video="other.mp4")))
+        self.assertFalse(p.allowed_export(dict(id="new",video="new.mp4")))
+        self.assertFalse(p.allowed_export(dict(id="new",video="new.mp4",renderer="manim")))
+        self.assertTrue(p.allowed_export(dict(id="new",video="new.mp4",renderer="remotion")))
+
     def test_schedule(self):
         now=datetime.now(p.CHI).replace(hour=13,minute=30)
         class Clock(datetime):
@@ -20,7 +28,8 @@ class Schedule(unittest.TestCase):
                 check.reset_mock()
                 Path(p.QUEUE).write_text(json.dumps([
                     *[dict(status="posted",posted_at=(now-timedelta(hours=last)).isoformat())]*count,
-                    dict(status="queued",id="test",video="test.mp4",not_before=(now+timedelta(hours=delay)).isoformat())]))
+                    dict(status="queued",id="old",video="old.mp4"),
+                    dict(status="queued",renderer="remotion",id="test",video="test.mp4",not_before=(now+timedelta(hours=delay)).isoformat())]))
                 p.main()
                 self.assertEqual(check.called,expected)
 

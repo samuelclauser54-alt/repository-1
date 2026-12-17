@@ -187,6 +187,20 @@ def sync_issue(queue, issue, note=None):
 
 
 # ---- main -----------------------------------------------------------------
+# Exact pre-transition queue on Dec 17. Do not extend for new releases.
+LEGACY = frozenset("""
+pip-speed odds-pool tape-leak lane-train odds-santa tape-drawdown
+odds-birthday lane-move tape-fees lane-rivals tape-neighbor tape-trend
+last-pilot-1 last-pilot-2 last-pilot-3 last-pilot-4 last-pilot-5 flight-rescue
+""".split())
+
+
+def allowed_export(q):
+    return q.get("renderer") == "remotion" or (
+        q["id"] in LEGACY and q["video"] == q["id"] + ".mp4" and "renderer" not in q
+    )
+
+
 def main():
     queue = json.loads(Path(QUEUE).read_text())
     issue = control_issue() if os.environ.get("GITHUB_TOKEN") else None
@@ -197,13 +211,16 @@ def main():
         elif q["status"] == "skipped" and issue and q["id"] not in off:
             q["status"] = "queued"
 
+    for q in queue:
+        if q["status"] == "queued" and not allowed_export(q):
+            print(f"Skipping {q['id']} because a Remotion export is required")
     posted = [q for q in queue if q["status"] == "posted"]
     ts = lambda qs: max((datetime.fromisoformat(q["posted_at"]) for q in qs), default=None)
     last = ts([q for q in posted if not q.get("trial")])
     last_trial = ts([q for q in posted if q.get("trial")])
     last_any = ts(posted)
     # optional "not_before" (ISO time with offset) holds a reel back until then, so a small batch can be spread over days
-    ready = lambda q: q["status"] == "queued" and (not q.get("not_before") or
+    ready = lambda q: q["status"] == "queued" and allowed_export(q) and (not q.get("not_before") or
                                                    datetime.fromisoformat(q["not_before"]) <= datetime.now(timezone.utc))
     nxt_main = next((q for q in queue if ready(q) and not q.get("trial")), None)
     nxt_trial = next((q for q in queue if ready(q) and q.get("trial")), None)
@@ -214,10 +231,10 @@ def main():
     note = refresh_token() if SCHEDULED else None
     nxt = None
     if nxt_main is None and nxt_trial is None and any(q["status"] == "queued" for q in queue):
-        print("queued reels are held (not_before) until later: nothing to post now")
+        print("No eligible release. Check not_before and renderer.")
     elif nxt_main is None and nxt_trial is None:
         print("queue empty, nothing to post")
-        note = note or "⚠️ **Queue is empty.** Build the next tested flight before the next release."
+        note = note or "⚠️ **Queue is empty.** Build the next tested Remotion Reel before the next release."
     elif not SCHEDULED:
         nxt = nxt_main or nxt_trial                      # manual run: post the next reel now
     else:
