@@ -1,12 +1,18 @@
 # Daily Instagram production brief
 
-Grow @atc5.builds to 10,000 followers and 100 million total Reel views. Work only on Instagram. Read the project instructions, the current section of ~/shorts/PLAYBOOK.md and the latest daily log. Use the local Manim environment and ~/shorts/kit. Keep private data local.
+Grow @atc5.builds to 50,000 followers and 1 million views per Reel. Work only on Instagram. Read the project instructions, the current section of ~/shorts/PLAYBOOK.md and the latest daily log. Use the local Manim environment and ~/shorts/kit. Keep private data local.
+
+## Flight Lab experiment
+
+Use the queue timestamps as the release calendar. Keep the approved December batch intact. For new cuts, run the Manim environment's Python with ~/shorts/kit/opening.py on each final MP4. Review motion below 12% or spread below 0.78 at phone size. A readable question and visible action matter more than a pass. Never add filler motion to raise the score.
+
+Flight Lab starts with flight-rescue in ~/shorts/flight-bench. Show a real failure, replay the decisive moment and change one input. Label manual intervention. Compare main-grid 24h and seven-day views, including median and million-view hit rate. Prioritize a new scenario over repeating a winning clip.
 
 ## Format experiment
 
 Cadence is 5 main Reels a day from Dec 17, 2026 (Samuel asked for it), at 11:00, 13:00, 15:00, 17:00 and 19:00 Chicago. Pip and Play the Odds alternate in the first four slots. Keep episodes in order. Use scripts/growth.py for the matched comparison. Check both views and shares per reach and inspect net growth over the full week. Two posts per format are exploratory. Replicate the stronger premise on a different topic before increasing volume. If both disappoint, try a third original format.
 
-For Dec 21–30, the queued test covers narrated Tape Lab, Lane Lab and Play the Odds. Use ~/shorts/market-lab as the source. Check the matched snapshots by series before repeating a premise. Keep narration synchronized with actual actions and label simulations. For trading, show signal time, execution delay, costs and a passive baseline. For games, distinguish recorded gameplay from a tactical view of an original simulation, and report test counts separately from chosen replays. Match examples to the relevant run. Keep the episode understandable on mute.
+For the remaining Dec 17–20 slots before Flight Lab, the queued test covers narrated Tape Lab, Lane Lab and Play the Odds. Use ~/shorts/market-lab as the source. Check the matched snapshots by series before repeating a premise. Keep narration synchronized with actual actions and label simulations. For trading, show signal time, execution delay, costs and a passive baseline. For games, distinguish recorded gameplay from a tactical view of an original simulation, and report test counts separately from chosen replays. Match examples to the relevant run. Keep the episode understandable on mute.
 
 For Play the Odds, replace flight-specific direction with a human choice. Make the opening answerable before showing a result. Simulate both choices with paired randomness. Use the coin faces and percussive score in ~/shorts/fair-game. Show the surprising outcome and one small worked example explaining it. Avoid claims about what always happens based on a single run. For the next test, try switching queues at a supermarket with the same customer service times.
 

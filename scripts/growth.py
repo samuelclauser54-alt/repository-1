@@ -4,13 +4,31 @@ from statistics import median
 from pathlib import Path
 from format_test import compare, GROUPS
 
+def report_goals(samples, ids, label):
+    cohort=sorted((r for mid,(_,r) in samples.items() if mid in ids),
+                  key=lambda r:r["posted"],reverse=True)[:30]
+    if not cohort:
+        print(label, "waiting for matched main-grid samples")
+        return
+    views=[int(r["views"]) for r in cohort]
+    print(f"{label} latest {len(views)} main | mean {sum(views)/len(views):,.0f} | median {median(views):,.0f} | 1M+ {sum(v>=1_000_000 for v in views)}/{len(views)}")
+    for key,scale in (("skip",1),("avg_watch_ms",.001),("likes",1000),("shares",1000)):
+        vals=[]
+        for r in cohort:
+            if not r.get(key): continue
+            if scale==1000 and not int(r.get("reach") or 0): continue
+            vals.append(float(r[key])*scale/(int(r["reach"]) if scale==1000 else 1))
+        if vals:
+            unit={"skip":"%","avg_watch_ms":" seconds"}.get(key," per 1k reached")
+            print(f"  {key} median {median(vals):.3f}{unit} (n={len(vals)})")
+
 def checkpoint():
     now = dt.datetime.now(dt.timezone.utc)
     account = get("me", fields="followers_count,media_count")
     followers = account["followers_count"]
     queue = json.loads(Path(ROOT,"queue.json").read_text())
-    ids = {q["media_id"]:q["id"] for q in queue if q.get("media_id")}
-    narrated = {q["id"]:q["format"] for q in queue if q.get("format","").endswith("-narrated")}
+    ids = {q["media_id"]:q["id"] for q in queue if q.get("media_id") and not q.get("trial")}
+    narrated = {q["id"]:q["format"] for q in queue if not q.get("trial") and (q.get("format","").endswith("-narrated") or q.get("format")=="flight-lab")}
     # The Mac may have a pre-publication queue. Resolve only exact caption matches.
     files=[Path(ROOT,"captions",key+".txt") for pair in GROUPS.values() for key in pair]
     files.extend(Path(ROOT,"captions",key+".txt") for key in narrated)
@@ -36,11 +54,9 @@ def checkpoint():
         if cursor in cursors: raise RuntimeError("Repeated page")
         cursors.add(cursor)
         params["after"]=cursor
-    total=sum(r[3] for r in rows)
-    print(f"{followers:,}/10,000 followers | {total:,}/100,000,000 Reel views ({len(rows)} measured, {len(seen)}/{account['media_count']} media returned)")
+    print(f"{followers:,}/50,000 followers | {max(0,50000-followers):,} remaining | target 1M views per Reel")
+    print(f"{len(rows)} measured, {len(seen)}/{account['media_count']} media returned")
     if not rows: raise RuntimeError("Missing Reel insights")
-    if total<100_000_000:
-        print(f"Net follows needed per 1k remaining views: {1000*max(0,10000-followers)/(100_000_000-total):.3f}")
     os.makedirs(os.path.dirname(SNAP),exist_ok=True)
     path=os.path.join(os.path.dirname(SNAP),"growth.csv")
     new=not os.path.exists(path)
@@ -53,6 +69,7 @@ def checkpoint():
         if r[4] and None not in r[5:10]:
             print(f"{ids.get(r[1],r[1][-6:]):16} {r[3]:8} {r[9]/1000:6.1f} {str(r[11])[:5]:>6} {1000*r[5]/r[4]:7.2f} {1000*r[7]/r[4]:7.3f}")
     matched={}
+    week_old={}
     weekly={}
     with open(path) as f:
         for row in csv.DictReader(f):
@@ -60,12 +77,16 @@ def checkpoint():
             if offset<=4: weekly[offset]=int(row["followers"])
             age=(ts(row["at"])-ts(row["posted"])).total_seconds()/3600
             key=row["media_id"]
+            if abs(age-168)<=8 and abs(age-168)<week_old.get(key,(9,))[0]:
+                week_old[key]=(abs(age-168),row)
             if abs(age-24)<=4 and abs(age-24)<matched.get(key,(5,))[0]:
                 matched[key]=(abs(age-24),row)
     if weekly:
         print(f"Net follower change over ~7 days: {followers-weekly[min(weekly)]:+d}")
     else:
         print("Waiting for a week of follower snapshots.")
+    report_goals(matched,ids,"24h ±4h")
+    report_goals(week_old,ids,"7d ±8h")
     compare(matched,ids)
     for group in sorted(set(narrated.values())):
         rows=[row for mid,(_,row) in matched.items() if narrated.get(ids.get(mid))==group and row['shares'] and row['reach'] and int(row['reach'])>0]

@@ -3075,5 +3075,15 @@
     "status": "queued",
     "not_before": "2026-12-20T17:00:00-06:00",
     "thumb_ms": 800
+  },
+  {
+    "id": "flight-rescue",
+    "title": "Flight Lab • Why did one AI crash?",
+    "video": "flight-rescue.mp4",
+    "status": "queued",
+    "format": "flight-lab",
+    "thumb_ms": 200,
+    "cover": "flight-rescue.jpg",
+    "not_before": "2026-12-20T19:00:00-06:00"
   }
 ]

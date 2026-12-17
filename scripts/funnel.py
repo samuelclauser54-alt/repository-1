@@ -51,5 +51,5 @@ for k in range(DAYS, 0, -1):
     pday = time.strftime("%Y-%m-%d", time.gmtime(s))
     print(f"{pday:10} {views:8d} {visits:6d} {1000 * visits / max(views, 1):6.2f} {f:7d} "
           f"{100 * f / max(visits, 1):10.1f} {1000 * f / max(views, 1):6.2f}  {' '.join(posted.get(pday, []))}")
-print(f"{'TOTAL':10} {tv:8d} {tp:6d} {1000 * tp / max(tv, 1):6.2f} {tf:7d} {100 * tf / max(tp, 1):10.1f} {1000 * tf / max(tv, 1):6.2f}")
-print("Account ratios only. Gross follows are not net follower growth or attributed profile conversions. Goals 10k followers and 100M views.")
+print(f"{'TOTAL':10} {tv:8d} {tp:6d} {1000 * tp / max(tv, 1):6.2f} {tf:7d} {100 * tf / max(tp, 1):10.1f} {1000 * tf / max(tv, 1):6.3f}")
+print("Account ratios only. Gross follows are not net follower growth or attributed profile conversions. Goals 50k followers and 1M views per Reel.")

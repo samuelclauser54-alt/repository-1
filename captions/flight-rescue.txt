@@ -1,0 +1,11 @@
+99 AI pilots landed. The one that crashed actually found the runway.
+
+I replayed pilot 78 from my plane experiment. It hit the strip going down at 1.92 units per second. My simulation only allows 1.80.
+
+I rewound seven frames of the simulation, about 0.23 seconds, and set its target vertical speed to zero. The plane takes time to respond. It still came down, but at 1.05. Same start, same runway, one manual assist.
+
+These are 100 neural nets from generation 12 in a simplified model. Playback slows for the replay. The last save is mine.
+
+Follow Flight Lab for the next AI crash investigation. You can train a tiny AI in the browser through my bio.
+
+#Simulation #Neuroevolution #AI
