@@ -1,7 +1,7 @@
 """Post the next queued reel to Instagram. Runs from GitHub Actions cron.
 
 Scheduled slots are retry opportunities. Honor not_before and limit
-scheduled main releases to one per Chicago day during the flight series.
+scheduled main releases to DAILY_CAP per Chicago day (5 from 2026-12-17, user asked for 5/day).
   * never re-post something whose caption is already on the account
   * caption must have <= 5 hashtags and <= 2200 chars
   * reels unticked in the "Upcoming posts" issue are skipped
@@ -35,9 +35,10 @@ CHI = ZoneInfo("America/Chicago")
 # median of 3k views (1 hit in 4) and 21:00+ a median of 8k, against 20-58k for the 10:00-19:00 slots.
 # 7 main posts a day from 2026-11-28 (user asked for 7/day): every 2 h from 9:00 to 21:00. MIN_GAP drops to 1h40
 # so a slot that lands late in its random window never blocks the next one.
-WINDOWS = {"s09": (9.0, 9.25, 10.75), "s11": (11.0, 11.25, 12.75), "s13": (13.0, 13.25, 14.75),
-           "s15": (15.0, 15.25, 16.75), "s17": (17.0, 17.25, 18.75), "s19": (19.0, 19.25, 20.75),
-           "s21": (21.0, 21.25, 22.75)}
+# 5 main posts a day from 2026-12-17 (user asked for 5/day): every 2 h from 11:00 to 19:00, the best-performing hours.
+WINDOWS = {"s11": (11.0, 11.25, 12.75), "s13": (13.0, 13.25, 14.75), "s15": (15.0, 15.25, 16.75),
+           "s17": (17.0, 17.25, 18.75), "s19": (19.0, 19.25, 20.75)}
+DAILY_CAP = 5
 # "late" opens at 21:00, not 20:45: the evening post can land as late as 18:55 and MIN_GAP is 2 h (a 20:46 run was
 # skipped for that reason on 2026-11-16). keeper.py fires at 21:01 and again at 21:40 as a retry.
 # Trial Reels lane (from 2026-11-06): entries with "trial": true go out as Instagram Trial Reels (shown to
@@ -160,7 +161,7 @@ def unticked(issue):
 
 
 def render_issue(queue, note=None):
-    lines = ([note, ""] if note else []) + ["Untick a box to **skip** that reel. One scheduled main Reel per Chicago day. Dates indicate earliest release.",
+    lines = ([note, ""] if note else []) + ["Untick a box to **skip** that reel. Up to 5 scheduled main Reels per Chicago day. Dates indicate earliest release.",
              "Edit this issue from the GitHub app on your phone.", ""]
     for q in queue:
         if q["status"] == "queued":
@@ -169,7 +170,7 @@ def render_issue(queue, note=None):
         elif q["status"] == "skipped":
             lines.append(f"- [ ] `{q['id']}` {q['title']}")
     remaining = sum(q["status"] == "queued" and not q.get("trial") for q in queue)
-    if remaining < 2:
+    if remaining < 2 * DAILY_CAP:
         lines.insert(0, f"**Low queue** · {remaining} main Reels left. Prepare the next experiment.")
     done = [q for q in queue if q["status"] == "posted"][-5:]
     if done:
@@ -220,7 +221,9 @@ def main():
     elif not SCHEDULED:
         nxt = nxt_main or nxt_trial                      # manual run: post the next reel now
     else:
-        if nxt_main and not (last and (now_utc - last < MIN_GAP or last.astimezone(CHI).date() == now_utc.astimezone(CHI).date())) and \
+        today = sum(datetime.fromisoformat(q["posted_at"]).astimezone(CHI).date() == now_utc.astimezone(CHI).date()
+                    for q in posted if not q.get("trial"))
+        if nxt_main and today < DAILY_CAP and not (last and now_utc - last < MIN_GAP) and \
                 wait_for_slot(max(filter(None, [last, tried(nxt_main)]), default=None)):
             nxt = nxt_main
         elif nxt_trial and not (last_trial and now_utc - last_trial < TRIAL_GAP) and \

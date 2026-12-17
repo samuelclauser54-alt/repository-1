@@ -9,8 +9,8 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 CHI = ZoneInfo("America/Chicago")
-# one minute after each main window opens, plus a 21:40 retry
-TRIGGERS = ["09:01", "11:01", "13:01", "15:01", "17:01", "19:01", "21:01", "21:40"]   # 7 slots/day from 2026-11-28
+# one minute after each main window opens, plus a 20:20 retry
+TRIGGERS = ["11:01", "13:01", "15:01", "17:01", "19:01", "20:20"]   # 5 slots/day from 2026-12-17
 MAX_HOP = 5 * 3600
 REPO = os.environ["GITHUB_REPOSITORY"]
 

@@ -16,10 +16,10 @@ class Schedule(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, patch.multiple(p,SCHEDULED=True,DRY=True,datetime=Clock,QUEUE=tmp+"/q",ROOT=tmp), patch.dict(p.os.environ,{"GITHUB_TOKEN":"","MEDIA_BASE_URL":"https://example.org"}), patch.object(p,"refresh_token",return_value=None), patch.object(p,"check_caption") as check:
             Path(tmp,"captions").mkdir()
             Path(tmp,"captions","test.txt").write_text("test")
-            for last,delay,expected in [(3,0,False),(24,1,False),(24,0,True)]:
+            for last,count,delay,expected in [(3,1,0,True),(3,p.DAILY_CAP,0,False),(1,1,0,False),(24,1,1,False),(24,1,0,True)]:
                 check.reset_mock()
                 Path(p.QUEUE).write_text(json.dumps([
-                    dict(status="posted",posted_at=(now-timedelta(hours=last)).isoformat()),
+                    *[dict(status="posted",posted_at=(now-timedelta(hours=last)).isoformat())]*count,
                     dict(status="queued",id="test",video="test.mp4",not_before=(now+timedelta(hours=delay)).isoformat())]))
                 p.main()
                 self.assertEqual(check.called,expected)
