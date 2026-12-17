@@ -1,0 +1,15 @@
+Would you trust your pilot on hotel Wi-Fi?
+
+I gave Pip, a tiny neural net, the same 100 flights three times. Each run starts in a different spot. The only change between batches is how long a steering command takes to kick in.
+
+No added delay → 94 finishes
+200 ms → 45
+300 ms → 4
+
+That last tenth of a second cost Pip 41 finishes. The yellow lines trace a sample of the final runs.
+
+This is a 2D simulation with fixed forward speed and point collisions. I evolved the pilot for 40 generations with no added delay. These scores are for this course and these starts.
+
+Next flight, the lag is gone. How fast can Pip go before the hill wins?
+
+#Neuroevolution #Simulation #AI

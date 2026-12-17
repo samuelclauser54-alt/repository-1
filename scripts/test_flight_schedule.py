@@ -1,0 +1,27 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta
+from pathlib import Path
+from unittest.mock import patch
+import publish as p
+
+class Schedule(unittest.TestCase):
+    def test_schedule(self):
+        now=datetime.now(p.CHI).replace(hour=13,minute=30)
+        class Clock(datetime):
+            @classmethod
+            def now(cls,tz=None):
+                return now.astimezone(tz)
+        with tempfile.TemporaryDirectory() as tmp, patch.multiple(p,SCHEDULED=True,DRY=True,datetime=Clock,QUEUE=tmp+"/q",ROOT=tmp), patch.dict(p.os.environ,{"GITHUB_TOKEN":"","MEDIA_BASE_URL":"https://example.org"}), patch.object(p,"refresh_token",return_value=None), patch.object(p,"check_caption") as check:
+            Path(tmp,"captions").mkdir()
+            Path(tmp,"captions","test.txt").write_text("test")
+            for last,delay,expected in [(3,0,False),(24,1,False),(24,0,True)]:
+                check.reset_mock()
+                Path(p.QUEUE).write_text(json.dumps([
+                    dict(status="posted",posted_at=(now-timedelta(hours=last)).isoformat()),
+                    dict(status="queued",id="test",video="test.mp4",not_before=(now+timedelta(hours=delay)).isoformat())]))
+                p.main()
+                self.assertEqual(check.called,expected)
+
+if __name__=="__main__": unittest.main()

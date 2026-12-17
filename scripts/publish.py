@@ -1,13 +1,7 @@
 """Post the next queued reel to Instagram. Runs from GitHub Actions cron.
 
-Three slots a day (from 2026-11-02, user asked for 3/day): a random minute
-  8:30-10:30 am, 1:30-3:00 pm and 6:30-8:00 pm Chicago time. GitHub cron is unreliable (runs come
-  hours late or get dropped), so cron fires ~7 times per window and
-  wait_for_slot() makes sure exactly one of them posts, catching up if late.
-
-Safety rules (to look like a normal creator, never like a bot):
-  * at most THREE posts per day, never two within 3 hours (3/day in Oct 2026
-    got the third reel throttled to ~150-300 views; spacing them out is the mitigation)
+Scheduled slots are retry opportunities. Honor not_before and limit
+scheduled main releases to one per Chicago day during the flight series.
   * never re-post something whose caption is already on the account
   * caption must have <= 5 hashtags and <= 2200 chars
   * reels unticked in the "Upcoming posts" issue are skipped
@@ -165,13 +159,17 @@ def unticked(issue):
 
 
 def render_issue(queue, note=None):
-    lines = ([note, ""] if note else []) + ["Untick a box to **skip** that reel. Reels post top to bottom: 8-10 am and 5-7 pm Chicago (plus 12:30-2 pm on 3-a-day dates).",
+    lines = ([note, ""] if note else []) + ["Untick a box to **skip** that reel. One scheduled main Reel per Chicago day. Dates indicate earliest release.",
              "Edit this issue from the GitHub app on your phone.", ""]
     for q in queue:
         if q["status"] == "queued":
-            lines.append(f"- [x] `{q['id']}` {q['title']}")
+            release = q.get("not_before", "")[:10]
+            lines.append(f"- [x] `{q['id']}` {q['title']} {release}")
         elif q["status"] == "skipped":
             lines.append(f"- [ ] `{q['id']}` {q['title']}")
+    remaining = sum(q["status"] == "queued" and not q.get("trial") for q in queue)
+    if remaining < 2:
+        lines.insert(0, f"**Low queue** · {remaining} main Reels left. Prepare the next experiment.")
     done = [q for q in queue if q["status"] == "posted"][-5:]
     if done:
         lines += ["", "**Recently posted**"] + [f"- {q['posted_at'][:10]} {q['title']}" for q in done]
@@ -217,11 +215,11 @@ def main():
         print("queued reels are held (not_before) until later: nothing to post now")
     elif nxt_main is None and nxt_trial is None:
         print("queue empty, nothing to post")
-        note = note or "⚠️ **Queue is empty.** Approve next week's series so posting keeps going."
+        note = note or "⚠️ **Queue is empty.** Build the next tested flight before the next release."
     elif not SCHEDULED:
         nxt = nxt_main or nxt_trial                      # manual run: post the next reel now
     else:
-        if nxt_main and not (last and now_utc - last < MIN_GAP) and \
+        if nxt_main and not (last and (now_utc - last < MIN_GAP or last.astimezone(CHI).date() == now_utc.astimezone(CHI).date())) and \
                 wait_for_slot(max(filter(None, [last, tried(nxt_main)]), default=None)):
             nxt = nxt_main
         elif nxt_trial and not (last_trial and now_utc - last_trial < TRIAL_GAP) and \

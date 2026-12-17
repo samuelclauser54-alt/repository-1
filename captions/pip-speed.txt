@@ -1,0 +1,11 @@
+The bridge looks like the hard part. Watch the hill.
+
+Pip has to dive under the deck and climb immediately. At 50% extra speed the AI still finished 71 of 100 flights. At 60% extra speed, 68 got past the bridge and every one of those hit the hillside.
+
+More forward speed means less time to climb the same height. Pip can steer up and down but has no brakes.
+
+Same neural net, same 100 starts in each batch, no retraining, no added lag. This is a simplified 2D model with point collisions. The yellow paths are a sample of the final flights.
+
+Follow Pip for more AI flight tests.
+
+#Simulation #MachineLearning #Neuroevolution

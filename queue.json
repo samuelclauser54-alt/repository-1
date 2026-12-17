@@ -2885,5 +2885,23 @@
     "thumb_ms": 9500,
     "media_id": "18111965204313304",
     "posted_at": "2026-12-13T19:02:04.242435+00:00"
+  },
+  {
+    "id": "pip-lag",
+    "title": "Can lag break my AI pilot?",
+    "video": "pip-lag.mp4",
+    "status": "queued",
+    "format": "pip-flight",
+    "not_before": "2026-12-17T13:00:00-06:00",
+    "thumb_ms": 500
+  },
+  {
+    "id": "pip-speed",
+    "title": "How fast is too fast for AI?",
+    "video": "pip-speed.mp4",
+    "status": "queued",
+    "format": "pip-flight",
+    "not_before": "2026-12-18T13:00:00-06:00",
+    "thumb_ms": 500
   }
 ]

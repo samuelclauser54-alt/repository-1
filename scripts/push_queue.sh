@@ -24,10 +24,8 @@ git commit -qm "queue assets $(date +%F)" -- captions covers 2>/dev/null || true
 git checkout -q queue.json            # local changes are saved in the merged file
 git pull -q --rebase origin main
 mv queue.json.merged queue.json
-git add -A
-git commit -qm "queue: add reels $(date +%F)
-
-Co-Authored-By: Claude <noreply@anthropic.com>" || true
+git add -- queue.json
+git commit -qm "queue: add reels $(date +%F)" -- queue.json || true
 git push -q
 rm -f /tmp/queue_local.$$.json /tmp/queue_remote.$$.json
 echo pushed

@@ -21,7 +21,7 @@ COLS = ["at", "media_id", "posted", "views", "reach", "likes", "comments", "shar
 
 def get(path, **kw):
     kw["access_token"] = T
-    return json.load(urllib.request.urlopen(f"{IG}/{path}?{urllib.parse.urlencode(kw)}"))
+    return json.load(urllib.request.urlopen(f"{IG}/{path}?{urllib.parse.urlencode(kw)}", timeout=45))
 
 
 def snap():
