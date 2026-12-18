@@ -2984,9 +2984,11 @@
     "video": "odds-birthday.mp4",
     "cover": "odds-birthday.jpg",
     "format": "odds-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-18T17:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18506152990111155",
+    "posted_at": "2026-12-18T23:02:10.503509+00:00"
   },
   {
     "id": "lane-move",
