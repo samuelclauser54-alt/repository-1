@@ -2972,9 +2972,11 @@
     "video": "tape-drawdown.mp4",
     "cover": "tape-drawdown.jpg",
     "format": "tape-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-18T15:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18031365440927785",
+    "posted_at": "2026-12-18T21:02:28.124245+00:00"
   },
   {
     "id": "odds-birthday",
