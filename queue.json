@@ -2948,9 +2948,11 @@
     "video": "lane-train.mp4",
     "cover": "lane-train.jpg",
     "format": "lane-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-18T11:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "17972537226238772",
+    "posted_at": "2026-12-18T17:02:03.525592+00:00"
   },
   {
     "id": "odds-santa",
