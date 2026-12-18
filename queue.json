@@ -2960,9 +2960,11 @@
     "video": "odds-santa.mp4",
     "cover": "odds-santa.jpg",
     "format": "odds-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-18T13:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18119056106230827",
+    "posted_at": "2026-12-18T19:02:21.231769+00:00"
   },
   {
     "id": "tape-drawdown",
