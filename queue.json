@@ -2936,9 +2936,11 @@
     "video": "tape-leak.mp4",
     "cover": "tape-leak.jpg",
     "format": "tape-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-17T19:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18133005400883191",
+    "posted_at": "2026-12-18T01:02:10.381194+00:00"
   },
   {
     "id": "lane-train",
