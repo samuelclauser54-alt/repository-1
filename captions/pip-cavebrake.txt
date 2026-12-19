@@ -1,0 +1,17 @@
+The red plane was climbing when it hit the floor.
+
+I reran the original 1,000-flyer training and matched the saved flights. Pip flies with one of the tied top cave controllers. Same cave, 100 fresh starts, each flown twice. One second in, the red engine starts responding 250 ms late.
+
+Gold finished all 100. Red hit the floor 52 times and the roof 48 times. In this toy model the white dot is the collision point. A finish means staying inside for 20 seconds.
+
+Would you train with one fixed delay or change it every flight?
+
+Engine sound is illustrative, not a recording of this plane.
+
+Music “Resonance” by Scott Buckley, excerpt mixed with narration. https://www.scottbuckley.com.au/library/resonance/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Datsun 280Z engine and exhaust sound by backpain4, edited excerpt, illustrative sound. CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Datsun_280Z_-_engine_and_exhaust_sound_(YouTube_7Pi9iqSjA_M).opus
+https://creativecommons.org/licenses/by/3.0/
+
+#FlightLab #Simulation #ControlSystems

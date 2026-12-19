@@ -3123,5 +3123,16 @@
     "thumb_ms": 1300,
     "cover": "pip-deck.jpg",
     "not_before": "2026-12-21T13:00:00-06:00"
+  },
+  {
+    "id": "pip-cavebrake",
+    "title": "Flight Lab • Can Pip survive a quarter second of lag?",
+    "video": "pip-cavebrake.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-lab",
+    "thumb_ms": 700,
+    "cover": "pip-cavebrake.jpg",
+    "not_before": "2026-12-21T15:00:00-06:00"
   }
 ]
