@@ -1,6 +1,6 @@
 # Daily Instagram production brief
 
-Grow @atc5.builds to 50,000 followers and 1 million views per Reel. Work only on Instagram. Read the project instructions, the current section of ~/shorts/PLAYBOOK.md and the latest daily log. Make every new Instagram Reel in Remotion. Keep all 18 pre-transition queue entries through flight-rescue intact. Keep private data local.
+Grow @atc5.builds to 50,000 followers and an average of 50,000 views per Reel. Work only on Instagram. Read the project instructions, the current section of ~/shorts/PLAYBOOK.md and the latest daily log. Make every new Instagram Reel in Remotion. Respect held entries and not_before dates. Leave unused slots open during the December 19–23 test. Keep private data local.
 
 ## Production from Dec 17 onward
 
@@ -16,9 +16,9 @@ Review samples at 24 hours and 7 days. growth.py compares Remotion posts to up t
 
 ## Earlier experiments for analysis
 
-Use the queue timestamps as the release calendar. Keep the approved December batch intact. For new cuts, use Python with NumPy to run ~/shorts/kit/opening.py on each final MP4. Review motion below 12% or spread below 0.78 at phone size. A readable question and visible action matter more than a pass. Never add filler motion to raise the score.
+Use the queue timestamps as the release calendar. Do not resume held Tape or Lane entries automatically. Test visible mass starts and one narrowing obstacle against single-pilot stories. Compare the mean and median of the latest ten main Reels with seven-day measurements and report sample size. For new cuts, use Python with NumPy to run ~/shorts/kit/opening.py on each final MP4. Review motion below 12% or spread below 0.78 at phone size. A readable question and visible action matter more than a pass. Never add filler motion to raise the score.
 
-Flight Lab starts with flight-rescue in ~/shorts/flight-bench. Show a real failure, replay the decisive moment and change one input. Label manual intervention. Compare main-grid 24h and seven-day views, including median and million-view hit rate. Prioritize a new scenario over repeating a winning clip.
+Flight Lab starts with flight-rescue in ~/shorts/flight-bench. Show a real failure, replay the decisive moment and change one input. Label manual intervention. Compare main-grid 24h and seven-day views, including median and 50k hit rate. Prioritize a new scenario over repeating a winning clip.
 
 ## Format experiment
 

@@ -1,0 +1,14 @@
+How far can 100 AI pilots go if every opening shrinks?
+
+I trained 300 tiny neural networks for 40 generations on gates with a 1.9-unit gap. The top 100 from the final generation get one run each here. They can kick up or fall. They see the next two gate centers, but they never get told the size of the gap.
+
+The first opening is 100%. Each gate takes another 0.1 units away. At gate 14 the opening is just 0.6 units tall, and the pilot needs 0.12 clearance on each side. I tested six rates of narrowing and picked this close finish. The arrows illustrate the pilots. The simulation decides every collision.
+
+Engine audio illustrates the race.
+Music “Resonance” by Scott Buckley, excerpt mixed with narration. https://www.scottbuckley.com.au/library/resonance/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Datsun 280Z engine and exhaust sound by backpain4, edited excerpt, illustrative sound. CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Datsun_280Z_-_engine_and_exhaust_sound_(YouTube_7Pi9iqSjA_M).opus
+https://creativecommons.org/licenses/by/3.0/
+
+#Simulation #Neuroevolution #AI
