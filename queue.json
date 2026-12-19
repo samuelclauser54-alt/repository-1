@@ -2996,9 +2996,11 @@
     "video": "lane-move.mp4",
     "cover": "lane-move.jpg",
     "format": "lane-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-18T19:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18116573219232106",
+    "posted_at": "2026-12-19T01:02:11.036908+00:00"
   },
   {
     "id": "tape-fees",
