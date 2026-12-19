@@ -1,0 +1,11 @@
+The runway came up to meet Pip before the landing zone started.
+
+In this simplified simulation, a new pilot trained on a stationary deck made 100 of 100 landings. With the deck moving up and down, 58 attempts fell short, one hit too hard and one went long.
+
+I retrained the pilot on moving decks without giving it the deck’s speed. It made 98 of the same 100 test runs. Trial 3 still failed. Watch what changes on trial 5.
+
+The planes and vertical motion are enlarged for clarity. These were simulated trials with a single training seed.
+
+Music “Resonance” by Scott Buckley, excerpt mixed with narration. https://www.scottbuckley.com.au/library/resonance/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+#Simulation #MachineLearning #Engineering
