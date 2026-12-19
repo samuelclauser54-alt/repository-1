@@ -6,12 +6,12 @@ from format_test import compare, compare_remotion, GROUPS
 
 def report_goals(samples, ids, label):
     cohort=sorted((r for mid,(_,r) in samples.items() if mid in ids),
-                  key=lambda r:r["posted"],reverse=True)[:30]
+                  key=lambda r:r["posted"],reverse=True)[:10]
     if not cohort:
         print(label, "waiting for matched main-grid samples")
         return
     views=[int(r["views"]) for r in cohort]
-    print(f"{label} latest {len(views)} main | mean {sum(views)/len(views):,.0f} | median {median(views):,.0f} | 1M+ {sum(v>=1_000_000 for v in views)}/{len(views)}")
+    print(f"{label} latest {len(views)} main | mean {sum(views)/len(views):,.0f} / 50,000 goal | median {median(views):,.0f} | 50k+ {sum(v>=50_000 for v in views)}/{len(views)}")
     for key,scale in (("skip",1),("avg_watch_ms",.001),("likes",1000),("shares",1000)):
         vals=[]
         for r in cohort:
