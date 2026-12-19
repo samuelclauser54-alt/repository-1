@@ -3020,7 +3020,7 @@
     "video": "lane-rivals.mp4",
     "cover": "lane-rivals.jpg",
     "format": "lane-narrated",
-    "status": "queued",
+    "status": "held",
     "not_before": "2026-12-19T13:00:00-06:00",
     "thumb_ms": 1200
   },
@@ -3030,7 +3030,7 @@
     "video": "tape-neighbor.mp4",
     "cover": "tape-neighbor.jpg",
     "format": "tape-narrated",
-    "status": "queued",
+    "status": "held",
     "not_before": "2026-12-19T15:00:00-06:00",
     "thumb_ms": 1200
   },
@@ -3040,59 +3040,9 @@
     "video": "tape-trend.mp4",
     "cover": "tape-trend.jpg",
     "format": "tape-narrated",
-    "status": "queued",
+    "status": "held",
     "not_before": "2026-12-19T17:00:00-06:00",
     "thumb_ms": 1200
-  },
-  {
-    "id": "last-pilot-1",
-    "title": "Last Pilot 1 of 5 • Pick your team",
-    "video": "last-pilot-1.mp4",
-    "cover": "last-pilot-1.jpg",
-    "format": "last-pilot-narrated",
-    "status": "queued",
-    "not_before": "2026-12-19T19:00:00-06:00",
-    "thumb_ms": 800
-  },
-  {
-    "id": "last-pilot-2",
-    "title": "Last Pilot 2 of 5 • Sensor blackout",
-    "video": "last-pilot-2.mp4",
-    "cover": "last-pilot-2.jpg",
-    "format": "last-pilot-narrated",
-    "status": "queued",
-    "not_before": "2026-12-20T11:00:00-06:00",
-    "thumb_ms": 800
-  },
-  {
-    "id": "last-pilot-3",
-    "title": "Last Pilot 3 of 5 • Moving gates",
-    "video": "last-pilot-3.mp4",
-    "cover": "last-pilot-3.jpg",
-    "format": "last-pilot-narrated",
-    "status": "queued",
-    "not_before": "2026-12-20T13:00:00-06:00",
-    "thumb_ms": 800
-  },
-  {
-    "id": "last-pilot-4",
-    "title": "Last Pilot 4 of 5 • Crosswinds",
-    "video": "last-pilot-4.mp4",
-    "cover": "last-pilot-4.jpg",
-    "format": "last-pilot-narrated",
-    "status": "queued",
-    "not_before": "2026-12-20T15:00:00-06:00",
-    "thumb_ms": 800
-  },
-  {
-    "id": "last-pilot-5",
-    "title": "Last Pilot 5 of 5 • The final seven",
-    "video": "last-pilot-5.mp4",
-    "cover": "last-pilot-5.jpg",
-    "format": "last-pilot-narrated",
-    "status": "queued",
-    "not_before": "2026-12-20T17:00:00-06:00",
-    "thumb_ms": 800
   },
   {
     "id": "flight-rescue",
@@ -3102,29 +3052,17 @@
     "format": "flight-lab",
     "thumb_ms": 200,
     "cover": "flight-rescue.jpg",
-    "not_before": "2026-12-20T19:00:00-06:00"
+    "not_before": "2026-12-19T13:00:00-06:00"
   },
   {
-    "id": "inside-engine",
-    "title": "Inside the Engine • Two trips down, one power stroke",
-    "video": "inside-engine.mp4",
-    "renderer": "remotion",
+    "id": "last-pilot-1",
+    "title": "Last Pilot 1 of 5 • Pick your team",
+    "video": "last-pilot-1.mp4",
+    "cover": "last-pilot-1.jpg",
+    "format": "last-pilot-narrated",
     "status": "queued",
-    "format": "inside-the-machine",
-    "thumb_ms": 400,
-    "cover": "inside-engine.jpg",
-    "not_before": "2026-12-21T11:00:00-06:00"
-  },
-  {
-    "id": "pip-deck",
-    "title": "Flight Lab • Pip lands on a moving deck",
-    "video": "pip-deck.mp4",
-    "renderer": "remotion",
-    "status": "queued",
-    "format": "flight-lab",
-    "thumb_ms": 1300,
-    "cover": "pip-deck.jpg",
-    "not_before": "2026-12-21T13:00:00-06:00"
+    "not_before": "2026-12-19T17:00:00-06:00",
+    "thumb_ms": 800
   },
   {
     "id": "pip-cavebrake",
@@ -3135,6 +3073,68 @@
     "format": "flight-lab",
     "thumb_ms": 700,
     "cover": "pip-cavebrake.jpg",
-    "not_before": "2026-12-21T15:00:00-06:00"
+    "not_before": "2026-12-20T11:00:00-06:00"
+  },
+  {
+    "id": "last-pilot-2",
+    "title": "Last Pilot 2 of 5 • Sensor blackout",
+    "video": "last-pilot-2.mp4",
+    "cover": "last-pilot-2.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2026-12-20T17:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "pip-deck",
+    "title": "Flight Lab • Pip lands on a moving deck",
+    "video": "pip-deck.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-lab",
+    "thumb_ms": 1300,
+    "cover": "pip-deck.jpg",
+    "not_before": "2026-12-21T11:00:00-06:00"
+  },
+  {
+    "id": "last-pilot-3",
+    "title": "Last Pilot 3 of 5 • Moving gates",
+    "video": "last-pilot-3.mp4",
+    "cover": "last-pilot-3.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2026-12-21T17:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "inside-engine",
+    "title": "Inside the Engine • Two trips down, one power stroke",
+    "video": "inside-engine.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "inside-the-machine",
+    "thumb_ms": 400,
+    "cover": "inside-engine.jpg",
+    "not_before": "2026-12-22T11:00:00-06:00"
+  },
+  {
+    "id": "last-pilot-4",
+    "title": "Last Pilot 4 of 5 • Crosswinds",
+    "video": "last-pilot-4.mp4",
+    "cover": "last-pilot-4.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2026-12-22T17:00:00-06:00",
+    "thumb_ms": 800
+  },
+  {
+    "id": "last-pilot-5",
+    "title": "Last Pilot 5 of 5 • The final seven",
+    "video": "last-pilot-5.mp4",
+    "cover": "last-pilot-5.jpg",
+    "format": "last-pilot-narrated",
+    "status": "queued",
+    "not_before": "2026-12-23T17:00:00-06:00",
+    "thumb_ms": 800
   }
 ]
