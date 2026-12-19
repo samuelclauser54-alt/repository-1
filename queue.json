@@ -3008,9 +3008,11 @@
     "video": "tape-fees.mp4",
     "cover": "tape-fees.jpg",
     "format": "tape-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-19T11:00:00-06:00",
-    "thumb_ms": 1200
+    "thumb_ms": 1200,
+    "media_id": "18121513736275050",
+    "posted_at": "2026-12-19T17:02:04.397911+00:00"
   },
   {
     "id": "lane-rivals",
