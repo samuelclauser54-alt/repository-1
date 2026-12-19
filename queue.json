@@ -3048,11 +3048,13 @@
     "id": "flight-rescue",
     "title": "Flight Lab • Why did one AI crash?",
     "video": "flight-rescue.mp4",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-lab",
     "thumb_ms": 200,
     "cover": "flight-rescue.jpg",
-    "not_before": "2026-12-19T13:00:00-06:00"
+    "not_before": "2026-12-19T13:00:00-06:00",
+    "media_id": "18213556603369640",
+    "posted_at": "2026-12-19T19:02:10.051387+00:00"
   },
   {
     "id": "last-pilot-1",
