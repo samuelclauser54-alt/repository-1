@@ -1,8 +1,8 @@
-Would you rather lose half your vision or fly into a storm?
+70 AI pilots survived. I just cut their vision. Is your color still in?
 
-70 pilots made it out of the first race. Normally they get the relative height of two openings 30 times a second. Here I removed the second reading entirely and zeroed the first one on alternate steps. They still know their vertical speed and distance to the next wall.
+Follow for tomorrow's race: the sensors return, but the gates start moving.
 
-Look how many drop before the first gate. Next up, they get their sensors back, but the walls start moving.
+Normally they read the relative height of two openings 30 times a second. Here I removed the second reading entirely and zeroed the first on alternate steps. They still know their vertical speed and distance to the next wall.
 
 Last Pilot • 2/5
 I tested difficulty settings to get a close tournament with one finisher. The flight paths and eliminations come from the simulation. Playback speed varies.
