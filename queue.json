@@ -3073,10 +3073,12 @@
     "title": "Can one AI clear all 14 gates?",
     "video": "gate14.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "swarm-gates",
     "thumb_ms": 500,
-    "not_before": "2026-12-19T19:00:00-06:00"
+    "not_before": "2026-12-19T19:00:00-06:00",
+    "media_id": "18092308751304383",
+    "posted_at": "2026-12-20T01:02:06.149691+00:00"
   },
   {
     "id": "pip-cavebrake",
