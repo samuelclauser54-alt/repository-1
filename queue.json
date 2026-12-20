@@ -3085,11 +3085,13 @@
     "title": "Flight Lab • Can Pip survive a quarter second of lag?",
     "video": "pip-cavebrake.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-lab",
     "thumb_ms": 700,
     "cover": "pip-cavebrake.jpg",
-    "not_before": "2026-12-20T11:00:00-06:00"
+    "not_before": "2026-12-20T11:00:00-06:00",
+    "media_id": "18130774114905891",
+    "posted_at": "2026-12-20T17:02:08.252498+00:00"
   },
   {
     "id": "last-pilot-2",
