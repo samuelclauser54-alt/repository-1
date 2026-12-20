@@ -1,0 +1,24 @@
+I gave a crashing pilot a ghost
+
+A quarter second of engine lag crashed a trained AI pilot in every simulated flight. Then the pilot started steering from where the plane would be seven frames later.
+
+Same trained AI, same starts, six caves, 100 flights each: no lag, lag, and lag plus ghost. I also tried turning the throttle response down with the lag removed.
+
+The ghost replays orders that are already on their way to the engine. Here it knows the whole cave and the exact delay, with no sensor noise, so this is a best case in a toy simulation and not proof for real aircraft. Depth, rock and plane size are illustrated. The flight paths are the recorded runs.
+
+What happens if the lag changes mid-flight and nobody tells the ghost?
+
+How many of the 600 flights do you think finish? Tell me your guess below.
+
+Follow @atc5.builds for more original flight experiments.
+
+Simulation and visuals by @atc5.builds. Narration is a synthetic voice (Kokoro).
+Music “Simulacra” by Scott Buckley, excerpt mixed with narration. CC BY 4.0
+https://www.scottbuckley.com.au/library/simulacra/
+https://creativecommons.org/licenses/by/4.0/
+Datsun 280Z engine and exhaust sound by backpain4, edited excerpts, illustrative sound. CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Datsun_280Z_-_engine_and_exhaust_sound_(YouTube_7Pi9iqSjA_M).opus
+https://creativecommons.org/licenses/by/3.0/
+Spark sound “Zzrrrp sizzle” from PDSounds, public domain.
+
+#Simulation #AI #ControlTheory #Engineering
