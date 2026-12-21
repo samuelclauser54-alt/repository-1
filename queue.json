@@ -3110,11 +3110,13 @@
     "title": "Flight Lab • Pip lands on a moving deck",
     "video": "pip-deck.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-lab",
     "thumb_ms": 1300,
     "cover": "pip-deck.jpg",
-    "not_before": "2026-12-21T11:00:00-06:00"
+    "not_before": "2026-12-21T11:00:00-06:00",
+    "media_id": "17955792492358825",
+    "posted_at": "2026-12-21T17:02:26.224805+00:00"
   },
   {
     "id": "last-pilot-3",
