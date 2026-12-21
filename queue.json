@@ -3124,9 +3124,11 @@
     "video": "last-pilot-3.mp4",
     "cover": "last-pilot-3.jpg",
     "format": "last-pilot-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-21T17:00:00-06:00",
-    "thumb_ms": 800
+    "thumb_ms": 800,
+    "media_id": "18124155847787593",
+    "posted_at": "2026-12-21T23:02:08.732650+00:00"
   },
   {
     "id": "inside-engine",
