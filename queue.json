@@ -3149,9 +3149,11 @@
     "video": "last-pilot-4.mp4",
     "cover": "last-pilot-4.jpg",
     "format": "last-pilot-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-22T17:00:00-06:00",
-    "thumb_ms": 800
+    "thumb_ms": 800,
+    "media_id": "18475509160185086",
+    "posted_at": "2026-12-22T23:02:13.439923+00:00"
   },
   {
     "id": "last-pilot-5",
