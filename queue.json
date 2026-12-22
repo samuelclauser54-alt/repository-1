@@ -3135,11 +3135,13 @@
     "title": "Inside the Engine • Two trips down, one power stroke",
     "video": "inside-engine.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "inside-the-machine",
     "thumb_ms": 400,
     "cover": "inside-engine.jpg",
-    "not_before": "2026-12-22T11:00:00-06:00"
+    "not_before": "2026-12-22T11:00:00-06:00",
+    "media_id": "18132155810292580",
+    "posted_at": "2026-12-22T17:02:08.394234+00:00"
   },
   {
     "id": "last-pilot-4",
