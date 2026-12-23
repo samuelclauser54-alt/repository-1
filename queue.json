@@ -3161,9 +3161,11 @@
     "video": "last-pilot-5.mp4",
     "cover": "last-pilot-5.jpg",
     "format": "last-pilot-narrated",
-    "status": "queued",
+    "status": "posted",
     "not_before": "2026-12-23T17:00:00-06:00",
-    "thumb_ms": 800
+    "thumb_ms": 800,
+    "media_id": "18112697693342745",
+    "posted_at": "2026-12-23T23:02:10.832929+00:00"
   },
   {
     "id": "ghost-flight",
