@@ -273,6 +273,8 @@ def main():
                         extra["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
                     if nxt.get("thumb_ms") is not None:
                         extra["thumb_offset"] = str(int(nxt["thumb_ms"]))
+                    if nxt.get("ai_label"):   # synthetic voice or realistic AI content: Meta's self-disclosure field
+                        extra["is_ai_generated"] = "true"
                     if nxt.get("cover"):   # designed cover for the profile grid (served next to the videos)
                         extra["cover_url"] = f"{os.environ['MEDIA_BASE_URL'].rstrip('/')}/{nxt['cover']}"
                     try:
