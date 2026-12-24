@@ -3172,8 +3172,10 @@
     "title": "I gave a crashing pilot a ghost",
     "video": "ghost-flight.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-lab",
-    "not_before": "2026-12-24T11:00:00-06:00"
+    "not_before": "2026-12-24T11:00:00-06:00",
+    "media_id": "18124199527769543",
+    "posted_at": "2026-12-24T17:03:24.689482+00:00"
   }
 ]
