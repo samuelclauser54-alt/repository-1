@@ -1,0 +1,14 @@
+You had the toy. Then the claw let go.
+
+One maker's own manual explains why: the claw closes at 100% power, then backs off to a strength the owner sets. The owner also types in a payout target.
+
+With the manual's example (50¢ a game, $2 toy, 33% payout), that's about one toy every 12 games. I simulated 100,000 players at those odds: after 12 games, 35.7% had won nothing.
+
+Not every machine is set up this way, and you can't tell from the outside.
+
+What's the most you've ever spent on one toy?
+
+Source: ICE Plush Bus owner's manual, pages 7, 8, 12 and 14. The simulation assumes wins land at random. Animation and AI voice made with code.
+Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#clawmachine #arcade #engineering #math #howitworks
