@@ -1,0 +1,16 @@
+Roller coaster loops aren't circles. A perfect circle would hit you with at least 6 g.
+
+To stay on at the top you need v² = gr. Fall back to the bottom and that becomes 5gr, so you feel 6 g, whatever size the loop is.
+
+The fix is a teardrop: a wide curve where you're fast, a tight one where you're slow. I simulated both at 20 m tall:
+• Circle: 6.0 g
+• Teardrop: 3.6 g
+
+Both run at the slowest safe speed with no friction. Werner Stengel made the switch famous in the 1970s.
+
+Hands up or holding on?
+
+Animation and AI voice made with code.
+Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#physics #rollercoaster #math #engineering #simulation

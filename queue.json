@@ -3188,5 +3188,115 @@
     "thumb_ms": 1000,
     "not_before": "2026-12-25T13:00:00-06:00",
     "ai_label": true
+  },
+  {
+    "id": "deep-lift",
+    "title": "Snap every cable: how an elevator still stops",
+    "video": "deep-lift.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1000,
+    "not_before": "2026-12-26T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-slot",
+    "title": "Slot machine wheels don't decide if you win",
+    "video": "deep-slot.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1100,
+    "not_before": "2026-12-27T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-belt",
+    "title": "The explosive charge in your seat belt",
+    "video": "deep-belt.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 900,
+    "not_before": "2026-12-28T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-pump",
+    "title": "How a gas nozzle knows your tank is full",
+    "video": "deep-pump.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1000,
+    "not_before": "2026-12-29T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-mask",
+    "title": "The oxygen above your seat is a chemical candle",
+    "video": "deep-mask.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1100,
+    "not_before": "2026-12-30T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-code",
+    "title": "The last digit of a barcode is a lie detector",
+    "video": "deep-code.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1000,
+    "not_before": "2026-12-31T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-smoke",
+    "title": "The radioactive metal in your smoke alarm",
+    "video": "deep-smoke.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1000,
+    "not_before": "2027-01-01T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-loop",
+    "title": "Why coaster loops aren't circles",
+    "video": "deep-loop.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 700,
+    "not_before": "2027-01-02T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-light",
+    "title": "How a traffic light knows you're there",
+    "video": "deep-light.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 1100,
+    "not_before": "2027-01-03T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "deep-watch",
+    "title": "The tuning fork in your watch",
+    "video": "deep-watch.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "deep-cuts",
+    "thumb_ms": 400,
+    "not_before": "2027-01-04T13:00:00-06:00",
+    "ai_label": true
   }
 ]

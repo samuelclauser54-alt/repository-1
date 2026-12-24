@@ -1,0 +1,17 @@
+There's a tiny tuning fork in most quartz watches, and it shakes 32,768 times a second.
+
+That number is 2 to the 15th. Cut it in half fifteen times and you get exactly one pulse a second, which kicks the motor that moves the hand.
+
+The numbers:
+• ±15 seconds a month is about 6 parts per million
+• In a 0 °F freezer it would lose about 5 seconds a day, using a typical crystal curve (0.034 ppm per °C²)
+• Your wrist helps by keeping the crystal warm and steady
+
+The shaking is slowed down and exaggerated so you can see it.
+
+Who do you know that's always five minutes late?
+
+Animation and AI voice made with code.
+Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#math #physics #watches #howitworks #engineering

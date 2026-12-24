@@ -1,0 +1,17 @@
+The wheels on this kind of slot machine don't decide anything. A chip does.
+
+US Patent 4,448,419 (1984) lets the chip pick from a longer list than the wheel can show. In the patent's example, cherries sit on 2 of 22 stops, but only 3 of 44 numbers.
+
+The jackpot is my own example: 22 stops on each wheel, 64 numbers in the chip.
+• What the wheels suggest: 1 in 10,648
+• What the chip says: 1 in 262,144
+• My million simulated spins: 94 expected by the wheels, 4 paid
+
+Real machines vary and publish their own odds rules. The page shown is redrawn, not a scan.
+
+Did you know the wheels were just a screen?
+
+Animation and AI voice made with code.
+Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#probability #math #statistics #howitworks #coding

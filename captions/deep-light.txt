@@ -1,0 +1,18 @@
+Many traffic lights know you're there, and it isn't the camera or your weight.
+
+There's a loop of wire under the road. Your car's metal changes its magnetic field, and a box on the corner notices.
+
+On a bike? I computed the sideways field for a 6 ft square loop. For an upright wheel, the middle is a dead spot. The strongest place is right on top of the wire.
+
+I also simulated a quiet side street, one car every 40 s:
+• Fixed 60 s timer: 19 s average wait
+• Loop: about 3 s
+
+Not every light has a loop. Some use cameras or radar, and some just run a timer.
+
+Can you spot the cut lines at your nearest light?
+
+Animation and AI voice made with code.
+Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#physics #engineering #howitworks #cycling #simulation

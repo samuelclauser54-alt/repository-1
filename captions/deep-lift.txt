@@ -1,0 +1,18 @@
+Snap every cable and an elevator still stops itself.
+
+A wheel called the governor watches the car's speed. Too fast, and weights swing out, a clamp grabs a second rope, and that rope yanks steel wedges into the rails.
+
+The numbers:
+• Earliest trip allowed: 115% of rated speed (California Title 8, §3036)
+• A 500 ft/min car in free fall reaches 625 ft/min in 0.32 s, after about 20 inches
+• Ten floors (30 m) with no brakes: 54 mph
+• With the brakes: about 6.5 ft to stop, assuming 0.1 s to react and 0.8 g of braking
+
+The mechanism is simplified and there's no air drag in the simulation.
+
+Would you still take the stairs?
+
+Animation and AI voice made with code.
+Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#engineering #physics #elevator #howitworks #math

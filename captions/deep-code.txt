@@ -1,0 +1,17 @@
+The last number on a barcode isn't part of the product. It's a lie detector.
+
+Try it on anything in your kitchen with a 12 digit code:
+1. Add digits 1, 3, 5, 7, 9 and 11, then triple it
+2. Add digits 2, 4, 6, 8 and 10
+3. The last digit is whatever gets you to the next ten
+
+I tested 100,000 random codes with one wrong digit and it caught every one. With two neighbors swapped it missed about 1 in 9, always when the digits were exactly 5 apart.
+
+This is for UPC-A, the 12 digit kind used in the US and Canada.
+
+Did yours work? Comment the last digit.
+
+Animation and AI voice made with code.
+Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#math #coding #barcode #howitworks #computerscience

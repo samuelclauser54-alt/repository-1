@@ -1,0 +1,18 @@
+There's a small explosive charge in most modern seat belts.
+
+First trick: a hanging weight and a spinning clutch lock the reel when you brake or yank it. Second trick: in a crash, a charge fires a piston that winds in the slack.
+
+The numbers:
+• The reel must lock at 0.7 g within 1 inch of belt (49 CFR 571.209)
+• At 0.7 g the weight swings 35°
+• 30 mph stopped in 2 ft is about 15 g
+• With 4 inches of slack you meet your own belt at about 12 mph
+
+I assumed a steady stop with the rider coasting through the slack. The mechanism is simplified. The injury figure is from the CDC.
+
+Do you buckle up in the back?
+
+Animation and AI voice made with code.
+Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#physics #cars #engineering #howitworks #safety

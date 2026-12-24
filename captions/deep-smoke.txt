@@ -1,0 +1,18 @@
+A lot of smoke alarms hold a speck of radioactive metal, and it's there to save your life.
+
+Americium-241 charges the air between two plates, so a tiny current flows. Smoke grabs the charged air, the current drops, and the alarm screams.
+
+The numbers:
+• 1 microcurie = 37,000 atoms breaking apart every second
+• Half-life: 432 years, so under 2% is gone after ten years
+• Dose from two alarms: under 0.002 millirem a year (US NRC)
+• Average American, all sources: about 620 millirem a year
+
+This is the ionization type. Fire safety groups suggest having photoelectric sensing too. Never take an alarm apart.
+
+Which kind is on your ceiling?
+
+Animation and AI voice made with code.
+Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#physics #science #radioactive #howitworks #engineering

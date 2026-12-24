@@ -1,0 +1,17 @@
+A gas nozzle knows your tank is full with no computer in the handle. It's breathing.
+
+Gas speeding through a narrow throat makes low pressure, which sips air through a tiny hole near the tip. When gas covers the hole, the suction pulls a rubber disk instead, and click.
+
+The numbers:
+• Federal limit: 10 gallons a minute
+• Through a 10 mm throat (my example size) that's 18 mph and a drop of about 3.3 psi
+• The fuel carries energy at about 20 megawatts, like 80 fast chargers at 250 kW
+
+That compares energy in the fuel, and engines waste most of it as heat. The cutaway is simplified.
+
+Do you stop on an even number?
+
+Animation and AI voice made with code.
+Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#physics #engineering #howitworks #cars #science
