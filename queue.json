@@ -3183,11 +3183,13 @@
     "title": "Why claw machines let go",
     "video": "deep-claw.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1000,
     "not_before": "2026-12-25T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18114805355349853",
+    "posted_at": "2026-12-25T19:02:07.886683+00:00"
   },
   {
     "id": "deep-lift",
