@@ -3196,11 +3196,13 @@
     "title": "Snap every cable: how an elevator still stops",
     "video": "deep-lift.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1000,
     "not_before": "2026-12-26T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "17876620092693537",
+    "posted_at": "2026-12-26T19:02:29.967617+00:00"
   },
   {
     "id": "deep-slot",
