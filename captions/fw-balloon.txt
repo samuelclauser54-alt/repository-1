@@ -1,0 +1,16 @@
+100 AIs learning to fly a hot air balloon. 🎈
+
+They have no steering at all, only up and down. But the wind blows a different way at each height, so they learn to ride one wind out and another one back. Real balloon pilots use the same trick.
+
+• Generation 1: 1 of 100 reach the field
+• Generation 7: 20 of 100 reach the field
+• Generation 17: 53 of 100 reach the field
+• Generation 44: 89 of 100 reach the field
+
+Each AI is a tiny neural network. Every generation 300 of them try, the best 30 are kept, and the rest are copies of those with small random changes. You're watching each generation's best 100, from starting spots they never trained on.
+
+Would you get in one with generation 7 flying? What should they fly next?
+
+A simplified 2D simulation. Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#ai #machinelearning #simulation #coding #engineering

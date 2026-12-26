@@ -3300,5 +3300,45 @@
     "thumb_ms": 400,
     "not_before": "2027-01-04T13:00:00-06:00",
     "ai_label": true
+  },
+  {
+    "id": "fw-heli",
+    "title": "100 AIs learning to land a helicopter",
+    "video": "fw-heli.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-26T17:00:00-06:00"
+  },
+  {
+    "id": "fw-pizza",
+    "title": "100 AIs learning to deliver a pizza",
+    "video": "fw-pizza.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-27T17:00:00-06:00"
+  },
+  {
+    "id": "fw-fire",
+    "title": "100 AIs learning to fight a fire",
+    "video": "fw-fire.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-28T17:00:00-06:00"
+  },
+  {
+    "id": "fw-balloon",
+    "title": "100 AIs learning to fly a hot air balloon",
+    "video": "fw-balloon.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-29T17:00:00-06:00"
   }
 ]

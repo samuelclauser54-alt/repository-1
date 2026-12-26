@@ -1,0 +1,16 @@
+100 AIs learning to fight a fire from the air. 🔥
+
+Each plane gets one drop. Too high and the water turns to mist. Too low and there's no room left to clear the mountain.
+
+• Generation 1: 0 of 100 hit the fire and get out
+• Generation 7: 16 of 100 hit the fire and get out
+• Generation 10: 58 of 100 hit the fire and get out
+• Generation 20: 96 of 100 hit the fire and get out
+
+Each AI is a tiny neural network. Every generation 300 of them try, the best 30 are kept, and the rest are copies of those with small random changes. You're watching each generation's best 100, from starting spots they never trained on.
+
+What should they fly next?
+
+A simplified 2D simulation. Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#ai #machinelearning #simulation #coding #engineering

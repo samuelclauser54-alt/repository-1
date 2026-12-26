@@ -1,0 +1,16 @@
+100 AIs learning to deliver a pizza through a window. 🍕
+
+They have to fit through the window, brake inside, and set it down gently on the table. The walls, the roof and the ground all end the flight.
+
+• Generation 1: 0 of 100 deliver
+• Generation 7: 14 of 100 deliver
+• Generation 12: 57 of 100 deliver
+• Generation 30: 95 of 100 deliver
+
+Each AI is a tiny neural network. Every generation 300 of them try, the best 30 are kept, and the rest are copies of those with small random changes. You're watching each generation's best 100, from starting spots they never trained on.
+
+What should they deliver next?
+
+A simplified 2D simulation. Music: "Resonance" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#ai #machinelearning #simulation #coding #engineering

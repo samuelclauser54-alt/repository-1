@@ -1,0 +1,16 @@
+100 AIs learning to land a helicopter on a hospital roof. 🚁
+
+They control two things: rotor power and tilt. Touch a tower, the street, or the roof too fast, and it's over.
+
+• Generation 1: 0 of 100 land
+• Generation 6: 17 of 100 land
+• Generation 13: 56 of 100 land
+• Generation 32: 91 of 100 land
+
+Each AI is a tiny neural network. Every generation 300 of them try, the best 30 are kept, and the rest are copies of those with small random changes. You're watching each generation's best 100, from starting spots they never trained on.
+
+What should they fly next?
+
+A simplified 2D simulation. Music: "Simulacra" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+
+#ai #machinelearning #simulation #coding #engineering
