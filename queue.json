@@ -3308,10 +3308,12 @@
     "title": "100 AIs learning to land a helicopter",
     "video": "fw-heli.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-worlds",
     "thumb_ms": 900,
-    "not_before": "2026-12-26T17:00:00-06:00"
+    "not_before": "2026-12-26T17:00:00-06:00",
+    "media_id": "17914002171325806",
+    "posted_at": "2026-12-26T23:02:07.194939+00:00"
   },
   {
     "id": "fw-pizza",
