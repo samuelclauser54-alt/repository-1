@@ -3414,6 +3414,17 @@
     "ai_label": true
   },
   {
+    "id": "lab-balloon",
+    "title": "Can a balloon get home without steering?",
+    "video": "lab-balloon.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "flight-lab",
+    "thumb_ms": 900,
+    "not_before": "2027-01-05T13:00:00-06:00",
+    "ai_label": true
+  },
+  {
     "id": "pw-volcano",
     "title": "100 AIs fly into an erupting volcano",
     "video": "pw-volcano.mp4",

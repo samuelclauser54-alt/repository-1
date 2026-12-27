@@ -1,0 +1,9 @@
+Which balloon gets home, A or B? Both have 500 seconds and neither has a steering wheel.
+
+A stays at 100 metres. B can climb to 500 metres. Look at the arrows before you pick.
+
+In this simplified model, the wind reverses direction with height. Real wind profiles vary. I simulated both flights in 0.1-second steps, then compressed the time for this animation.
+
+Follow for more experiments you can predict before the reveal. AI narration.
+
+#physics #simulation #hotairballoon #coding
