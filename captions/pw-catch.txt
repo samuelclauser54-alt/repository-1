@@ -1,9 +1,9 @@
-No landing legs. The rocket has to drop straight into two metal arms, slow and upright, or it's gone. By generation 84, 83 out of 100 made it.
+Blue or pink? No landing legs, so the rocket has to drop into two metal arms, slow and upright, or it's gone.
 
-Pip is the gold one: one real family line, traced back from a pilot that made it at the end. Episode 2 of 10. What should Pip learn after this?
+Pip is the gold one and flies for blue: one real family line, traced back from a pilot that made it at the end. Episode 2 of 10. Tomorrow: two giant hands.
 
-How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time.
+How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time, 50 per color. The teams split the training ranks evenly, and both teams learn the same way. Only the final round decides it.
 
-Music: Pixabay. Voice: AI narrator.
+Music: Pixabay (track 124265). Voice: AI narrator (Kokoro).
 
 #ai #simulation #machinelearning #coding #physics

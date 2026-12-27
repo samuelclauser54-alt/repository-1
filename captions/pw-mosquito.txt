@@ -1,9 +1,9 @@
-Two giant hands, one bare arm. The ones that lived learned to wait for the gap. By generation 99, 78 out of 100 made it.
+Blue or pink? Two giant hands, one bare arm. In generation 1 nobody landed.
 
-Pip is the gold one: one real family line, traced back from a pilot that made it at the end. Episode 3 of 10. What should Pip learn after this?
+Pip is the gold one and flies for blue: one real family line, traced back from a pilot that made it at the end. Episode 3 of 10. Tomorrow: the moon, and one flat spot.
 
-How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time.
+How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time, 50 per color. The teams split the training ranks evenly, and both teams learn the same way. Only the final round decides it.
 
-Music: Pixabay. Voice: AI narrator.
+Music: Pixabay (track 255436). Voice: AI narrator (Kokoro).
 
 #ai #simulation #machinelearning #coding #physics

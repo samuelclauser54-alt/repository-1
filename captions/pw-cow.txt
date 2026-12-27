@@ -1,9 +1,9 @@
-Nobody told them how. They crashed into the barn, the windmill and each other's bad ideas until one of them held the beam on the cow for a full second. By generation 23, 94 out of 100 made it.
+Blue or pink? Fifty AIs each, one cow. In generation 1 they hit the barn, the windmill and the ground, and nobody got it.
 
-Pip is the gold one: one real family line, traced back from a pilot that made it at the end. Episode 1 of 10. What should Pip learn after this?
+Pip is the gold one and flies for blue: one real family line, traced back from a pilot that made it at the end. Episode 1 of 10. Tomorrow: two metal arms and a falling rocket.
 
-How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time.
+How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time, 50 per color. The teams split the training ranks evenly, and both teams learn the same way. Only the final round decides it.
 
-Music: Pixabay. Voice: AI narrator.
+Music: Pixabay (track 493522). Voice: AI narrator (Kokoro).
 
 #ai #simulation #machinelearning #coding #physics
