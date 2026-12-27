@@ -1,0 +1,9 @@
+They can't stop. They can only steer, and the second hole is way lower than the first. By generation 30, 91 out of 100 made it.
+
+Pip is the gold one: one real family line, traced back from a pilot that made it at the end. Episode 10 of 10. What should Pip try next?
+
+How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time.
+
+Music: Pixabay. Voice: AI narrator.
+
+#ai #simulation #machinelearning #coding #physics

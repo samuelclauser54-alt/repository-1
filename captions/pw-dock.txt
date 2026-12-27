@@ -1,0 +1,9 @@
+In space nothing slows you down. Every push needs a push back. By generation 19, 94 out of 100 made it.
+
+Pip is the gold one: one real family line, traced back from a pilot that made it at the end. Episode 9 of 10. What should Pip learn after this?
+
+How it works: a simplified 2D simulation I built. 300 small neural networks per generation, keep the best 30, copy them with tiny random changes, repeat. You see 100 at a time.
+
+Music: Pixabay. Voice: AI narrator.
+
+#ai #simulation #machinelearning #coding #physics

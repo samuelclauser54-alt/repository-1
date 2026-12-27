@@ -3344,5 +3344,115 @@
     "format": "flight-worlds",
     "thumb_ms": 900,
     "not_before": "2026-12-29T17:00:00-06:00"
+  },
+  {
+    "id": "pw-cow",
+    "title": "100 AIs learn to steal a cow",
+    "video": "pw-cow.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-30T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-catch",
+    "title": "100 AIs learn to catch a rocket",
+    "video": "pw-catch.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2026-12-31T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-mosquito",
+    "title": "100 AIs learn to be a mosquito",
+    "video": "pw-mosquito.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-01T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-moon",
+    "title": "100 AIs learn to land on the moon",
+    "video": "pw-moon.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-02T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-dragon",
+    "title": "100 AIs learn to raid a castle",
+    "video": "pw-dragon.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-03T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-engine",
+    "title": "100 AIs learn to land with no engine",
+    "video": "pw-engine.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-04T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-volcano",
+    "title": "100 AIs fly into an erupting volcano",
+    "video": "pw-volcano.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-05T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-refuel",
+    "title": "100 AIs learn to refuel in mid-air",
+    "video": "pw-refuel.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-06T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-dock",
+    "title": "100 AIs learn to dock a spaceship",
+    "video": "pw-dock.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-07T17:00:00-06:00",
+    "ai_label": true
+  },
+  {
+    "id": "pw-wing",
+    "title": "100 AIs in wingsuits vs two tiny holes",
+    "video": "pw-wing.mp4",
+    "renderer": "remotion",
+    "status": "queued",
+    "format": "pip-worlds",
+    "thumb_ms": 900,
+    "not_before": "2027-01-08T17:00:00-06:00",
+    "ai_label": true
   }
 ]
