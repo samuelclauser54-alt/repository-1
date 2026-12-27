@@ -3322,10 +3322,12 @@
     "title": "100 AIs learning to deliver a pizza",
     "video": "fw-pizza.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-worlds",
     "thumb_ms": 900,
-    "not_before": "2026-12-27T17:00:00-06:00"
+    "not_before": "2026-12-27T17:00:00-06:00",
+    "media_id": "17899182672436930",
+    "posted_at": "2026-12-27T23:02:04.602062+00:00"
   },
   {
     "id": "fw-fire",
