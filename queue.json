@@ -3209,11 +3209,13 @@
     "title": "Slot machine wheels don't decide if you win",
     "video": "deep-slot.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1100,
     "not_before": "2026-12-27T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18060974048815046",
+    "posted_at": "2026-12-27T19:35:12.824093+00:00"
   },
   {
     "id": "deep-belt",
