@@ -3336,10 +3336,12 @@
     "title": "100 AIs learning to fight a fire",
     "video": "fw-fire.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-worlds",
     "thumb_ms": 900,
-    "not_before": "2026-12-28T17:00:00-06:00"
+    "not_before": "2026-12-28T17:00:00-06:00",
+    "media_id": "18123508817088390",
+    "posted_at": "2026-12-28T23:02:06.999139+00:00"
   },
   {
     "id": "fw-balloon",
