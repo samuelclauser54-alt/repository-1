@@ -3222,11 +3222,13 @@
     "title": "The explosive charge in your seat belt",
     "video": "deep-belt.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 900,
     "not_before": "2026-12-28T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18125437237960226",
+    "posted_at": "2026-12-28T19:02:26.711506+00:00"
   },
   {
     "id": "deep-pump",
