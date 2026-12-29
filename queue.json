@@ -3235,11 +3235,13 @@
     "title": "How a gas nozzle knows your tank is full",
     "video": "deep-pump.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1000,
     "not_before": "2026-12-29T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18124733947991426",
+    "posted_at": "2026-12-29T19:03:08.098174+00:00"
   },
   {
     "id": "deep-mask",
