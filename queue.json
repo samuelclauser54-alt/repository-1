@@ -3350,10 +3350,12 @@
     "title": "100 AIs learning to fly a hot air balloon",
     "video": "fw-balloon.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "flight-worlds",
     "thumb_ms": 900,
-    "not_before": "2026-12-29T17:00:00-06:00"
+    "not_before": "2026-12-29T17:00:00-06:00",
+    "media_id": "17969844966213667",
+    "posted_at": "2026-12-29T23:02:00.892381+00:00"
   },
   {
     "id": "pw-cow",
