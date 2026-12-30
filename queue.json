@@ -3248,11 +3248,13 @@
     "title": "The oxygen above your seat is a chemical candle",
     "video": "deep-mask.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1100,
     "not_before": "2026-12-30T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18119286752461585",
+    "posted_at": "2026-12-30T19:02:04.753498+00:00"
   },
   {
     "id": "deep-code",
