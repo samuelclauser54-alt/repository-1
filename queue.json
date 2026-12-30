@@ -3364,11 +3364,13 @@
     "title": "100 AIs learn to steal a cow",
     "video": "pw-cow.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "pip-worlds",
     "thumb_ms": 900,
     "not_before": "2026-12-30T17:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18086985962345505",
+    "posted_at": "2026-12-30T23:02:12.835769+00:00"
   },
   {
     "id": "pw-catch",
