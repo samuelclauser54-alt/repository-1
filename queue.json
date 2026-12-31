@@ -3261,11 +3261,13 @@
     "title": "The last digit of a barcode is a lie detector",
     "video": "deep-code.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1000,
     "not_before": "2026-12-31T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "17924705934538675",
+    "posted_at": "2026-12-31T19:02:25.595657+00:00"
   },
   {
     "id": "deep-smoke",
