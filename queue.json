@@ -3379,11 +3379,13 @@
     "title": "100 AIs learn to catch a rocket",
     "video": "pw-catch.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "pip-worlds",
     "thumb_ms": 900,
     "not_before": "2026-12-31T17:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18028792751925381",
+    "posted_at": "2026-12-31T23:02:01.763199+00:00"
   },
   {
     "id": "pw-mosquito",
