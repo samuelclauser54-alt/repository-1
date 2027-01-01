@@ -3274,11 +3274,13 @@
     "title": "The radioactive metal in your smoke alarm",
     "video": "deep-smoke.mp4",
     "renderer": "remotion",
-    "status": "queued",
+    "status": "posted",
     "format": "deep-cuts",
     "thumb_ms": 1000,
     "not_before": "2027-01-01T13:00:00-06:00",
-    "ai_label": true
+    "ai_label": true,
+    "media_id": "18139755340827126",
+    "posted_at": "2027-01-01T19:02:42.577348+00:00"
   },
   {
     "id": "deep-loop",
